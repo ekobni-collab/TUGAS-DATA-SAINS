@@ -1,0 +1,49 @@
+variable,definition,source,unit,frequency,period,dtype,missing_count,missing_pct
+province,Province name,PIHPS/BPS,Category,Monthly,2024-01 to 2026-10,object,0,0.0
+commodity,PIHPS food commodity,PIHPS,Category,Monthly,2024-01 to 2026-10,object,0,0.0
+month,Observation month,Derived,Month,Monthly,2024-01 to 2026-10,datetime64[ns],0,0.0
+price_mean_producer,Monthly average price at producer,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,3606,31.19377162629758
+price_mean_traditional,Monthly average price at traditional,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,0,0.0
+price_mean_wholesale,Monthly average price at wholesale,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,102,0.8823529411764706
+price_eom_producer,Last valid monthly price at producer,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,3666,31.71280276816609
+price_eom_traditional,Last valid monthly price at traditional,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,0,0.0
+price_eom_wholesale,Last valid monthly price at wholesale,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,102,0.8823529411764706
+dlog_mean_producer,"100 x monthly log price change: producer, mean",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,3723,32.20588235294118
+dlog_mean_traditional,"100 x monthly log price change: traditional, mean",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,10,0.08650519031141869
+dlog_mean_wholesale,"100 x monthly log price change: wholesale, mean",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,103,0.8910034602076125
+dlog_eom_producer,"100 x monthly log price change: producer, eom",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,3794,32.82006920415225
+dlog_eom_traditional,"100 x monthly log price change: traditional, eom",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,10,0.08650519031141869
+dlog_eom_wholesale,"100 x monthly log price change: wholesale, eom",PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,103,0.8910034602076125
+coverage_ratio_producer,Valid price days / calendar days at producer,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,3264,28.235294117647058
+coverage_ratio_traditional,Valid price days / calendar days at traditional,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+coverage_ratio_wholesale,Valid price days / calendar days at wholesale,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,102,0.8823529411764706
+province_key,Normalized province name,Derived,Category,Monthly,2024-01 to 2026-10,object,0,0.0
+inflation_mtm,"BPS food subgroup inflation, M-to-M",BPS,Percent,Monthly,2024-01 to 2026-10,float64,0,0.0
+pre_days,Calendar days in pre,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,0,0.0
+ramadan_days,Calendar days in ramadan,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,0,0.0
+eid_days,Calendar days in eid,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,0,0.0
+post_days,Calendar days in post,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,0,0.0
+non_event_days,Calendar days in non_event,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,0,0.0
+pre_share,Monthly exposure: pre,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+ramadan_share,Monthly exposure: ramadan,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+eid_share,Monthly exposure: eid,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+post_share,Monthly exposure: post,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+non_event_share,Monthly exposure: non_event,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+year,Observation year,Derived,Year,Monthly,2024-01 to 2026-10,int32,0,0.0
+jawa,Java province indicator,Derived,Binary,Monthly,2024-01 to 2026-10,int64,0,0.0
+geo_group,Java versus outside Java,Derived,Category,Monthly,2024-01 to 2026-10,object,0,0.0
+muslim_share,Annual Muslim population share,Kemenag,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+muslim_share_2024,Fixed Muslim population share in 2024,Kemenag,Proportion,Monthly,2024-01 to 2026-10,float64,0,0.0
+demography_reference_year,Year of demographic source,Kemenag,Year,Monthly,2024-01 to 2026-10,int64,0,0.0
+demography_proxy,Demography from a different reference year,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+sample_A,Full available sample membership,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+sample_B,Six core commodities membership,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_A1_mean,Data availability indicator: eligible_A1_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_A2_mean,Data availability indicator: eligible_A2_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_B_input_mean,Data availability indicator: eligible_B_input_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_full_chain_mean,Data availability indicator: eligible_full_chain_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_A1_eom,Data availability indicator: eligible_A1_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_A2_eom,Data availability indicator: eligible_A2_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_B_input_eom,Data availability indicator: eligible_B_input_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+eligible_full_chain_eom,Data availability indicator: eligible_full_chain_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
+sample_C,Balanced full-chain sample membership,Derived,Binary,Monthly,2024-01 to 2026-10,bool,0,0.0
