@@ -1,0 +1,6 @@
+variable_v1,variable_v2,valid_v1,valid_v2,matched_valid,different_values,max_absolute_difference,mean_absolute_difference,v1_only_valid,v2_only_valid
+dlog_producer,dlog_mean_producer,7837,7837,7837,0,1.829647544582258e-13,5.1841827534574794e-14,0,0
+dlog_wholesale,dlog_mean_wholesale,11457,11457,11457,0,1.8129941992128806e-13,5.4089066919678054e-14,0,0
+dlog_traditional,dlog_mean_traditional,11550,11550,11550,0,1.794120407794253e-13,5.734213033099393e-14,0,0
+inflation_mtm,inflation_mtm,11560,11560,11560,0,0.0,0.0,0,0
+ramadan_share,ramadan_share,11560,11560,11560,0,0.0,0.0,0,0
