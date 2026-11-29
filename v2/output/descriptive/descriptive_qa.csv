@@ -1,0 +1,27 @@
+check,status,detail
+Master dataset dimensions,PASS,"(11560, 48)"
+Model A1 observations,PASS,7776
+Model A2 observations,PASS,11447
+Model B observations,PASS,1155
+Unique Model B keys,PASS,
+Overall inflation observations,PASS,
+Unique calendar months,PASS,
+Commodity coverage,PASS,
+Commodity statistics rows,PASS,
+Market level coverage,PASS,
+Geographic coverage,PASS,
+Demographic groups,PASS,
+Correlation matrix records,PASS,
+Correlation values within valid range,PASS,
+Correlation heatmaps,PASS,
+Previous model statistics coverage,PASS,
+Previous observation counts,PASS,
+Previous mean reconciliation,PASS,
+Previous standard deviation reconciliation,PASS,
+Overall valid plus missing reconciliation,PASS,
+Model valid plus missing reconciliation,PASS,
+Ramadan valid plus missing reconciliation,PASS,
+Market valid plus missing reconciliation,PASS,
+Commodity valid plus missing reconciliation,PASS,
+Geographic valid plus missing reconciliation,PASS,
+Demographic valid plus missing reconciliation,PASS,
