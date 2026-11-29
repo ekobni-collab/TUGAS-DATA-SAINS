@@ -1,0 +1,9 @@
+geo_group,muslim_bucket,ram_group,size,mean,std
+Jawa,Proporsi Muslim lebih rendah,Non-overlap,29,-0.009999999999999986,1.0257784500424196
+Jawa,Proporsi Muslim lebih rendah,Overlap Ramadan,5,1.596,1.1251133276252665
+Jawa,Proporsi Muslim lebih tinggi,Non-overlap,145,0.0037931034482758595,1.1215478323414856
+Jawa,Proporsi Muslim lebih tinggi,Overlap Ramadan,25,1.4328,0.9784661465784086
+Luar Jawa,Proporsi Muslim lebih rendah,Non-overlap,464,0.25506465517241383,1.804338901842037
+Luar Jawa,Proporsi Muslim lebih rendah,Overlap Ramadan,80,0.832625,1.4590934794061587
+Luar Jawa,Proporsi Muslim lebih tinggi,Non-overlap,348,0.19712643678160918,1.7154017739921772
+Luar Jawa,Proporsi Muslim lebih tinggi,Overlap Ramadan,60,0.95,1.3447827623694848
