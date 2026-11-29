@@ -1,0 +1,7 @@
+sample,aggregation,provinces,commodities,total_rows,eligible_A1,eligible_A2,eligible_B_input,eligible_full_chain
+A,mean,34,10,11560,7776,11447,11550,7768
+A,eom,34,10,11560,7708,11447,11550,7700
+B,mean,34,6,6936,6076,6827,6930,6070
+B,eom,34,6,6936,6020,6827,6930,6014
+C,mean,23,10,5814,5814,5814,5814,5814
+C,eom,23,10,5814,5790,5814,5814,5790
