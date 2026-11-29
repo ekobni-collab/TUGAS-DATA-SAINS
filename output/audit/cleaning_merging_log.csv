@@ -1,0 +1,5 @@
+dataset,step,n_before,n_after,n_removed,reason
+PIHPS,invalid_nonpositive_to_NA,700881,700881,0,"Tidak membuang observasi; nilai <=0 ditandai NA, audit flag tersimpan"
+panel,restrict_target_period,11900,11560,340,BPS rentang 2024-Jan sampai 2026-Okt
+panel,merge_calendar_demo_bps_left,11560,11560,0,"Left join preservasi semua baris PIHPS; mismatch disimpan sebagai file, bukan dibuang"
+panel,model_complete_cases,11560,7768,3792,Dropped hanya di estimation sample; master tanpa drop tetap disimpan
