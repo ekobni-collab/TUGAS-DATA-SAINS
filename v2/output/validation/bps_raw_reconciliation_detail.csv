@@ -1,0 +1,1157 @@
+province_key,month,inflation_raw,source_file,inflation_mtm,_merge,difference,match
+aceh,2024-01-01,0.96,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.96,both,0.0,True
+aceh,2024-02-01,2.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.18,both,0.0,True
+aceh,2024-03-01,1.27,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.27,both,0.0,True
+aceh,2024-04-01,-0.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.61,both,0.0,True
+aceh,2024-05-01,0.14,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.14,both,0.0,True
+aceh,2024-06-01,-0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.05,both,0.0,True
+aceh,2024-07-01,-2.84,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.84,both,0.0,True
+aceh,2024-08-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.21,both,0.0,True
+aceh,2024-09-01,-1.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.01,both,0.0,True
+aceh,2024-10-01,-0.55,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.55,both,0.0,True
+aceh,2024-11-01,1.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.11,both,0.0,True
+aceh,2024-12-01,1.86,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.86,both,0.0,True
+aceh,2025-01-01,4.35,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.35,both,0.0,True
+aceh,2025-02-01,-0.66,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.66,both,0.0,True
+aceh,2025-03-01,0.22,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.22,both,0.0,True
+aceh,2025-04-01,1.61,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.61,both,0.0,True
+aceh,2025-05-01,-1.96,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.96,both,0.0,True
+aceh,2025-06-01,-0.63,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.63,both,0.0,True
+aceh,2025-07-01,1.65,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.65,both,0.0,True
+aceh,2025-08-01,2.59,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.59,both,0.0,True
+aceh,2025-09-01,0.32,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.32,both,0.0,True
+aceh,2025-10-01,-0.59,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.59,both,0.0,True
+aceh,2025-11-01,-2.24,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.24,both,0.0,True
+aceh,2025-12-01,9.32,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,9.32,both,0.0,True
+aceh,2026-01-01,-2.77,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.77,both,0.0,True
+aceh,2026-02-01,-1.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.29,both,0.0,True
+aceh,2026-03-01,-0.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.28,both,0.0,True
+aceh,2026-04-01,0.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.14,both,0.0,True
+aceh,2026-05-01,1.13,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.13,both,0.0,True
+aceh,2026-06-01,0.59,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.59,both,0.0,True
+aceh,2026-07-01,0.22,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.22,both,0.0,True
+aceh,2026-08-01,0.21,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.21,both,0.0,True
+aceh,2026-09-01,0.88,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.88,both,0.0,True
+aceh,2026-10-01,-0.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.19,both,0.0,True
+bali,2024-01-01,-0.59,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.59,both,0.0,True
+bali,2024-02-01,2.09,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.09,both,0.0,True
+bali,2024-03-01,1.69,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.69,both,0.0,True
+bali,2024-04-01,0.82,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.82,both,0.0,True
+bali,2024-05-01,-1.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.12,both,0.0,True
+bali,2024-06-01,-2.37,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.37,both,0.0,True
+bali,2024-07-01,-0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.57,both,0.0,True
+bali,2024-08-01,-0.71,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.71,both,0.0,True
+bali,2024-09-01,-0.51,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.51,both,0.0,True
+bali,2024-10-01,0.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.33,both,0.0,True
+bali,2024-11-01,1.93,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.93,both,0.0,True
+bali,2024-12-01,1.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.11,both,0.0,True
+bali,2025-01-01,4.67,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.67,both,0.0,True
+bali,2025-02-01,-1.2,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.2,both,0.0,True
+bali,2025-03-01,1.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.21,both,0.0,True
+bali,2025-04-01,-0.55,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.55,both,0.0,True
+bali,2025-05-01,-2.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.45,both,0.0,True
+bali,2025-06-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.47,both,0.0,True
+bali,2025-07-01,0.61,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.61,both,0.0,True
+bali,2025-08-01,-1.83,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.83,both,0.0,True
+bali,2025-09-01,-0.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.47,both,0.0,True
+bali,2025-10-01,0.35,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.35,both,0.0,True
+bali,2025-11-01,0.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.84,both,0.0,True
+bali,2025-12-01,2.59,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.59,both,0.0,True
+bali,2026-01-01,-1.92,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.92,both,0.0,True
+bali,2026-02-01,2.32,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.32,both,0.0,True
+bali,2026-03-01,1.25,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.25,both,0.0,True
+bali,2026-04-01,-0.92,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.92,both,0.0,True
+bali,2026-05-01,0.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.52,both,0.0,True
+bali,2026-06-01,0.79,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.79,both,0.0,True
+bali,2026-07-01,-2.87,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.87,both,0.0,True
+bali,2026-08-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.35,both,0.0,True
+bali,2026-09-01,0.93,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.93,both,0.0,True
+bali,2026-10-01,0.55,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.55,both,0.0,True
+banten,2024-01-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.46,both,0.0,True
+banten,2024-02-01,1.54,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.54,both,0.0,True
+banten,2024-03-01,1.62,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.62,both,0.0,True
+banten,2024-04-01,0.17,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.17,both,0.0,True
+banten,2024-05-01,-2.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.02,both,0.0,True
+banten,2024-06-01,-0.63,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.63,both,0.0,True
+banten,2024-07-01,-1.4,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.4,both,0.0,True
+banten,2024-08-01,-0.66,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.66,both,0.0,True
+banten,2024-09-01,-1.45,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.45,both,0.0,True
+banten,2024-10-01,-0.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.12,both,0.0,True
+banten,2024-11-01,1.36,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.36,both,0.0,True
+banten,2024-12-01,1.71,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.71,both,0.0,True
+banten,2025-01-01,1.78,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.78,both,0.0,True
+banten,2025-02-01,-0.75,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.75,both,0.0,True
+banten,2025-03-01,1.73,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.73,both,0.0,True
+banten,2025-04-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.45,both,0.0,True
+banten,2025-05-01,-2.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.12,both,0.0,True
+banten,2025-06-01,0.72,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.72,both,0.0,True
+banten,2025-07-01,0.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.62,both,0.0,True
+banten,2025-08-01,-1.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.41,both,0.0,True
+banten,2025-09-01,0.27,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.27,both,0.0,True
+banten,2025-10-01,0.64,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.64,both,0.0,True
+banten,2025-11-01,0.77,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.77,both,0.0,True
+banten,2025-12-01,1.82,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.82,both,0.0,True
+banten,2026-01-01,-1.53,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.53,both,0.0,True
+banten,2026-02-01,3.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,3.1,both,0.0,True
+banten,2026-03-01,1.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.38,both,0.0,True
+banten,2026-04-01,-1.06,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.06,both,0.0,True
+banten,2026-05-01,-0.06,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.06,both,0.0,True
+banten,2026-06-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.46,both,0.0,True
+banten,2026-07-01,-1.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.29,both,0.0,True
+banten,2026-08-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.19,both,0.0,True
+banten,2026-09-01,0.77,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.77,both,0.0,True
+banten,2026-10-01,0.44,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.44,both,0.0,True
+bengkulu,2024-01-01,-0.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.52,both,0.0,True
+bengkulu,2024-02-01,2.79,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.79,both,0.0,True
+bengkulu,2024-03-01,0.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.23,both,0.0,True
+bengkulu,2024-04-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.12,both,0.0,True
+bengkulu,2024-05-01,0.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.1,both,0.0,True
+bengkulu,2024-06-01,-0.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.33,both,0.0,True
+bengkulu,2024-07-01,-3.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.04,both,0.0,True
+bengkulu,2024-08-01,-1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.19,both,0.0,True
+bengkulu,2024-09-01,-1.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.42,both,0.0,True
+bengkulu,2024-10-01,-0.63,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.63,both,0.0,True
+bengkulu,2024-11-01,0.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.52,both,0.0,True
+bengkulu,2024-12-01,1.34,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.34,both,0.0,True
+bengkulu,2025-01-01,3.23,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.23,both,0.0,True
+bengkulu,2025-02-01,-0.76,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.76,both,0.0,True
+bengkulu,2025-03-01,0.01,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.01,both,0.0,True
+bengkulu,2025-04-01,1.11,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.11,both,0.0,True
+bengkulu,2025-05-01,-1.09,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.09,both,0.0,True
+bengkulu,2025-06-01,-0.6,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.6,both,0.0,True
+bengkulu,2025-07-01,1.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.29,both,0.0,True
+bengkulu,2025-08-01,0.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.62,both,0.0,True
+bengkulu,2025-09-01,2.94,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.94,both,0.0,True
+bengkulu,2025-10-01,0.0,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.0,both,0.0,True
+bengkulu,2025-11-01,-0.23,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.23,both,0.0,True
+bengkulu,2025-12-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.47,both,0.0,True
+bengkulu,2026-01-01,-3.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-3.38,both,0.0,True
+bengkulu,2026-02-01,2.0,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.0,both,0.0,True
+bengkulu,2026-03-01,0.5,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.5,both,0.0,True
+bengkulu,2026-04-01,-0.3,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.3,both,0.0,True
+bengkulu,2026-05-01,2.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.19,both,0.0,True
+bengkulu,2026-06-01,-0.15,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.15,both,0.0,True
+bengkulu,2026-07-01,-0.18,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.18,both,0.0,True
+bengkulu,2026-08-01,1.17,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.17,both,0.0,True
+bengkulu,2026-09-01,1.23,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.23,both,0.0,True
+bengkulu,2026-10-01,1.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.29,both,0.0,True
+di yogyakarta,2024-01-01,-0.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.19,both,0.0,True
+di yogyakarta,2024-02-01,1.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.44,both,0.0,True
+di yogyakarta,2024-03-01,1.46,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.46,both,0.0,True
+di yogyakarta,2024-04-01,-0.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.87,both,0.0,True
+di yogyakarta,2024-05-01,-0.39,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.39,both,0.0,True
+di yogyakarta,2024-06-01,-1.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.35,both,0.0,True
+di yogyakarta,2024-07-01,-0.83,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.83,both,0.0,True
+di yogyakarta,2024-08-01,-0.81,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.81,both,0.0,True
+di yogyakarta,2024-09-01,-1.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.07,both,0.0,True
+di yogyakarta,2024-10-01,0.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.23,both,0.0,True
+di yogyakarta,2024-11-01,0.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.67,both,0.0,True
+di yogyakarta,2024-12-01,1.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.52,both,0.0,True
+di yogyakarta,2025-01-01,2.61,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.61,both,0.0,True
+di yogyakarta,2025-02-01,-0.51,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.51,both,0.0,True
+di yogyakarta,2025-03-01,0.92,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.92,both,0.0,True
+di yogyakarta,2025-04-01,-0.09,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.09,both,0.0,True
+di yogyakarta,2025-05-01,-0.99,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.99,both,0.0,True
+di yogyakarta,2025-06-01,0.75,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.75,both,0.0,True
+di yogyakarta,2025-07-01,-0.22,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.22,both,0.0,True
+di yogyakarta,2025-08-01,-1.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.13,both,0.0,True
+di yogyakarta,2025-09-01,0.24,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.24,both,0.0,True
+di yogyakarta,2025-10-01,0.64,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.64,both,0.0,True
+di yogyakarta,2025-11-01,0.92,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.92,both,0.0,True
+di yogyakarta,2025-12-01,2.04,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.04,both,0.0,True
+di yogyakarta,2026-01-01,-1.94,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.94,both,0.0,True
+di yogyakarta,2026-02-01,1.63,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.63,both,0.0,True
+di yogyakarta,2026-03-01,1.27,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.27,both,0.0,True
+di yogyakarta,2026-04-01,-0.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.29,both,0.0,True
+di yogyakarta,2026-05-01,-0.27,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.27,both,0.0,True
+di yogyakarta,2026-06-01,-0.01,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.01,both,0.0,True
+di yogyakarta,2026-07-01,-1.73,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.73,both,0.0,True
+di yogyakarta,2026-08-01,1.08,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.08,both,0.0,True
+di yogyakarta,2026-09-01,1.13,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.13,both,0.0,True
+di yogyakarta,2026-10-01,0.99,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.99,both,0.0,True
+dki jakarta,2024-01-01,-0.06,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.06,both,0.0,True
+dki jakarta,2024-02-01,1.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.44,both,0.0,True
+dki jakarta,2024-03-01,1.62,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.62,both,0.0,True
+dki jakarta,2024-04-01,-0.28,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.28,both,0.0,True
+dki jakarta,2024-05-01,-1.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.33,both,0.0,True
+dki jakarta,2024-06-01,-0.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.18,both,0.0,True
+dki jakarta,2024-07-01,-1.27,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.27,both,0.0,True
+dki jakarta,2024-08-01,-0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.57,both,0.0,True
+dki jakarta,2024-09-01,-0.84,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.84,both,0.0,True
+dki jakarta,2024-10-01,0.03,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.03,both,0.0,True
+dki jakarta,2024-11-01,1.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.07,both,0.0,True
+dki jakarta,2024-12-01,1.65,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.65,both,0.0,True
+dki jakarta,2025-01-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.1,both,0.0,True
+dki jakarta,2025-02-01,-0.85,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.85,both,0.0,True
+dki jakarta,2025-03-01,2.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.12,both,0.0,True
+dki jakarta,2025-04-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.19,both,0.0,True
+dki jakarta,2025-05-01,-1.77,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.77,both,0.0,True
+dki jakarta,2025-06-01,0.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.53,both,0.0,True
+dki jakarta,2025-07-01,0.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.41,both,0.0,True
+dki jakarta,2025-08-01,-0.93,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.93,both,0.0,True
+dki jakarta,2025-09-01,0.37,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.37,both,0.0,True
+dki jakarta,2025-10-01,0.4,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.4,both,0.0,True
+dki jakarta,2025-11-01,0.25,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.25,both,0.0,True
+dki jakarta,2025-12-01,1.33,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.33,both,0.0,True
+dki jakarta,2026-01-01,-1.97,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.97,both,0.0,True
+dki jakarta,2026-02-01,2.7,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.7,both,0.0,True
+dki jakarta,2026-03-01,1.82,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.82,both,0.0,True
+dki jakarta,2026-04-01,-0.54,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.54,both,0.0,True
+dki jakarta,2026-05-01,0.25,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.25,both,0.0,True
+dki jakarta,2026-06-01,-0.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.14,both,0.0,True
+dki jakarta,2026-07-01,-1.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.38,both,0.0,True
+dki jakarta,2026-08-01,0.92,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.92,both,0.0,True
+dki jakarta,2026-09-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.57,both,0.0,True
+dki jakarta,2026-10-01,0.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.03,both,0.0,True
+gorontalo,2024-01-01,-2.93,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.93,both,0.0,True
+gorontalo,2024-02-01,-4.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-4.07,both,0.0,True
+gorontalo,2024-03-01,2.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.57,both,0.0,True
+gorontalo,2024-04-01,1.03,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.03,both,0.0,True
+gorontalo,2024-05-01,0.91,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.91,both,0.0,True
+gorontalo,2024-06-01,-0.56,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.56,both,0.0,True
+gorontalo,2024-07-01,-3.2,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.2,both,0.0,True
+gorontalo,2024-08-01,-1.06,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.06,both,0.0,True
+gorontalo,2024-09-01,1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.19,both,0.0,True
+gorontalo,2024-10-01,-2.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.01,both,0.0,True
+gorontalo,2024-11-01,1.25,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.25,both,0.0,True
+gorontalo,2024-12-01,1.77,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.77,both,0.0,True
+gorontalo,2025-01-01,-0.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.53,both,0.0,True
+gorontalo,2025-02-01,1.31,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.31,both,0.0,True
+gorontalo,2025-03-01,4.73,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.73,both,0.0,True
+gorontalo,2025-04-01,0.7,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.7,both,0.0,True
+gorontalo,2025-05-01,-5.44,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-5.44,both,0.0,True
+gorontalo,2025-06-01,1.16,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.16,both,0.0,True
+gorontalo,2025-07-01,4.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.14,both,0.0,True
+gorontalo,2025-08-01,-2.37,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.37,both,0.0,True
+gorontalo,2025-09-01,-0.83,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.83,both,0.0,True
+gorontalo,2025-10-01,-1.74,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.74,both,0.0,True
+gorontalo,2025-11-01,0.69,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.69,both,0.0,True
+gorontalo,2025-12-01,2.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.71,both,0.0,True
+gorontalo,2026-01-01,0.94,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.94,both,0.0,True
+gorontalo,2026-02-01,2.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.14,both,0.0,True
+gorontalo,2026-03-01,0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.46,both,0.0,True
+gorontalo,2026-04-01,1.89,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.89,both,0.0,True
+gorontalo,2026-05-01,-3.51,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-3.51,both,0.0,True
+gorontalo,2026-06-01,6.26,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,6.26,both,0.0,True
+gorontalo,2026-07-01,-2.68,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.68,both,0.0,True
+gorontalo,2026-08-01,-0.97,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.97,both,0.0,True
+gorontalo,2026-09-01,6.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,6.19,both,0.0,True
+gorontalo,2026-10-01,-2.0,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.0,both,0.0,True
+jambi,2024-01-01,3.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,3.07,both,0.0,True
+jambi,2024-02-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.45,both,0.0,True
+jambi,2024-03-01,1.78,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.78,both,0.0,True
+jambi,2024-04-01,-1.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.23,both,0.0,True
+jambi,2024-05-01,0.79,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.79,both,0.0,True
+jambi,2024-06-01,-0.78,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.78,both,0.0,True
+jambi,2024-07-01,-3.65,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.65,both,0.0,True
+jambi,2024-08-01,-0.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.61,both,0.0,True
+jambi,2024-09-01,-1.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.01,both,0.0,True
+jambi,2024-10-01,-0.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.08,both,0.0,True
+jambi,2024-11-01,0.75,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.75,both,0.0,True
+jambi,2024-12-01,2.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.18,both,0.0,True
+jambi,2025-01-01,3.52,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.52,both,0.0,True
+jambi,2025-02-01,-0.44,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.44,both,0.0,True
+jambi,2025-03-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.12,both,0.0,True
+jambi,2025-04-01,1.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.41,both,0.0,True
+jambi,2025-05-01,-2.68,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.68,both,0.0,True
+jambi,2025-06-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.12,both,0.0,True
+jambi,2025-07-01,2.24,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.24,both,0.0,True
+jambi,2025-08-01,0.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.48,both,0.0,True
+jambi,2025-09-01,1.98,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.98,both,0.0,True
+jambi,2025-10-01,-1.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.21,both,0.0,True
+jambi,2025-11-01,-0.54,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.54,both,0.0,True
+jambi,2025-12-01,1.83,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.83,both,0.0,True
+jambi,2026-01-01,-2.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.52,both,0.0,True
+jambi,2026-02-01,1.48,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.48,both,0.0,True
+jambi,2026-03-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.35,both,0.0,True
+jambi,2026-04-01,-0.68,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.68,both,0.0,True
+jambi,2026-05-01,1.86,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.86,both,0.0,True
+jambi,2026-06-01,0.86,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.86,both,0.0,True
+jambi,2026-07-01,-0.6,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.6,both,0.0,True
+jambi,2026-08-01,1.24,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.24,both,0.0,True
+jambi,2026-09-01,0.99,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.99,both,0.0,True
+jambi,2026-10-01,1.33,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.33,both,0.0,True
+jawa barat,2024-01-01,0.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.01,both,0.0,True
+jawa barat,2024-02-01,1.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.6,both,0.0,True
+jawa barat,2024-03-01,1.69,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.69,both,0.0,True
+jawa barat,2024-04-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.46,both,0.0,True
+jawa barat,2024-05-01,-0.88,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.88,both,0.0,True
+jawa barat,2024-06-01,-0.32,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.32,both,0.0,True
+jawa barat,2024-07-01,-0.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.44,both,0.0,True
+jawa barat,2024-08-01,-0.72,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.72,both,0.0,True
+jawa barat,2024-09-01,-1.26,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.26,both,0.0,True
+jawa barat,2024-10-01,-0.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.23,both,0.0,True
+jawa barat,2024-11-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.6,both,0.0,True
+jawa barat,2024-12-01,1.25,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.25,both,0.0,True
+jawa barat,2025-01-01,1.97,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.97,both,0.0,True
+jawa barat,2025-02-01,-0.63,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.63,both,0.0,True
+jawa barat,2025-03-01,1.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.58,both,0.0,True
+jawa barat,2025-04-01,-0.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.49,both,0.0,True
+jawa barat,2025-05-01,-1.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.53,both,0.0,True
+jawa barat,2025-06-01,0.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.91,both,0.0,True
+jawa barat,2025-07-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.57,both,0.0,True
+jawa barat,2025-08-01,-0.85,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.85,both,0.0,True
+jawa barat,2025-09-01,0.28,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.28,both,0.0,True
+jawa barat,2025-10-01,0.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.81,both,0.0,True
+jawa barat,2025-11-01,0.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.14,both,0.0,True
+jawa barat,2025-12-01,1.19,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.19,both,0.0,True
+jawa barat,2026-01-01,-1.24,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.24,both,0.0,True
+jawa barat,2026-02-01,2.33,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.33,both,0.0,True
+jawa barat,2026-03-01,1.49,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.49,both,0.0,True
+jawa barat,2026-04-01,-0.36,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.36,both,0.0,True
+jawa barat,2026-05-01,0.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.29,both,0.0,True
+jawa barat,2026-06-01,-0.17,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.17,both,0.0,True
+jawa barat,2026-07-01,-1.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.09,both,0.0,True
+jawa barat,2026-08-01,0.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.47,both,0.0,True
+jawa barat,2026-09-01,0.61,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.61,both,0.0,True
+jawa barat,2026-10-01,0.49,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.49,both,0.0,True
+jawa tengah,2024-01-01,-0.49,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.49,both,0.0,True
+jawa tengah,2024-02-01,2.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.07,both,0.0,True
+jawa tengah,2024-03-01,1.99,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.99,both,0.0,True
+jawa tengah,2024-04-01,-0.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.11,both,0.0,True
+jawa tengah,2024-05-01,-1.09,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.09,both,0.0,True
+jawa tengah,2024-06-01,-1.47,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.47,both,0.0,True
+jawa tengah,2024-07-01,-1.13,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.13,both,0.0,True
+jawa tengah,2024-08-01,-0.91,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.91,both,0.0,True
+jawa tengah,2024-09-01,-0.66,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.66,both,0.0,True
+jawa tengah,2024-10-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.45,both,0.0,True
+jawa tengah,2024-11-01,0.82,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.82,both,0.0,True
+jawa tengah,2024-12-01,2.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.01,both,0.0,True
+jawa tengah,2025-01-01,2.26,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.26,both,0.0,True
+jawa tengah,2025-02-01,-0.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.91,both,0.0,True
+jawa tengah,2025-03-01,1.86,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.86,both,0.0,True
+jawa tengah,2025-04-01,-0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.36,both,0.0,True
+jawa tengah,2025-05-01,-2.16,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.16,both,0.0,True
+jawa tengah,2025-06-01,1.0,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.0,both,0.0,True
+jawa tengah,2025-07-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.12,both,0.0,True
+jawa tengah,2025-08-01,-0.86,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.86,both,0.0,True
+jawa tengah,2025-09-01,0.43,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.43,both,0.0,True
+jawa tengah,2025-10-01,0.63,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.63,both,0.0,True
+jawa tengah,2025-11-01,0.52,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.52,both,0.0,True
+jawa tengah,2025-12-01,1.61,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.61,both,0.0,True
+jawa tengah,2026-01-01,-2.25,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.25,both,0.0,True
+jawa tengah,2026-02-01,2.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.46,both,0.0,True
+jawa tengah,2026-03-01,1.8,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.8,both,0.0,True
+jawa tengah,2026-04-01,-1.07,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.07,both,0.0,True
+jawa tengah,2026-05-01,0.22,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.22,both,0.0,True
+jawa tengah,2026-06-01,-0.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.31,both,0.0,True
+jawa tengah,2026-07-01,-1.53,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.53,both,0.0,True
+jawa tengah,2026-08-01,1.17,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.17,both,0.0,True
+jawa tengah,2026-09-01,1.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.1,both,0.0,True
+jawa tengah,2026-10-01,0.68,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.68,both,0.0,True
+jawa timur,2024-01-01,-0.3,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.3,both,0.0,True
+jawa timur,2024-02-01,1.97,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.97,both,0.0,True
+jawa timur,2024-03-01,2.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.08,both,0.0,True
+jawa timur,2024-04-01,0.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.11,both,0.0,True
+jawa timur,2024-05-01,-1.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.18,both,0.0,True
+jawa timur,2024-06-01,-1.65,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.65,both,0.0,True
+jawa timur,2024-07-01,-0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.57,both,0.0,True
+jawa timur,2024-08-01,-0.92,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.92,both,0.0,True
+jawa timur,2024-09-01,-0.97,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.97,both,0.0,True
+jawa timur,2024-10-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.36,both,0.0,True
+jawa timur,2024-11-01,0.71,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.71,both,0.0,True
+jawa timur,2024-12-01,1.72,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.72,both,0.0,True
+jawa timur,2025-01-01,2.04,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.04,both,0.0,True
+jawa timur,2025-02-01,-0.66,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.66,both,0.0,True
+jawa timur,2025-03-01,1.99,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.99,both,0.0,True
+jawa timur,2025-04-01,-1.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.49,both,0.0,True
+jawa timur,2025-05-01,-1.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.71,both,0.0,True
+jawa timur,2025-06-01,1.46,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.46,both,0.0,True
+jawa timur,2025-07-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.45,both,0.0,True
+jawa timur,2025-08-01,-0.77,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.77,both,0.0,True
+jawa timur,2025-09-01,0.39,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.39,both,0.0,True
+jawa timur,2025-10-01,0.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.21,both,0.0,True
+jawa timur,2025-11-01,0.35,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.35,both,0.0,True
+jawa timur,2025-12-01,2.19,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.19,both,0.0,True
+jawa timur,2026-01-01,-1.69,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.69,both,0.0,True
+jawa timur,2026-02-01,2.7,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.7,both,0.0,True
+jawa timur,2026-03-01,1.9,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.9,both,0.0,True
+jawa timur,2026-04-01,-1.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.31,both,0.0,True
+jawa timur,2026-05-01,0.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.29,both,0.0,True
+jawa timur,2026-06-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.46,both,0.0,True
+jawa timur,2026-07-01,-1.57,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.57,both,0.0,True
+jawa timur,2026-08-01,1.64,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.64,both,0.0,True
+jawa timur,2026-09-01,0.85,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.85,both,0.0,True
+jawa timur,2026-10-01,0.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.2,both,0.0,True
+kalimantan barat,2024-01-01,1.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.1,both,0.0,True
+kalimantan barat,2024-02-01,0.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.1,both,0.0,True
+kalimantan barat,2024-03-01,2.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.08,both,0.0,True
+kalimantan barat,2024-04-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.47,both,0.0,True
+kalimantan barat,2024-05-01,0.53,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.53,both,0.0,True
+kalimantan barat,2024-06-01,-1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.19,both,0.0,True
+kalimantan barat,2024-07-01,-1.65,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.65,both,0.0,True
+kalimantan barat,2024-08-01,-1.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.02,both,0.0,True
+kalimantan barat,2024-09-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.57,both,0.0,True
+kalimantan barat,2024-10-01,-0.17,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.17,both,0.0,True
+kalimantan barat,2024-11-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.6,both,0.0,True
+kalimantan barat,2024-12-01,1.51,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.51,both,0.0,True
+kalimantan barat,2025-01-01,1.43,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.43,both,0.0,True
+kalimantan barat,2025-02-01,0.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.53,both,0.0,True
+kalimantan barat,2025-03-01,0.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.14,both,0.0,True
+kalimantan barat,2025-04-01,0.03,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.03,both,0.0,True
+kalimantan barat,2025-05-01,-1.4,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.4,both,0.0,True
+kalimantan barat,2025-06-01,0.38,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.38,both,0.0,True
+kalimantan barat,2025-07-01,1.33,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.33,both,0.0,True
+kalimantan barat,2025-08-01,-0.59,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.59,both,0.0,True
+kalimantan barat,2025-09-01,-0.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.14,both,0.0,True
+kalimantan barat,2025-10-01,0.42,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.42,both,0.0,True
+kalimantan barat,2025-11-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.36,both,0.0,True
+kalimantan barat,2025-12-01,0.43,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.43,both,0.0,True
+kalimantan barat,2026-01-01,0.44,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.44,both,0.0,True
+kalimantan barat,2026-02-01,1.12,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.12,both,0.0,True
+kalimantan barat,2026-03-01,0.37,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.37,both,0.0,True
+kalimantan barat,2026-04-01,1.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.03,both,0.0,True
+kalimantan barat,2026-05-01,-0.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.28,both,0.0,True
+kalimantan barat,2026-06-01,-0.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.03,both,0.0,True
+kalimantan barat,2026-07-01,0.87,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.87,both,0.0,True
+kalimantan barat,2026-08-01,0.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.29,both,0.0,True
+kalimantan barat,2026-09-01,2.41,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.41,both,0.0,True
+kalimantan barat,2026-10-01,-0.25,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.25,both,0.0,True
+kalimantan selatan,2024-01-01,1.31,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.31,both,0.0,True
+kalimantan selatan,2024-02-01,-0.17,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.17,both,0.0,True
+kalimantan selatan,2024-03-01,1.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.6,both,0.0,True
+kalimantan selatan,2024-04-01,0.88,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.88,both,0.0,True
+kalimantan selatan,2024-05-01,-0.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.61,both,0.0,True
+kalimantan selatan,2024-06-01,-1.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.11,both,0.0,True
+kalimantan selatan,2024-07-01,-2.21,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.21,both,0.0,True
+kalimantan selatan,2024-08-01,-1.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.87,both,0.0,True
+kalimantan selatan,2024-09-01,0.43,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.43,both,0.0,True
+kalimantan selatan,2024-10-01,-0.14,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.14,both,0.0,True
+kalimantan selatan,2024-11-01,1.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.57,both,0.0,True
+kalimantan selatan,2024-12-01,1.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.52,both,0.0,True
+kalimantan selatan,2025-01-01,1.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.29,both,0.0,True
+kalimantan selatan,2025-02-01,0.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.1,both,0.0,True
+kalimantan selatan,2025-03-01,1.23,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.23,both,0.0,True
+kalimantan selatan,2025-04-01,-0.93,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.93,both,0.0,True
+kalimantan selatan,2025-05-01,-1.8,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.8,both,0.0,True
+kalimantan selatan,2025-06-01,0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.58,both,0.0,True
+kalimantan selatan,2025-07-01,-0.2,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.2,both,0.0,True
+kalimantan selatan,2025-08-01,-0.5,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.5,both,0.0,True
+kalimantan selatan,2025-09-01,0.27,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.27,both,0.0,True
+kalimantan selatan,2025-10-01,-0.2,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.2,both,0.0,True
+kalimantan selatan,2025-11-01,1.8,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.8,both,0.0,True
+kalimantan selatan,2025-12-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.1,both,0.0,True
+kalimantan selatan,2026-01-01,0.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.09,both,0.0,True
+kalimantan selatan,2026-02-01,1.7,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.7,both,0.0,True
+kalimantan selatan,2026-03-01,1.89,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.89,both,0.0,True
+kalimantan selatan,2026-04-01,-0.88,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.88,both,0.0,True
+kalimantan selatan,2026-05-01,-0.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.47,both,0.0,True
+kalimantan selatan,2026-06-01,0.51,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.51,both,0.0,True
+kalimantan selatan,2026-07-01,-0.43,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.43,both,0.0,True
+kalimantan selatan,2026-08-01,0.58,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.58,both,0.0,True
+kalimantan selatan,2026-09-01,0.82,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.82,both,0.0,True
+kalimantan selatan,2026-10-01,1.93,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.93,both,0.0,True
+kalimantan tengah,2024-01-01,0.86,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.86,both,0.0,True
+kalimantan tengah,2024-02-01,-1.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.67,both,0.0,True
+kalimantan tengah,2024-03-01,1.74,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.74,both,0.0,True
+kalimantan tengah,2024-04-01,1.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.6,both,0.0,True
+kalimantan tengah,2024-05-01,0.68,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.68,both,0.0,True
+kalimantan tengah,2024-06-01,-0.92,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.92,both,0.0,True
+kalimantan tengah,2024-07-01,-2.37,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.37,both,0.0,True
+kalimantan tengah,2024-08-01,-1.79,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.79,both,0.0,True
+kalimantan tengah,2024-09-01,-0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.05,both,0.0,True
+kalimantan tengah,2024-10-01,0.55,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.55,both,0.0,True
+kalimantan tengah,2024-11-01,0.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.87,both,0.0,True
+kalimantan tengah,2024-12-01,1.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.52,both,0.0,True
+kalimantan tengah,2025-01-01,2.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.45,both,0.0,True
+kalimantan tengah,2025-02-01,-0.72,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.72,both,0.0,True
+kalimantan tengah,2025-03-01,0.63,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.63,both,0.0,True
+kalimantan tengah,2025-04-01,-0.27,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.27,both,0.0,True
+kalimantan tengah,2025-05-01,-1.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.81,both,0.0,True
+kalimantan tengah,2025-06-01,0.55,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.55,both,0.0,True
+kalimantan tengah,2025-07-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.45,both,0.0,True
+kalimantan tengah,2025-08-01,-1.66,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.66,both,0.0,True
+kalimantan tengah,2025-09-01,0.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.49,both,0.0,True
+kalimantan tengah,2025-10-01,0.89,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.89,both,0.0,True
+kalimantan tengah,2025-11-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.12,both,0.0,True
+kalimantan tengah,2025-12-01,2.87,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.87,both,0.0,True
+kalimantan tengah,2026-01-01,0.88,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.88,both,0.0,True
+kalimantan tengah,2026-02-01,1.05,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.05,both,0.0,True
+kalimantan tengah,2026-03-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.35,both,0.0,True
+kalimantan tengah,2026-04-01,0.37,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.37,both,0.0,True
+kalimantan tengah,2026-05-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.13,both,0.0,True
+kalimantan tengah,2026-06-01,-0.34,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.34,both,0.0,True
+kalimantan tengah,2026-07-01,0.32,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.32,both,0.0,True
+kalimantan tengah,2026-08-01,-0.04,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.04,both,0.0,True
+kalimantan tengah,2026-09-01,0.9,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.9,both,0.0,True
+kalimantan tengah,2026-10-01,1.76,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.76,both,0.0,True
+kalimantan timur,2024-01-01,0.93,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.93,both,0.0,True
+kalimantan timur,2024-02-01,0.39,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.39,both,0.0,True
+kalimantan timur,2024-03-01,1.64,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.64,both,0.0,True
+kalimantan timur,2024-04-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.35,both,0.0,True
+kalimantan timur,2024-05-01,0.2,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.2,both,0.0,True
+kalimantan timur,2024-06-01,-0.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.44,both,0.0,True
+kalimantan timur,2024-07-01,-1.51,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.51,both,0.0,True
+kalimantan timur,2024-08-01,-1.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.07,both,0.0,True
+kalimantan timur,2024-09-01,0.31,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.31,both,0.0,True
+kalimantan timur,2024-10-01,-1.03,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.03,both,0.0,True
+kalimantan timur,2024-11-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.13,both,0.0,True
+kalimantan timur,2024-12-01,1.38,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.38,both,0.0,True
+kalimantan timur,2025-01-01,1.9,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.9,both,0.0,True
+kalimantan timur,2025-02-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.13,both,0.0,True
+kalimantan timur,2025-03-01,2.56,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.56,both,0.0,True
+kalimantan timur,2025-04-01,0.73,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.73,both,0.0,True
+kalimantan timur,2025-05-01,-2.37,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.37,both,0.0,True
+kalimantan timur,2025-06-01,0.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.71,both,0.0,True
+kalimantan timur,2025-07-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.6,both,0.0,True
+kalimantan timur,2025-08-01,-0.72,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.72,both,0.0,True
+kalimantan timur,2025-09-01,-0.42,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.42,both,0.0,True
+kalimantan timur,2025-10-01,-1.07,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.07,both,0.0,True
+kalimantan timur,2025-11-01,0.67,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.67,both,0.0,True
+kalimantan timur,2025-12-01,1.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.91,both,0.0,True
+kalimantan timur,2026-01-01,-0.23,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.23,both,0.0,True
+kalimantan timur,2026-02-01,1.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.14,both,0.0,True
+kalimantan timur,2026-03-01,1.99,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.99,both,0.0,True
+kalimantan timur,2026-04-01,-0.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.14,both,0.0,True
+kalimantan timur,2026-05-01,-0.49,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.49,both,0.0,True
+kalimantan timur,2026-06-01,0.17,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.17,both,0.0,True
+kalimantan timur,2026-07-01,-0.53,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.53,both,0.0,True
+kalimantan timur,2026-08-01,0.83,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.83,both,0.0,True
+kalimantan timur,2026-09-01,0.9,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.9,both,0.0,True
+kalimantan timur,2026-10-01,-0.18,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.18,both,0.0,True
+kalimantan utara,2024-01-01,0.55,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.55,both,0.0,True
+kalimantan utara,2024-02-01,-0.24,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.24,both,0.0,True
+kalimantan utara,2024-03-01,1.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.42,both,0.0,True
+kalimantan utara,2024-04-01,0.53,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.53,both,0.0,True
+kalimantan utara,2024-05-01,0.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.02,both,0.0,True
+kalimantan utara,2024-06-01,-0.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.35,both,0.0,True
+kalimantan utara,2024-07-01,-0.59,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.59,both,0.0,True
+kalimantan utara,2024-08-01,-1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.19,both,0.0,True
+kalimantan utara,2024-09-01,-0.58,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.58,both,0.0,True
+kalimantan utara,2024-10-01,0.31,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.31,both,0.0,True
+kalimantan utara,2024-11-01,-0.76,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.76,both,0.0,True
+kalimantan utara,2024-12-01,1.84,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.84,both,0.0,True
+kalimantan utara,2025-01-01,1.79,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.79,both,0.0,True
+kalimantan utara,2025-02-01,0.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.29,both,0.0,True
+kalimantan utara,2025-03-01,1.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.41,both,0.0,True
+kalimantan utara,2025-04-01,-0.87,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.87,both,0.0,True
+kalimantan utara,2025-05-01,-0.55,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.55,both,0.0,True
+kalimantan utara,2025-06-01,-0.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.48,both,0.0,True
+kalimantan utara,2025-07-01,1.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.49,both,0.0,True
+kalimantan utara,2025-08-01,-0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.58,both,0.0,True
+kalimantan utara,2025-09-01,-0.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.48,both,0.0,True
+kalimantan utara,2025-10-01,-0.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.53,both,0.0,True
+kalimantan utara,2025-11-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.21,both,0.0,True
+kalimantan utara,2025-12-01,1.08,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.08,both,0.0,True
+kalimantan utara,2026-01-01,-0.27,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.27,both,0.0,True
+kalimantan utara,2026-02-01,0.96,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.96,both,0.0,True
+kalimantan utara,2026-03-01,1.84,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.84,both,0.0,True
+kalimantan utara,2026-04-01,-0.6,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.6,both,0.0,True
+kalimantan utara,2026-05-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.46,both,0.0,True
+kalimantan utara,2026-06-01,1.01,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.01,both,0.0,True
+kalimantan utara,2026-07-01,-2.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.28,both,0.0,True
+kalimantan utara,2026-08-01,0.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.09,both,0.0,True
+kalimantan utara,2026-09-01,1.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.31,both,0.0,True
+kalimantan utara,2026-10-01,1.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.02,both,0.0,True
+kepulauan bangka belitung,2024-01-01,0.32,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.32,both,0.0,True
+kepulauan bangka belitung,2024-02-01,1.54,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.54,both,0.0,True
+kepulauan bangka belitung,2024-03-01,0.25,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.25,both,0.0,True
+kepulauan bangka belitung,2024-04-01,0.68,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.68,both,0.0,True
+kepulauan bangka belitung,2024-05-01,-1.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.01,both,0.0,True
+kepulauan bangka belitung,2024-06-01,-1.62,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.62,both,0.0,True
+kepulauan bangka belitung,2024-07-01,-1.72,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.72,both,0.0,True
+kepulauan bangka belitung,2024-08-01,0.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.52,both,0.0,True
+kepulauan bangka belitung,2024-09-01,-0.89,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.89,both,0.0,True
+kepulauan bangka belitung,2024-10-01,-0.49,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.49,both,0.0,True
+kepulauan bangka belitung,2024-11-01,-0.34,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.34,both,0.0,True
+kepulauan bangka belitung,2024-12-01,2.3,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.3,both,0.0,True
+kepulauan bangka belitung,2025-01-01,3.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.62,both,0.0,True
+kepulauan bangka belitung,2025-02-01,-0.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.71,both,0.0,True
+kepulauan bangka belitung,2025-03-01,-0.8,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.8,both,0.0,True
+kepulauan bangka belitung,2025-04-01,2.33,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.33,both,0.0,True
+kepulauan bangka belitung,2025-05-01,-3.39,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-3.39,both,0.0,True
+kepulauan bangka belitung,2025-06-01,0.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.91,both,0.0,True
+kepulauan bangka belitung,2025-07-01,1.98,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.98,both,0.0,True
+kepulauan bangka belitung,2025-08-01,-1.2,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.2,both,0.0,True
+kepulauan bangka belitung,2025-09-01,1.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.36,both,0.0,True
+kepulauan bangka belitung,2025-10-01,1.15,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.15,both,0.0,True
+kepulauan bangka belitung,2025-11-01,0.94,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.94,both,0.0,True
+kepulauan bangka belitung,2025-12-01,1.38,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.38,both,0.0,True
+kepulauan bangka belitung,2026-01-01,0.8,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.8,both,0.0,True
+kepulauan bangka belitung,2026-02-01,-2.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.47,both,0.0,True
+kepulauan bangka belitung,2026-03-01,1.11,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.11,both,0.0,True
+kepulauan bangka belitung,2026-04-01,0.41,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.41,both,0.0,True
+kepulauan bangka belitung,2026-05-01,-0.64,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.64,both,0.0,True
+kepulauan bangka belitung,2026-06-01,0.16,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.16,both,0.0,True
+kepulauan bangka belitung,2026-07-01,0.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.28,both,0.0,True
+kepulauan bangka belitung,2026-08-01,2.42,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.42,both,0.0,True
+kepulauan bangka belitung,2026-09-01,2.4,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.4,both,0.0,True
+kepulauan bangka belitung,2026-10-01,-1.61,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.61,both,0.0,True
+kepulauan riau,2024-01-01,1.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.11,both,0.0,True
+kepulauan riau,2024-02-01,-0.83,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.83,both,0.0,True
+kepulauan riau,2024-03-01,1.26,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.26,both,0.0,True
+kepulauan riau,2024-04-01,-1.3,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.3,both,0.0,True
+kepulauan riau,2024-05-01,1.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.87,both,0.0,True
+kepulauan riau,2024-06-01,0.54,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.54,both,0.0,True
+kepulauan riau,2024-07-01,-1.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.6,both,0.0,True
+kepulauan riau,2024-08-01,-1.27,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.27,both,0.0,True
+kepulauan riau,2024-09-01,-0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.05,both,0.0,True
+kepulauan riau,2024-10-01,-0.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.61,both,0.0,True
+kepulauan riau,2024-11-01,0.59,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.59,both,0.0,True
+kepulauan riau,2024-12-01,2.4,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.4,both,0.0,True
+kepulauan riau,2025-01-01,2.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.84,both,0.0,True
+kepulauan riau,2025-02-01,-1.17,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.17,both,0.0,True
+kepulauan riau,2025-03-01,-0.31,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.31,both,0.0,True
+kepulauan riau,2025-04-01,0.73,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.73,both,0.0,True
+kepulauan riau,2025-05-01,-2.26,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.26,both,0.0,True
+kepulauan riau,2025-06-01,-0.69,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.69,both,0.0,True
+kepulauan riau,2025-07-01,0.44,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.44,both,0.0,True
+kepulauan riau,2025-08-01,0.92,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.92,both,0.0,True
+kepulauan riau,2025-09-01,2.01,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.01,both,0.0,True
+kepulauan riau,2025-10-01,-0.26,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.26,both,0.0,True
+kepulauan riau,2025-11-01,-0.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.41,both,0.0,True
+kepulauan riau,2025-12-01,3.46,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.46,both,0.0,True
+kepulauan riau,2026-01-01,-1.65,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.65,both,0.0,True
+kepulauan riau,2026-02-01,0.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.35,both,0.0,True
+kepulauan riau,2026-03-01,0.49,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.49,both,0.0,True
+kepulauan riau,2026-04-01,-0.41,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.41,both,0.0,True
+kepulauan riau,2026-05-01,1.4,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.4,both,0.0,True
+kepulauan riau,2026-06-01,0.42,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.42,both,0.0,True
+kepulauan riau,2026-07-01,-0.39,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.39,both,0.0,True
+kepulauan riau,2026-08-01,-0.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.52,both,0.0,True
+kepulauan riau,2026-09-01,1.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.02,both,0.0,True
+kepulauan riau,2026-10-01,1.65,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.65,both,0.0,True
+lampung,2024-01-01,-0.86,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.86,both,0.0,True
+lampung,2024-02-01,1.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.42,both,0.0,True
+lampung,2024-03-01,0.69,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.69,both,0.0,True
+lampung,2024-04-01,-0.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.44,both,0.0,True
+lampung,2024-05-01,-0.16,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.16,both,0.0,True
+lampung,2024-06-01,-0.99,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.99,both,0.0,True
+lampung,2024-07-01,-1.24,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.24,both,0.0,True
+lampung,2024-08-01,-0.95,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.95,both,0.0,True
+lampung,2024-09-01,-1.14,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.14,both,0.0,True
+lampung,2024-10-01,0.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.67,both,0.0,True
+lampung,2024-11-01,1.3,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.3,both,0.0,True
+lampung,2024-12-01,1.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.6,both,0.0,True
+lampung,2025-01-01,1.85,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.85,both,0.0,True
+lampung,2025-02-01,-0.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.71,both,0.0,True
+lampung,2025-03-01,2.8,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.8,both,0.0,True
+lampung,2025-04-01,0.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.47,both,0.0,True
+lampung,2025-05-01,-2.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.1,both,0.0,True
+lampung,2025-06-01,0.08,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.08,both,0.0,True
+lampung,2025-07-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.45,both,0.0,True
+lampung,2025-08-01,-0.82,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.82,both,0.0,True
+lampung,2025-09-01,-0.03,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.03,both,0.0,True
+lampung,2025-10-01,-0.01,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.01,both,0.0,True
+lampung,2025-11-01,0.65,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.65,both,0.0,True
+lampung,2025-12-01,1.78,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.78,both,0.0,True
+lampung,2026-01-01,-0.87,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.87,both,0.0,True
+lampung,2026-02-01,0.83,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.83,both,0.0,True
+lampung,2026-03-01,0.33,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.33,both,0.0,True
+lampung,2026-04-01,1.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.02,both,0.0,True
+lampung,2026-05-01,1.74,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.74,both,0.0,True
+lampung,2026-06-01,0.43,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.43,both,0.0,True
+lampung,2026-07-01,-2.21,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.21,both,0.0,True
+lampung,2026-08-01,-0.05,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.05,both,0.0,True
+lampung,2026-09-01,0.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.28,both,0.0,True
+lampung,2026-10-01,1.5,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.5,both,0.0,True
+maluku,2024-01-01,0.83,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.83,both,0.0,True
+maluku,2024-02-01,-3.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.6,both,0.0,True
+maluku,2024-03-01,-2.24,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.24,both,0.0,True
+maluku,2024-04-01,0.37,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.37,both,0.0,True
+maluku,2024-05-01,5.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,5.12,both,0.0,True
+maluku,2024-06-01,3.41,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,3.41,both,0.0,True
+maluku,2024-07-01,-2.75,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.75,both,0.0,True
+maluku,2024-08-01,-2.48,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.48,both,0.0,True
+maluku,2024-09-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.46,both,0.0,True
+maluku,2024-10-01,2.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.18,both,0.0,True
+maluku,2024-11-01,0.32,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.32,both,0.0,True
+maluku,2024-12-01,-1.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.1,both,0.0,True
+maluku,2025-01-01,3.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.41,both,0.0,True
+maluku,2025-02-01,0.08,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.08,both,0.0,True
+maluku,2025-03-01,1.39,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.39,both,0.0,True
+maluku,2025-04-01,-3.31,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-3.31,both,0.0,True
+maluku,2025-05-01,1.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.62,both,0.0,True
+maluku,2025-06-01,3.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.62,both,0.0,True
+maluku,2025-07-01,1.57,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.57,both,0.0,True
+maluku,2025-08-01,-0.44,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.44,both,0.0,True
+maluku,2025-09-01,-1.39,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.39,both,0.0,True
+maluku,2025-10-01,-0.79,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.79,both,0.0,True
+maluku,2025-11-01,-0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.58,both,0.0,True
+maluku,2025-12-01,1.88,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.88,both,0.0,True
+maluku,2026-01-01,2.73,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.73,both,0.0,True
+maluku,2026-02-01,0.95,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.95,both,0.0,True
+maluku,2026-03-01,-2.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.52,both,0.0,True
+maluku,2026-04-01,-2.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.14,both,0.0,True
+maluku,2026-05-01,2.15,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.15,both,0.0,True
+maluku,2026-06-01,3.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,3.02,both,0.0,True
+maluku,2026-07-01,-2.44,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.44,both,0.0,True
+maluku,2026-08-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.1,both,0.0,True
+maluku,2026-09-01,-0.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.02,both,0.0,True
+maluku,2026-10-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.13,both,0.0,True
+maluku utara,2024-01-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.6,both,0.0,True
+maluku utara,2024-02-01,-1.99,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.99,both,0.0,True
+maluku utara,2024-03-01,1.41,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.41,both,0.0,True
+maluku utara,2024-04-01,1.48,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.48,both,0.0,True
+maluku utara,2024-05-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.35,both,0.0,True
+maluku utara,2024-06-01,1.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.04,both,0.0,True
+maluku utara,2024-07-01,-0.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.11,both,0.0,True
+maluku utara,2024-08-01,-0.71,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.71,both,0.0,True
+maluku utara,2024-09-01,2.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.19,both,0.0,True
+maluku utara,2024-10-01,-3.86,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.86,both,0.0,True
+maluku utara,2024-11-01,0.98,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.98,both,0.0,True
+maluku utara,2024-12-01,1.32,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.32,both,0.0,True
+maluku utara,2025-01-01,-1.88,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.88,both,0.0,True
+maluku utara,2025-02-01,0.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.47,both,0.0,True
+maluku utara,2025-03-01,4.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.49,both,0.0,True
+maluku utara,2025-04-01,1.76,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.76,both,0.0,True
+maluku utara,2025-05-01,-2.73,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.73,both,0.0,True
+maluku utara,2025-06-01,2.51,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.51,both,0.0,True
+maluku utara,2025-07-01,0.93,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.93,both,0.0,True
+maluku utara,2025-08-01,-5.75,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-5.75,both,0.0,True
+maluku utara,2025-09-01,-0.4,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.4,both,0.0,True
+maluku utara,2025-10-01,-0.18,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.18,both,0.0,True
+maluku utara,2025-11-01,2.27,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.27,both,0.0,True
+maluku utara,2025-12-01,-0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.36,both,0.0,True
+maluku utara,2026-01-01,4.41,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,4.41,both,0.0,True
+maluku utara,2026-02-01,2.68,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.68,both,0.0,True
+maluku utara,2026-03-01,-0.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.2,both,0.0,True
+maluku utara,2026-04-01,-0.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.2,both,0.0,True
+maluku utara,2026-05-01,-0.87,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.87,both,0.0,True
+maluku utara,2026-06-01,5.36,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,5.36,both,0.0,True
+maluku utara,2026-07-01,-2.16,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.16,both,0.0,True
+maluku utara,2026-08-01,-2.04,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.04,both,0.0,True
+maluku utara,2026-09-01,1.65,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.65,both,0.0,True
+maluku utara,2026-10-01,1.81,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.81,both,0.0,True
+nusa tenggara barat,2024-01-01,0.07,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.07,both,0.0,True
+nusa tenggara barat,2024-02-01,0.15,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.15,both,0.0,True
+nusa tenggara barat,2024-03-01,1.99,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.99,both,0.0,True
+nusa tenggara barat,2024-04-01,-0.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.42,both,0.0,True
+nusa tenggara barat,2024-05-01,-2.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.08,both,0.0,True
+nusa tenggara barat,2024-06-01,-1.43,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.43,both,0.0,True
+nusa tenggara barat,2024-07-01,-1.68,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.68,both,0.0,True
+nusa tenggara barat,2024-08-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.13,both,0.0,True
+nusa tenggara barat,2024-09-01,-0.38,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.38,both,0.0,True
+nusa tenggara barat,2024-10-01,-0.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.08,both,0.0,True
+nusa tenggara barat,2024-11-01,1.56,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.56,both,0.0,True
+nusa tenggara barat,2024-12-01,1.62,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.62,both,0.0,True
+nusa tenggara barat,2025-01-01,3.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.1,both,0.0,True
+nusa tenggara barat,2025-02-01,-1.18,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.18,both,0.0,True
+nusa tenggara barat,2025-03-01,2.03,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.03,both,0.0,True
+nusa tenggara barat,2025-04-01,-0.88,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.88,both,0.0,True
+nusa tenggara barat,2025-05-01,-2.24,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.24,both,0.0,True
+nusa tenggara barat,2025-06-01,1.55,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.55,both,0.0,True
+nusa tenggara barat,2025-07-01,0.39,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.39,both,0.0,True
+nusa tenggara barat,2025-08-01,-1.86,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.86,both,0.0,True
+nusa tenggara barat,2025-09-01,0.28,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.28,both,0.0,True
+nusa tenggara barat,2025-10-01,0.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.13,both,0.0,True
+nusa tenggara barat,2025-11-01,0.64,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.64,both,0.0,True
+nusa tenggara barat,2025-12-01,2.02,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.02,both,0.0,True
+nusa tenggara barat,2026-01-01,0.27,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.27,both,0.0,True
+nusa tenggara barat,2026-02-01,1.77,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.77,both,0.0,True
+nusa tenggara barat,2026-03-01,2.3,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.3,both,0.0,True
+nusa tenggara barat,2026-04-01,-1.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.38,both,0.0,True
+nusa tenggara barat,2026-05-01,-0.68,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.68,both,0.0,True
+nusa tenggara barat,2026-06-01,0.45,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.45,both,0.0,True
+nusa tenggara barat,2026-07-01,-2.01,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.01,both,0.0,True
+nusa tenggara barat,2026-08-01,1.44,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.44,both,0.0,True
+nusa tenggara barat,2026-09-01,0.9,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.9,both,0.0,True
+nusa tenggara barat,2026-10-01,-2.11,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.11,both,0.0,True
+nusa tenggara timur,2024-01-01,3.22,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,3.22,both,0.0,True
+nusa tenggara timur,2024-02-01,-0.77,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.77,both,0.0,True
+nusa tenggara timur,2024-03-01,1.46,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.46,both,0.0,True
+nusa tenggara timur,2024-04-01,0.25,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.25,both,0.0,True
+nusa tenggara timur,2024-05-01,-0.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.67,both,0.0,True
+nusa tenggara timur,2024-06-01,-1.27,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.27,both,0.0,True
+nusa tenggara timur,2024-07-01,-1.36,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.36,both,0.0,True
+nusa tenggara timur,2024-08-01,-0.89,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.89,both,0.0,True
+nusa tenggara timur,2024-09-01,-0.24,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.24,both,0.0,True
+nusa tenggara timur,2024-10-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.36,both,0.0,True
+nusa tenggara timur,2024-11-01,0.47,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.47,both,0.0,True
+nusa tenggara timur,2024-12-01,2.3,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.3,both,0.0,True
+nusa tenggara timur,2025-01-01,3.95,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.95,both,0.0,True
+nusa tenggara timur,2025-02-01,1.2,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.2,both,0.0,True
+nusa tenggara timur,2025-03-01,-1.35,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.35,both,0.0,True
+nusa tenggara timur,2025-04-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.19,both,0.0,True
+nusa tenggara timur,2025-05-01,-1.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.53,both,0.0,True
+nusa tenggara timur,2025-06-01,-0.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.81,both,0.0,True
+nusa tenggara timur,2025-07-01,2.3,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.3,both,0.0,True
+nusa tenggara timur,2025-08-01,-1.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.34,both,0.0,True
+nusa tenggara timur,2025-09-01,-1.68,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.68,both,0.0,True
+nusa tenggara timur,2025-10-01,-0.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.84,both,0.0,True
+nusa tenggara timur,2025-11-01,0.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.81,both,0.0,True
+nusa tenggara timur,2025-12-01,2.04,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.04,both,0.0,True
+nusa tenggara timur,2026-01-01,1.99,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.99,both,0.0,True
+nusa tenggara timur,2026-02-01,0.61,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.61,both,0.0,True
+nusa tenggara timur,2026-03-01,0.33,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.33,both,0.0,True
+nusa tenggara timur,2026-04-01,0.65,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.65,both,0.0,True
+nusa tenggara timur,2026-05-01,-1.48,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.48,both,0.0,True
+nusa tenggara timur,2026-06-01,1.15,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.15,both,0.0,True
+nusa tenggara timur,2026-07-01,-0.8,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.8,both,0.0,True
+nusa tenggara timur,2026-08-01,-1.25,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.25,both,0.0,True
+nusa tenggara timur,2026-09-01,-1.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.31,both,0.0,True
+nusa tenggara timur,2026-10-01,0.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.14,both,0.0,True
+papua,2024-01-01,1.03,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.03,both,0.0,True
+papua,2024-02-01,-1.89,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.89,both,0.0,True
+papua,2024-03-01,-0.88,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.88,both,0.0,True
+papua,2024-04-01,2.77,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.77,both,0.0,True
+papua,2024-05-01,2.8,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.8,both,0.0,True
+papua,2024-06-01,0.0,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.0,both,0.0,True
+papua,2024-07-01,-2.49,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.49,both,0.0,True
+papua,2024-08-01,0.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.1,both,0.0,True
+papua,2024-09-01,-1.58,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.58,both,0.0,True
+papua,2024-10-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.13,both,0.0,True
+papua,2024-11-01,4.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,4.42,both,0.0,True
+papua,2024-12-01,-0.06,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.06,both,0.0,True
+papua,2025-01-01,3.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.41,both,0.0,True
+papua,2025-02-01,0.82,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.82,both,0.0,True
+papua,2025-03-01,-3.02,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-3.02,both,0.0,True
+papua,2025-04-01,0.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.12,both,0.0,True
+papua,2025-05-01,0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.58,both,0.0,True
+papua,2025-06-01,-1.52,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.52,both,0.0,True
+papua,2025-07-01,0.24,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.24,both,0.0,True
+papua,2025-08-01,-1.9,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.9,both,0.0,True
+papua,2025-09-01,-0.79,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.79,both,0.0,True
+papua,2025-10-01,-1.22,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.22,both,0.0,True
+papua,2025-11-01,3.37,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.37,both,0.0,True
+papua,2025-12-01,4.51,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.51,both,0.0,True
+papua,2026-01-01,0.32,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.32,both,0.0,True
+papua,2026-02-01,0.11,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.11,both,0.0,True
+papua,2026-03-01,1.24,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.24,both,0.0,True
+papua,2026-04-01,2.45,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.45,both,0.0,True
+papua,2026-05-01,-2.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.35,both,0.0,True
+papua,2026-06-01,1.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.03,both,0.0,True
+papua,2026-07-01,-4.3,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-4.3,both,0.0,True
+papua,2026-08-01,-1.65,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.65,both,0.0,True
+papua,2026-09-01,0.99,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.99,both,0.0,True
+papua,2026-10-01,1.24,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.24,both,0.0,True
+papua barat,2024-01-01,4.4,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,4.4,both,0.0,True
+papua barat,2024-02-01,0.16,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.16,both,0.0,True
+papua barat,2024-03-01,1.34,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.34,both,0.0,True
+papua barat,2024-04-01,-0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.05,both,0.0,True
+papua barat,2024-05-01,3.77,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,3.77,both,0.0,True
+papua barat,2024-06-01,-1.29,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.29,both,0.0,True
+papua barat,2024-07-01,-0.68,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.68,both,0.0,True
+papua barat,2024-08-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.57,both,0.0,True
+papua barat,2024-09-01,-2.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.12,both,0.0,True
+papua barat,2024-10-01,-1.91,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.91,both,0.0,True
+papua barat,2024-11-01,2.22,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.22,both,0.0,True
+papua barat,2024-12-01,1.78,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.78,both,0.0,True
+papua barat,2025-01-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.21,both,0.0,True
+papua barat,2025-02-01,-4.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-4.81,both,0.0,True
+papua barat,2025-03-01,0.07,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.07,both,0.0,True
+papua barat,2025-04-01,0.97,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.97,both,0.0,True
+papua barat,2025-05-01,-1.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.81,both,0.0,True
+papua barat,2025-06-01,0.78,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.78,both,0.0,True
+papua barat,2025-07-01,4.75,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.75,both,0.0,True
+papua barat,2025-08-01,-2.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.48,both,0.0,True
+papua barat,2025-09-01,1.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.34,both,0.0,True
+papua barat,2025-10-01,-1.18,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.18,both,0.0,True
+papua barat,2025-11-01,0.15,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.15,both,0.0,True
+papua barat,2025-12-01,4.62,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.62,both,0.0,True
+papua barat,2026-01-01,1.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.2,both,0.0,True
+papua barat,2026-02-01,-2.21,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.21,both,0.0,True
+papua barat,2026-03-01,-0.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.38,both,0.0,True
+papua barat,2026-04-01,1.86,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.86,both,0.0,True
+papua barat,2026-05-01,-0.7,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.7,both,0.0,True
+papua barat,2026-06-01,1.78,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.78,both,0.0,True
+papua barat,2026-07-01,-0.32,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.32,both,0.0,True
+papua barat,2026-08-01,-3.42,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-3.42,both,0.0,True
+papua barat,2026-09-01,2.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.09,both,0.0,True
+papua barat,2026-10-01,2.63,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.63,both,0.0,True
+riau,2024-01-01,-0.24,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.24,both,0.0,True
+riau,2024-02-01,1.76,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.76,both,0.0,True
+riau,2024-03-01,2.29,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.29,both,0.0,True
+riau,2024-04-01,-1.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.23,both,0.0,True
+riau,2024-05-01,1.03,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.03,both,0.0,True
+riau,2024-06-01,-0.74,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.74,both,0.0,True
+riau,2024-07-01,-3.63,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.63,both,0.0,True
+riau,2024-08-01,-1.45,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.45,both,0.0,True
+riau,2024-09-01,-1.41,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.41,both,0.0,True
+riau,2024-10-01,-0.12,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.12,both,0.0,True
+riau,2024-11-01,0.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.87,both,0.0,True
+riau,2024-12-01,2.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.04,both,0.0,True
+riau,2025-01-01,4.28,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.28,both,0.0,True
+riau,2025-02-01,-1.17,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.17,both,0.0,True
+riau,2025-03-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.36,both,0.0,True
+riau,2025-04-01,2.05,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.05,both,0.0,True
+riau,2025-05-01,-3.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-3.48,both,0.0,True
+riau,2025-06-01,-1.12,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.12,both,0.0,True
+riau,2025-07-01,2.05,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.05,both,0.0,True
+riau,2025-08-01,2.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.47,both,0.0,True
+riau,2025-09-01,3.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.71,both,0.0,True
+riau,2025-10-01,-1.4,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.4,both,0.0,True
+riau,2025-11-01,-1.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.29,both,0.0,True
+riau,2025-12-01,3.7,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.7,both,0.0,True
+riau,2026-01-01,-2.56,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.56,both,0.0,True
+riau,2026-02-01,-0.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.02,both,0.0,True
+riau,2026-03-01,-0.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.52,both,0.0,True
+riau,2026-04-01,-0.12,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.12,both,0.0,True
+riau,2026-05-01,1.85,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.85,both,0.0,True
+riau,2026-06-01,0.23,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.23,both,0.0,True
+riau,2026-07-01,-0.43,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.43,both,0.0,True
+riau,2026-08-01,0.5,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.5,both,0.0,True
+riau,2026-09-01,2.16,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.16,both,0.0,True
+riau,2026-10-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.6,both,0.0,True
+sulawesi barat,2024-01-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.19,both,0.0,True
+sulawesi barat,2024-02-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.19,both,0.0,True
+sulawesi barat,2024-03-01,1.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.33,both,0.0,True
+sulawesi barat,2024-04-01,-1.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.23,both,0.0,True
+sulawesi barat,2024-05-01,-0.4,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.4,both,0.0,True
+sulawesi barat,2024-06-01,2.42,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.42,both,0.0,True
+sulawesi barat,2024-07-01,-1.82,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.82,both,0.0,True
+sulawesi barat,2024-08-01,-0.94,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.94,both,0.0,True
+sulawesi barat,2024-09-01,0.74,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.74,both,0.0,True
+sulawesi barat,2024-10-01,0.41,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.41,both,0.0,True
+sulawesi barat,2024-11-01,-0.79,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.79,both,0.0,True
+sulawesi barat,2024-12-01,2.17,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.17,both,0.0,True
+sulawesi barat,2025-01-01,1.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.84,both,0.0,True
+sulawesi barat,2025-02-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.13,both,0.0,True
+sulawesi barat,2025-03-01,2.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.21,both,0.0,True
+sulawesi barat,2025-04-01,2.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.14,both,0.0,True
+sulawesi barat,2025-05-01,-0.94,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.94,both,0.0,True
+sulawesi barat,2025-06-01,0.51,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.51,both,0.0,True
+sulawesi barat,2025-07-01,1.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.34,both,0.0,True
+sulawesi barat,2025-08-01,-0.87,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.87,both,0.0,True
+sulawesi barat,2025-09-01,-0.54,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.54,both,0.0,True
+sulawesi barat,2025-10-01,-0.82,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.82,both,0.0,True
+sulawesi barat,2025-11-01,-0.97,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.97,both,0.0,True
+sulawesi barat,2025-12-01,1.7,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.7,both,0.0,True
+sulawesi barat,2026-01-01,1.74,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.74,both,0.0,True
+sulawesi barat,2026-02-01,0.33,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.33,both,0.0,True
+sulawesi barat,2026-03-01,0.23,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.23,both,0.0,True
+sulawesi barat,2026-04-01,0.02,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.02,both,0.0,True
+sulawesi barat,2026-05-01,-0.57,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.57,both,0.0,True
+sulawesi barat,2026-06-01,0.61,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.61,both,0.0,True
+sulawesi barat,2026-07-01,0.16,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.16,both,0.0,True
+sulawesi barat,2026-08-01,-0.3,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.3,both,0.0,True
+sulawesi barat,2026-09-01,0.77,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.77,both,0.0,True
+sulawesi barat,2026-10-01,0.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.31,both,0.0,True
+sulawesi selatan,2024-01-01,1.0,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.0,both,0.0,True
+sulawesi selatan,2024-02-01,0.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.87,both,0.0,True
+sulawesi selatan,2024-03-01,1.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.05,both,0.0,True
+sulawesi selatan,2024-04-01,-0.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.04,both,0.0,True
+sulawesi selatan,2024-05-01,-0.83,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.83,both,0.0,True
+sulawesi selatan,2024-06-01,-0.99,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.99,both,0.0,True
+sulawesi selatan,2024-07-01,-1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.19,both,0.0,True
+sulawesi selatan,2024-08-01,-0.73,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.73,both,0.0,True
+sulawesi selatan,2024-09-01,-0.75,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.75,both,0.0,True
+sulawesi selatan,2024-10-01,-0.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.08,both,0.0,True
+sulawesi selatan,2024-11-01,0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.05,both,0.0,True
+sulawesi selatan,2024-12-01,1.27,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.27,both,0.0,True
+sulawesi selatan,2025-01-01,1.79,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.79,both,0.0,True
+sulawesi selatan,2025-02-01,-0.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.91,both,0.0,True
+sulawesi selatan,2025-03-01,3.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.34,both,0.0,True
+sulawesi selatan,2025-04-01,1.18,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.18,both,0.0,True
+sulawesi selatan,2025-05-01,-1.79,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.79,both,0.0,True
+sulawesi selatan,2025-06-01,-0.23,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.23,both,0.0,True
+sulawesi selatan,2025-07-01,2.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.34,both,0.0,True
+sulawesi selatan,2025-08-01,-0.04,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.04,both,0.0,True
+sulawesi selatan,2025-09-01,-0.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.84,both,0.0,True
+sulawesi selatan,2025-10-01,-1.05,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.05,both,0.0,True
+sulawesi selatan,2025-11-01,-0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.58,both,0.0,True
+sulawesi selatan,2025-12-01,1.64,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.64,both,0.0,True
+sulawesi selatan,2026-01-01,0.75,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.75,both,0.0,True
+sulawesi selatan,2026-02-01,2.53,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.53,both,0.0,True
+sulawesi selatan,2026-03-01,2.37,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.37,both,0.0,True
+sulawesi selatan,2026-04-01,-0.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.19,both,0.0,True
+sulawesi selatan,2026-05-01,-0.76,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.76,both,0.0,True
+sulawesi selatan,2026-06-01,0.11,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.11,both,0.0,True
+sulawesi selatan,2026-07-01,-1.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.52,both,0.0,True
+sulawesi selatan,2026-08-01,-0.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.03,both,0.0,True
+sulawesi selatan,2026-09-01,2.16,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.16,both,0.0,True
+sulawesi selatan,2026-10-01,2.03,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.03,both,0.0,True
+sulawesi tengah,2024-01-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.21,both,0.0,True
+sulawesi tengah,2024-02-01,1.45,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.45,both,0.0,True
+sulawesi tengah,2024-03-01,2.13,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.13,both,0.0,True
+sulawesi tengah,2024-04-01,-0.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.61,both,0.0,True
+sulawesi tengah,2024-05-01,-0.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.11,both,0.0,True
+sulawesi tengah,2024-06-01,0.38,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.38,both,0.0,True
+sulawesi tengah,2024-07-01,-1.73,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.73,both,0.0,True
+sulawesi tengah,2024-08-01,-1.82,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.82,both,0.0,True
+sulawesi tengah,2024-09-01,-0.18,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.18,both,0.0,True
+sulawesi tengah,2024-10-01,-0.43,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.43,both,0.0,True
+sulawesi tengah,2024-11-01,-0.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.67,both,0.0,True
+sulawesi tengah,2024-12-01,1.19,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.19,both,0.0,True
+sulawesi tengah,2025-01-01,1.65,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.65,both,0.0,True
+sulawesi tengah,2025-02-01,0.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.84,both,0.0,True
+sulawesi tengah,2025-03-01,4.26,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.26,both,0.0,True
+sulawesi tengah,2025-04-01,1.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.36,both,0.0,True
+sulawesi tengah,2025-05-01,-1.3,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.3,both,0.0,True
+sulawesi tengah,2025-06-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.13,both,0.0,True
+sulawesi tengah,2025-07-01,3.52,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.52,both,0.0,True
+sulawesi tengah,2025-08-01,-0.07,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.07,both,0.0,True
+sulawesi tengah,2025-09-01,-1.03,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.03,both,0.0,True
+sulawesi tengah,2025-10-01,-0.6,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.6,both,0.0,True
+sulawesi tengah,2025-11-01,-1.9,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.9,both,0.0,True
+sulawesi tengah,2025-12-01,-0.15,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.15,both,0.0,True
+sulawesi tengah,2026-01-01,-0.31,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.31,both,0.0,True
+sulawesi tengah,2026-02-01,2.48,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.48,both,0.0,True
+sulawesi tengah,2026-03-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.47,both,0.0,True
+sulawesi tengah,2026-04-01,0.82,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.82,both,0.0,True
+sulawesi tengah,2026-05-01,-0.5,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.5,both,0.0,True
+sulawesi tengah,2026-06-01,3.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,3.19,both,0.0,True
+sulawesi tengah,2026-07-01,-0.11,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.11,both,0.0,True
+sulawesi tengah,2026-08-01,-0.85,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.85,both,0.0,True
+sulawesi tengah,2026-09-01,1.91,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.91,both,0.0,True
+sulawesi tengah,2026-10-01,1.59,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.59,both,0.0,True
+sulawesi tenggara,2024-01-01,0.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.35,both,0.0,True
+sulawesi tenggara,2024-02-01,0.16,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.16,both,0.0,True
+sulawesi tenggara,2024-03-01,2.38,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.38,both,0.0,True
+sulawesi tenggara,2024-04-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.57,both,0.0,True
+sulawesi tenggara,2024-05-01,0.72,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.72,both,0.0,True
+sulawesi tenggara,2024-06-01,-0.47,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.47,both,0.0,True
+sulawesi tenggara,2024-07-01,-0.9,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.9,both,0.0,True
+sulawesi tenggara,2024-08-01,-1.58,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.58,both,0.0,True
+sulawesi tenggara,2024-09-01,-0.93,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.93,both,0.0,True
+sulawesi tenggara,2024-10-01,-0.75,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.75,both,0.0,True
+sulawesi tenggara,2024-11-01,1.01,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.01,both,0.0,True
+sulawesi tenggara,2024-12-01,1.08,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.08,both,0.0,True
+sulawesi tenggara,2025-01-01,0.19,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.19,both,0.0,True
+sulawesi tenggara,2025-02-01,1.49,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.49,both,0.0,True
+sulawesi tenggara,2025-03-01,3.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.71,both,0.0,True
+sulawesi tenggara,2025-04-01,0.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.29,both,0.0,True
+sulawesi tenggara,2025-05-01,-1.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.1,both,0.0,True
+sulawesi tenggara,2025-06-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.1,both,0.0,True
+sulawesi tenggara,2025-07-01,3.34,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.34,both,0.0,True
+sulawesi tenggara,2025-08-01,-1.55,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.55,both,0.0,True
+sulawesi tenggara,2025-09-01,-1.48,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.48,both,0.0,True
+sulawesi tenggara,2025-10-01,-2.87,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.87,both,0.0,True
+sulawesi tenggara,2025-11-01,-0.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.58,both,0.0,True
+sulawesi tenggara,2025-12-01,0.5,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.5,both,0.0,True
+sulawesi tenggara,2026-01-01,1.6,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.6,both,0.0,True
+sulawesi tenggara,2026-02-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.47,both,0.0,True
+sulawesi tenggara,2026-03-01,1.32,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.32,both,0.0,True
+sulawesi tenggara,2026-04-01,0.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.38,both,0.0,True
+sulawesi tenggara,2026-05-01,1.55,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.55,both,0.0,True
+sulawesi tenggara,2026-06-01,2.76,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.76,both,0.0,True
+sulawesi tenggara,2026-07-01,-1.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.2,both,0.0,True
+sulawesi tenggara,2026-08-01,-1.58,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.58,both,0.0,True
+sulawesi tenggara,2026-09-01,1.56,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.56,both,0.0,True
+sulawesi tenggara,2026-10-01,-0.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.1,both,0.0,True
+sulawesi utara,2024-01-01,-1.44,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.44,both,0.0,True
+sulawesi utara,2024-02-01,-1.87,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.87,both,0.0,True
+sulawesi utara,2024-03-01,3.28,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,3.28,both,0.0,True
+sulawesi utara,2024-04-01,0.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.04,both,0.0,True
+sulawesi utara,2024-05-01,0.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.05,both,0.0,True
+sulawesi utara,2024-06-01,1.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.52,both,0.0,True
+sulawesi utara,2024-07-01,-0.89,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.89,both,0.0,True
+sulawesi utara,2024-08-01,0.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.02,both,0.0,True
+sulawesi utara,2024-09-01,-2.11,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.11,both,0.0,True
+sulawesi utara,2024-10-01,0.48,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.48,both,0.0,True
+sulawesi utara,2024-11-01,1.31,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.31,both,0.0,True
+sulawesi utara,2024-12-01,-0.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.33,both,0.0,True
+sulawesi utara,2025-01-01,1.22,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.22,both,0.0,True
+sulawesi utara,2025-02-01,0.47,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.47,both,0.0,True
+sulawesi utara,2025-03-01,4.43,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.43,both,0.0,True
+sulawesi utara,2025-04-01,0.4,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.4,both,0.0,True
+sulawesi utara,2025-05-01,-2.58,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.58,both,0.0,True
+sulawesi utara,2025-06-01,2.02,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.02,both,0.0,True
+sulawesi utara,2025-07-01,0.71,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.71,both,0.0,True
+sulawesi utara,2025-08-01,-4.82,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-4.82,both,0.0,True
+sulawesi utara,2025-09-01,-0.03,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.03,both,0.0,True
+sulawesi utara,2025-10-01,-0.29,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.29,both,0.0,True
+sulawesi utara,2025-11-01,-2.25,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-2.25,both,0.0,True
+sulawesi utara,2025-12-01,1.97,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.97,both,0.0,True
+sulawesi utara,2026-01-01,1.84,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.84,both,0.0,True
+sulawesi utara,2026-02-01,2.6,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.6,both,0.0,True
+sulawesi utara,2026-03-01,0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.46,both,0.0,True
+sulawesi utara,2026-04-01,2.5,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.5,both,0.0,True
+sulawesi utara,2026-05-01,-2.72,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-2.72,both,0.0,True
+sulawesi utara,2026-06-01,6.4,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,6.4,both,0.0,True
+sulawesi utara,2026-07-01,-4.29,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-4.29,both,0.0,True
+sulawesi utara,2026-08-01,0.61,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.61,both,0.0,True
+sulawesi utara,2026-09-01,11.81,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,11.81,both,0.0,True
+sulawesi utara,2026-10-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.47,both,0.0,True
+sumatera barat,2024-01-01,-1.31,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.31,both,0.0,True
+sumatera barat,2024-02-01,4.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,4.02,both,0.0,True
+sumatera barat,2024-03-01,2.09,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.09,both,0.0,True
+sumatera barat,2024-04-01,-2.29,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.29,both,0.0,True
+sumatera barat,2024-05-01,1.85,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.85,both,0.0,True
+sumatera barat,2024-06-01,0.09,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.09,both,0.0,True
+sumatera barat,2024-07-01,-4.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-4.23,both,0.0,True
+sumatera barat,2024-08-01,-0.97,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.97,both,0.0,True
+sumatera barat,2024-09-01,-2.0,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.0,both,0.0,True
+sumatera barat,2024-10-01,-0.22,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.22,both,0.0,True
+sumatera barat,2024-11-01,0.54,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.54,both,0.0,True
+sumatera barat,2024-12-01,1.2,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.2,both,0.0,True
+sumatera barat,2025-01-01,4.52,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.52,both,0.0,True
+sumatera barat,2025-02-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.21,both,0.0,True
+sumatera barat,2025-03-01,-0.78,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.78,both,0.0,True
+sumatera barat,2025-04-01,2.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.41,both,0.0,True
+sumatera barat,2025-05-01,-3.7,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-3.7,both,0.0,True
+sumatera barat,2025-06-01,-1.35,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.35,both,0.0,True
+sumatera barat,2025-07-01,2.02,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.02,both,0.0,True
+sumatera barat,2025-08-01,1.91,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.91,both,0.0,True
+sumatera barat,2025-09-01,2.57,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.57,both,0.0,True
+sumatera barat,2025-10-01,0.57,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.57,both,0.0,True
+sumatera barat,2025-11-01,-1.17,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.17,both,0.0,True
+sumatera barat,2025-12-01,4.65,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.65,both,0.0,True
+sumatera barat,2026-01-01,-4.41,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-4.41,both,0.0,True
+sumatera barat,2026-02-01,-0.14,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.14,both,0.0,True
+sumatera barat,2026-03-01,0.2,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.2,both,0.0,True
+sumatera barat,2026-04-01,0.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.09,both,0.0,True
+sumatera barat,2026-05-01,2.08,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.08,both,0.0,True
+sumatera barat,2026-06-01,0.43,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.43,both,0.0,True
+sumatera barat,2026-07-01,-0.46,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.46,both,0.0,True
+sumatera barat,2026-08-01,0.4,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.4,both,0.0,True
+sumatera barat,2026-09-01,2.19,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.19,both,0.0,True
+sumatera barat,2026-10-01,2.98,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.98,both,0.0,True
+sumatera selatan,2024-01-01,-0.16,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.16,both,0.0,True
+sumatera selatan,2024-02-01,0.21,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.21,both,0.0,True
+sumatera selatan,2024-03-01,0.63,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.63,both,0.0,True
+sumatera selatan,2024-04-01,0.34,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.34,both,0.0,True
+sumatera selatan,2024-05-01,-0.21,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.21,both,0.0,True
+sumatera selatan,2024-06-01,-0.67,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.67,both,0.0,True
+sumatera selatan,2024-07-01,-2.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-2.1,both,0.0,True
+sumatera selatan,2024-08-01,-1.41,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.41,both,0.0,True
+sumatera selatan,2024-09-01,-0.77,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.77,both,0.0,True
+sumatera selatan,2024-10-01,0.06,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.06,both,0.0,True
+sumatera selatan,2024-11-01,1.82,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.82,both,0.0,True
+sumatera selatan,2024-12-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.1,both,0.0,True
+sumatera selatan,2025-01-01,2.53,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.53,both,0.0,True
+sumatera selatan,2025-02-01,-0.97,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.97,both,0.0,True
+sumatera selatan,2025-03-01,1.41,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.41,both,0.0,True
+sumatera selatan,2025-04-01,0.6,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.6,both,0.0,True
+sumatera selatan,2025-05-01,-1.05,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.05,both,0.0,True
+sumatera selatan,2025-06-01,-0.13,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.13,both,0.0,True
+sumatera selatan,2025-07-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.36,both,0.0,True
+sumatera selatan,2025-08-01,-0.3,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.3,both,0.0,True
+sumatera selatan,2025-09-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.36,both,0.0,True
+sumatera selatan,2025-10-01,-0.38,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.38,both,0.0,True
+sumatera selatan,2025-11-01,0.02,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.02,both,0.0,True
+sumatera selatan,2025-12-01,1.28,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.28,both,0.0,True
+sumatera selatan,2026-01-01,-1.38,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.38,both,0.0,True
+sumatera selatan,2026-02-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.35,both,0.0,True
+sumatera selatan,2026-03-01,0.94,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.94,both,0.0,True
+sumatera selatan,2026-04-01,-0.28,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.28,both,0.0,True
+sumatera selatan,2026-05-01,1.66,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.66,both,0.0,True
+sumatera selatan,2026-06-01,0.4,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.4,both,0.0,True
+sumatera selatan,2026-07-01,-1.13,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-1.13,both,0.0,True
+sumatera selatan,2026-08-01,0.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.09,both,0.0,True
+sumatera selatan,2026-09-01,0.75,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.75,both,0.0,True
+sumatera selatan,2026-10-01,1.47,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.47,both,0.0,True
+sumatera utara,2024-01-01,0.71,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.71,both,0.0,True
+sumatera utara,2024-02-01,1.33,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.33,both,0.0,True
+sumatera utara,2024-03-01,2.04,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.04,both,0.0,True
+sumatera utara,2024-04-01,-0.88,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-0.88,both,0.0,True
+sumatera utara,2024-05-01,1.66,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.66,both,0.0,True
+sumatera utara,2024-06-01,-1.23,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.23,both,0.0,True
+sumatera utara,2024-07-01,-3.05,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-3.05,both,0.0,True
+sumatera utara,2024-08-01,-1.02,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.02,both,0.0,True
+sumatera utara,2024-09-01,-1.09,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,-1.09,both,0.0,True
+sumatera utara,2024-10-01,0.35,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,0.35,both,0.0,True
+sumatera utara,2024-11-01,1.52,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,1.52,both,0.0,True
+sumatera utara,2024-12-01,2.61,Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,2.61,both,0.0,True
+sumatera utara,2025-01-01,3.38,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,3.38,both,0.0,True
+sumatera utara,2025-02-01,-0.69,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.69,both,0.0,True
+sumatera utara,2025-03-01,-0.69,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-0.69,both,0.0,True
+sumatera utara,2025-04-01,0.7,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,0.7,both,0.0,True
+sumatera utara,2025-05-01,-1.81,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.81,both,0.0,True
+sumatera utara,2025-06-01,-1.0,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.0,both,0.0,True
+sumatera utara,2025-07-01,2.14,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,2.14,both,0.0,True
+sumatera utara,2025-08-01,4.44,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.44,both,0.0,True
+sumatera utara,2025-09-01,1.57,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,1.57,both,0.0,True
+sumatera utara,2025-10-01,-1.54,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.54,both,0.0,True
+sumatera utara,2025-11-01,-1.83,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,-1.83,both,0.0,True
+sumatera utara,2025-12-01,4.84,Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,4.84,both,0.0,True
+sumatera utara,2026-01-01,-3.09,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-3.09,both,0.0,True
+sumatera utara,2026-02-01,0.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.1,both,0.0,True
+sumatera utara,2026-03-01,-0.52,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.52,both,0.0,True
+sumatera utara,2026-04-01,0.81,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.81,both,0.0,True
+sumatera utara,2026-05-01,2.1,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,2.1,both,0.0,True
+sumatera utara,2026-06-01,-0.48,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,-0.48,both,0.0,True
+sumatera utara,2026-07-01,0.36,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.36,both,0.0,True
+sumatera utara,2026-08-01,1.35,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,1.35,both,0.0,True
+sumatera utara,2026-09-01,0.64,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.64,both,0.0,True
+sumatera utara,2026-10-01,0.66,Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,0.66,both,0.0,True
