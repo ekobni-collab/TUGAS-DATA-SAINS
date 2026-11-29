@@ -1,0 +1,12 @@
+id,limitation,description,mitigation
+L01,Geographic coverage,34 of 38 Indonesian provinces represented,Limit generalization to covered provinces
+L02,Producer missingness,32.21% of monthly producer changes missing,Model-specific and balanced sample checks
+L03,Price update frequency,Different observed update patterns across markets,Use monthly aggregation and sensitivity checks
+L04,Number of Ramadan events,Only three Ramadan events in research period,Leave-one-year-out and inference sensitivity
+L05,Demography proxy,2026 uses 2025 demographic information,Use 2024 baseline share in heterogeneity models
+L06,Food basket weighting,Equal-weight commodity price changes,Not equivalent to official BPS CPI weights
+L07,Causal identification,Potential simultaneity and omitted variables,Avoid causal claims without credible identification
+L08,Seasonality,Ramadan overlaps different calendar months,Test seasonal and time fixed effects
+L09,Outlier treatment,Flagged positive prices retained,Conduct robustness tests on flagged observations
+L10,Inflation granularity,Inflation measured at province-month level,Use unique province-month observations in Model B
+L11,Exclusion attribution,Missing variables identify model ineligibility,Underlying raw-data causes may need further tracing
