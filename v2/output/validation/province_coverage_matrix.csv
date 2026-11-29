@@ -1,0 +1,39 @@
+province,province_key,PIHPS Producer,PIHPS Wholesale,PIHPS Traditional,BPS Inflation,Demography,Panel Master
+Aceh,aceh,True,True,True,True,True,True
+Sumatera Utara,sumatera utara,True,True,True,True,True,True
+Sumatera Barat,sumatera barat,True,True,True,True,True,True
+Riau,riau,True,True,True,True,True,True
+Jambi,jambi,True,True,True,True,True,True
+Sumatera Selatan,sumatera selatan,True,True,True,True,True,True
+Bengkulu,bengkulu,True,True,True,True,True,True
+Lampung,lampung,True,True,True,True,True,True
+Kepulauan Bangka Belitung,kepulauan bangka belitung,True,True,True,True,True,True
+Kepulauan Riau,kepulauan riau,True,True,True,True,True,True
+DKI Jakarta,dki jakarta,False,True,True,True,True,True
+Jawa Barat,jawa barat,True,True,True,True,True,True
+Jawa Tengah,jawa tengah,True,True,True,True,True,True
+DI Yogyakarta,di yogyakarta,True,True,True,True,True,True
+Jawa Timur,jawa timur,True,True,True,True,True,True
+Banten,banten,True,True,True,True,True,True
+Bali,bali,True,True,True,True,True,True
+Nusa Tenggara Barat,nusa tenggara barat,True,True,True,True,True,True
+Nusa Tenggara Timur,nusa tenggara timur,True,True,True,True,True,True
+Kalimantan Barat,kalimantan barat,True,True,True,True,True,True
+Kalimantan Tengah,kalimantan tengah,True,True,True,True,True,True
+Kalimantan Selatan,kalimantan selatan,True,True,True,True,True,True
+Kalimantan Timur,kalimantan timur,True,True,True,True,True,True
+Kalimantan Utara,kalimantan utara,True,True,True,True,True,True
+Sulawesi Utara,sulawesi utara,True,True,True,True,True,True
+Sulawesi Tengah,sulawesi tengah,True,True,True,True,True,True
+Sulawesi Selatan,sulawesi selatan,True,True,True,True,True,True
+Sulawesi Tenggara,sulawesi tenggara,True,True,True,True,True,True
+Gorontalo,gorontalo,True,True,True,True,True,True
+Sulawesi Barat,sulawesi barat,True,True,True,True,True,True
+Maluku,maluku,True,True,True,True,True,True
+Maluku Utara,maluku utara,True,True,True,True,True,True
+Papua,papua,True,True,True,True,True,True
+Papua Barat,papua barat,True,True,True,True,True,True
+Papua Selatan,papua selatan,False,False,False,False,True,False
+Papua Tengah,papua tengah,False,False,False,False,True,False
+Papua Pegunungan,papua pegunungan,False,False,False,False,True,False
+Papua Barat Daya,papua barat daya,False,False,False,False,True,False
