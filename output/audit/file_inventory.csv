@@ -1,0 +1,37 @@
+path,group,size_bytes,sha256,sheets,read_ok,rows,columns
+data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,bps_inflation,12162,9b2c2d6ef7cd3524fb3ba42c4261a5bd1aef59786d691c19340883764d120c8d,Sheet1,True,,metadata preview below
+data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,bps_inflation,12216,ad57b07a5aedb188419662ae0f7e4c7dcfcb93589b0054ec7bbdcf3c74fd746d,Sheet1,True,,metadata preview below
+data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,bps_inflation,11749,905a9997a087725f04baa04b9d6f5289b95fa515fd783e52bcc939fa1e7b0826,Sheet1,True,,metadata preview below
+data/raw/calendar/ramadan_calendar.csv,calendar,265,48c180ecd10e58bb7ac841f3e92d40a407e302e99a95928b69fc1d93d49fad9a,csv,True,3.0,year | hijri_year | ramadan_start | ramadan_end | eid_date | source
+data/raw/demografi/jumlah-penduduk-menurut-agama-2024.xlsx,demografi,29403,6ea8879c3efac593f9fdd6431706a03cc52da9a2450fdd07422c10d324071193,Data,True,,metadata preview below
+data/raw/demografi/jumlah-penduduk-menurut-agama-2025.xlsx,demografi,28509,bccc7496030d44c4eac876f11ad7d68ea42d624fb204a54dccc23e9ba73fd595,Data,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Bawang Merah Produsen 2023 2026.xlsx,pihps_producer,83958,f3619f540fcb8a14fdcfada86302219b79920797c27652dad3b9e6effec2536e,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Bawang Putih Produsen 2023 2026.xlsx,pihps_producer,22746,309debcdca3f6a450b827d6e031f057fce61a5aa67867b9930c625820f3d6b35,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Beras Produsen 2023 2026.xlsx,pihps_producer,101793,fdee48c110442fae0174a201fd6cf83e7f5e3875847c0ff2ea969b8894877b28,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Cabai Merah Produsen 2023 2026.xlsx,pihps_producer,109552,48fe527120e20aab657226e247f1fd31ecc5cfee815b02028aac1d633751d0c2,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx,pihps_producer,107300,871fef9879518deba0d0f5dc9a2a899e3caeed9fd1d6fa273dbe93b483c1816a,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Daging Ayam Produsen 2023 2026.xlsx,pihps_producer,106102,b1db8bab8a7b1058a27ff4be4d4e2c2bbe656b72a7d741453b0a8511f2d9e64a,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Daging Sapi Produsen 2023 2026.xlsx,pihps_producer,90674,c620eb6a97092d4b23313c40c1a6540cf56da57d5423d4013df3d4714e44b72f,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Gula Pasir Produsen 2023 2026.xlsx,pihps_producer,51306,c0189e1908932344885757b18b17523edb2e2dd852371612cebb8e605a84dc0b,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Minyak Goreng Produsen 2023 2026.xlsx,pihps_producer,53759,c9a8a3bc03d09b41152e385dc2cbf6adbf02c36bc92236fc9c92d31b4223ce9d,Sheet,True,,metadata preview below
+data/raw/pihps_producer/Tabel Harga Telur Ayam Produsen 2023 2026.xlsx,pihps_producer,107217,a1f2fee87794ffc9885fcc26f51d70fe22fa6d02973cb76d729ff1f8b940a714,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx,pihps_traditional,147189,b37aec13268f59a6d48556ae96571e60d13ebe31f1e46a80d188de0fb2072573,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Bawang Putih Pasar Tradisional 2023 2026.xlsx,pihps_traditional,131505,28fb25fff8b65d164f4eeeb36451f47cb731a812b52a0cc29b01fec6794b8999,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Beras Pasar Tradisional 2023 2026.xlsx,pihps_traditional,112777,da0df505131cfc6b92b8fefbec35a094b0bd799e69d18962d6936c97d376f19d,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx,pihps_traditional,163880,a5aa647ee194e4ba0844c7780629d8234f0e549318e4e6207bb798744e30ec04,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx,pihps_traditional,164440,e457306c7bcea0a3fb1ffbd9cc433c3f8bfd4e956f280fe783e5e5cb24784c82,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Daging Ayam Pasar Tradisional 2023 2026.xlsx,pihps_traditional,143293,cd48701884318132fe366ee3d30e457ab74446396707c11988bdff64232230bb,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Daging Sapi Pasar Tradisional 2023 2026.xlsx,pihps_traditional,112643,8c7d1c5a0a5f81c2f22800cf49f11607d11d35a745be7e44cd7506843d17b8a4,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Gula Pasir Pasar Tradisional 2023 2026.xlsx,pihps_traditional,112435,024c61bd8ebcc406369cf12d4e5946d91631728f5c203789f1d461beaad229b3,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Minyak Goreng Pasar Tradisional 2023 2026.xlsx,pihps_traditional,114821,92a39617d03953cabaef35008a3f2316b1eff3c3aeffc4a92ed66e9546f15e2d,Sheet,True,,metadata preview below
+data/raw/pihps_traditional/Tabel Harga Telur Ayam Pasar Tradisional 2023 2026.xlsx,pihps_traditional,128608,434e293813eb06fc9e0a7c0a71ac1bd8a391466ba224cc7b4fcedc58782c7c2a,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx,pihps_wholesale,123311,16cfb458124e625ed1e1709e07153d37697a9b3226204213bb429ac6df59b655,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Bawang Putih Pedagang Besar 2023 2026.xlsx,pihps_wholesale,118148,9fd968949cc50470e34ae9aeb89eb739ab4ae58e905aa44a543f2b5810dae96c,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Beras Pedagang Besar 2023 2026.xlsx,pihps_wholesale,110136,9ab41d93bf5c773f8ceff013d9784a4f31b524d9641eb0e67911cb27303afc5a,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx,pihps_wholesale,127651,471b7e6b6fb675ddefbed0048c3ccba05b31f0d11a492b434da403c2cfb3661d,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx,pihps_wholesale,128186,bf10df423d8663c72e2168c8aa1b37675e4f71be3a9c79fd757f411d256c57f3,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Daging Ayam Pedagang Besar 2023 2026.xlsx,pihps_wholesale,117740,1b7a34e0dae99331447b74dbc13bba09706808e9188118027cf23b674e49f979,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Daging Sapi Pedagang Besar 2023 2026.xlsx,pihps_wholesale,98762,ab8a0dfcb052e243a929dcb7d0ef815109da3d3d1016fbef25f38c4812a2c921,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Gula Pasir Pedagang Besar 2023 2026.xlsx,pihps_wholesale,110894,2fe75f9801c7932d366f0f444aba80309df3281d0632005de2fe5262a18fbbd1,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Minyak Goreng Pedagang Besar 2023 2026.xlsx,pihps_wholesale,111543,a0e25fe2f58a131381cff670bdbdbf4edd5a242e8ccb7b229bba406f1bb54d04,Sheet,True,,metadata preview below
+data/raw/pihps_wholesale/Tabel Harga Telur Ayam Pedagang Besar 2023 2026.xlsx,pihps_wholesale,118420,6ad605f1efc298132eb21ff4def92b0fefc961ae4e7a8cebbcaf5f8d0b870786,Sheet,True,,metadata preview below
