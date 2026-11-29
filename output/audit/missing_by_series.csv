@@ -1,0 +1,922 @@
+province,commodity,market_level,missing_pct,n
+Aceh,Bawang Merah,producer,0.0,761
+Aceh,Bawang Merah,traditional,0.1314060446780552,761
+Aceh,Bawang Merah,wholesale,0.0,761
+Aceh,Bawang Putih,traditional,0.1314060446780552,761
+Aceh,Bawang Putih,wholesale,0.0,761
+Aceh,Beras,producer,0.0,761
+Aceh,Beras,traditional,0.1314060446780552,761
+Aceh,Beras,wholesale,0.0,761
+Aceh,Cabai Merah,producer,0.0,761
+Aceh,Cabai Merah,traditional,0.1314060446780552,761
+Aceh,Cabai Merah,wholesale,0.0,761
+Aceh,Cabai Rawit,producer,0.0,761
+Aceh,Cabai Rawit,traditional,0.1314060446780552,761
+Aceh,Cabai Rawit,wholesale,0.0,761
+Aceh,Daging Ayam,producer,0.0,761
+Aceh,Daging Ayam,traditional,0.1314060446780552,761
+Aceh,Daging Ayam,wholesale,0.0,761
+Aceh,Daging Sapi,producer,0.0,761
+Aceh,Daging Sapi,traditional,0.1314060446780552,761
+Aceh,Daging Sapi,wholesale,0.0,761
+Aceh,Gula Pasir,producer,16.557161629434955,761
+Aceh,Gula Pasir,traditional,0.1314060446780552,761
+Aceh,Gula Pasir,wholesale,0.0,761
+Aceh,Minyak Goreng,producer,16.557161629434955,761
+Aceh,Minyak Goreng,traditional,0.1314060446780552,761
+Aceh,Minyak Goreng,wholesale,0.0,761
+Aceh,Telur Ayam,producer,0.0,761
+Aceh,Telur Ayam,traditional,0.1314060446780552,761
+Aceh,Telur Ayam,wholesale,0.0,761
+Bali,Bawang Merah,producer,0.39421813403416556,761
+Bali,Bawang Merah,traditional,0.2628120893561104,761
+Bali,Bawang Merah,wholesale,0.2628120893561104,761
+Bali,Bawang Putih,traditional,0.2628120893561104,761
+Bali,Bawang Putih,wholesale,0.2628120893561104,761
+Bali,Beras,producer,0.39421813403416556,761
+Bali,Beras,traditional,0.2628120893561104,761
+Bali,Beras,wholesale,0.2628120893561104,761
+Bali,Cabai Merah,producer,0.39421813403416556,761
+Bali,Cabai Merah,traditional,0.2628120893561104,761
+Bali,Cabai Merah,wholesale,0.2628120893561104,761
+Bali,Cabai Rawit,producer,0.39421813403416556,761
+Bali,Cabai Rawit,traditional,0.2628120893561104,761
+Bali,Cabai Rawit,wholesale,0.2628120893561104,761
+Bali,Daging Ayam,producer,0.39421813403416556,761
+Bali,Daging Ayam,traditional,0.2628120893561104,761
+Bali,Daging Ayam,wholesale,0.2628120893561104,761
+Bali,Daging Sapi,producer,0.39421813403416556,761
+Bali,Daging Sapi,traditional,0.2628120893561104,761
+Bali,Daging Sapi,wholesale,0.2628120893561104,761
+Bali,Gula Pasir,traditional,0.2628120893561104,761
+Bali,Gula Pasir,wholesale,0.2628120893561104,761
+Bali,Minyak Goreng,traditional,0.2628120893561104,761
+Bali,Minyak Goreng,wholesale,0.2628120893561104,761
+Bali,Telur Ayam,producer,0.39421813403416556,761
+Bali,Telur Ayam,traditional,0.2628120893561104,761
+Bali,Telur Ayam,wholesale,0.2628120893561104,761
+Banten,Bawang Merah,producer,8.935611038107753,761
+Banten,Bawang Merah,traditional,0.5256241787122208,761
+Banten,Bawang Merah,wholesale,0.0,761
+Banten,Bawang Putih,traditional,0.5256241787122208,761
+Banten,Bawang Putih,wholesale,0.0,761
+Banten,Beras,producer,8.935611038107753,761
+Banten,Beras,traditional,0.5256241787122208,761
+Banten,Beras,wholesale,0.0,761
+Banten,Cabai Merah,producer,8.935611038107753,761
+Banten,Cabai Merah,traditional,0.5256241787122208,761
+Banten,Cabai Merah,wholesale,0.0,761
+Banten,Cabai Rawit,producer,8.935611038107753,761
+Banten,Cabai Rawit,traditional,0.5256241787122208,761
+Banten,Cabai Rawit,wholesale,0.0,761
+Banten,Daging Ayam,producer,8.935611038107753,761
+Banten,Daging Ayam,traditional,0.5256241787122208,761
+Banten,Daging Ayam,wholesale,0.0,761
+Banten,Daging Sapi,producer,8.935611038107753,761
+Banten,Daging Sapi,traditional,0.5256241787122208,761
+Banten,Daging Sapi,wholesale,0.0,761
+Banten,Gula Pasir,producer,8.935611038107753,761
+Banten,Gula Pasir,traditional,0.5256241787122208,761
+Banten,Gula Pasir,wholesale,0.0,761
+Banten,Minyak Goreng,producer,8.935611038107753,761
+Banten,Minyak Goreng,traditional,0.5256241787122208,761
+Banten,Minyak Goreng,wholesale,0.0,761
+Banten,Telur Ayam,producer,8.935611038107753,761
+Banten,Telur Ayam,traditional,0.5256241787122208,761
+Banten,Telur Ayam,wholesale,0.0,761
+Bengkulu,Bawang Merah,traditional,1.7082785808147174,761
+Bengkulu,Bawang Merah,wholesale,0.2628120893561104,761
+Bengkulu,Bawang Putih,traditional,1.7082785808147174,761
+Bengkulu,Bawang Putih,wholesale,0.2628120893561104,761
+Bengkulu,Beras,producer,5.519053876478318,761
+Bengkulu,Beras,traditional,1.7082785808147174,761
+Bengkulu,Beras,wholesale,0.7884362680683311,761
+Bengkulu,Cabai Merah,producer,5.913272010512484,761
+Bengkulu,Cabai Merah,traditional,1.7082785808147174,761
+Bengkulu,Cabai Merah,wholesale,0.2628120893561104,761
+Bengkulu,Cabai Rawit,producer,8.672798948751643,761
+Bengkulu,Cabai Rawit,traditional,1.7082785808147174,761
+Bengkulu,Cabai Rawit,wholesale,0.2628120893561104,761
+Bengkulu,Daging Ayam,producer,15.768725361366624,761
+Bengkulu,Daging Ayam,traditional,1.7082785808147174,761
+Bengkulu,Daging Ayam,wholesale,0.7884362680683311,761
+Bengkulu,Daging Sapi,producer,15.768725361366624,761
+Bengkulu,Daging Sapi,traditional,1.7082785808147174,761
+Bengkulu,Daging Sapi,wholesale,0.2628120893561104,761
+Bengkulu,Gula Pasir,traditional,1.7082785808147174,761
+Bengkulu,Gula Pasir,wholesale,0.2628120893561104,761
+Bengkulu,Minyak Goreng,traditional,1.7082785808147174,761
+Bengkulu,Minyak Goreng,wholesale,0.2628120893561104,761
+Bengkulu,Telur Ayam,producer,13.403416557161629,761
+Bengkulu,Telur Ayam,traditional,1.7082785808147174,761
+Bengkulu,Telur Ayam,wholesale,0.2628120893561104,761
+DI Yogyakarta,Bawang Merah,producer,0.0,761
+DI Yogyakarta,Bawang Merah,traditional,0.39421813403416556,761
+DI Yogyakarta,Bawang Merah,wholesale,0.0,761
+DI Yogyakarta,Bawang Putih,traditional,0.39421813403416556,761
+DI Yogyakarta,Bawang Putih,wholesale,0.0,761
+DI Yogyakarta,Beras,producer,0.0,761
+DI Yogyakarta,Beras,traditional,0.39421813403416556,761
+DI Yogyakarta,Beras,wholesale,0.0,761
+DI Yogyakarta,Cabai Merah,producer,0.0,761
+DI Yogyakarta,Cabai Merah,traditional,0.39421813403416556,761
+DI Yogyakarta,Cabai Merah,wholesale,0.0,761
+DI Yogyakarta,Cabai Rawit,producer,0.0,761
+DI Yogyakarta,Cabai Rawit,traditional,0.39421813403416556,761
+DI Yogyakarta,Cabai Rawit,wholesale,0.0,761
+DI Yogyakarta,Daging Ayam,producer,0.0,761
+DI Yogyakarta,Daging Ayam,traditional,0.39421813403416556,761
+DI Yogyakarta,Daging Ayam,wholesale,0.0,761
+DI Yogyakarta,Daging Sapi,producer,0.0,761
+DI Yogyakarta,Daging Sapi,traditional,0.39421813403416556,761
+DI Yogyakarta,Daging Sapi,wholesale,0.0,761
+DI Yogyakarta,Gula Pasir,producer,0.0,761
+DI Yogyakarta,Gula Pasir,traditional,0.39421813403416556,761
+DI Yogyakarta,Gula Pasir,wholesale,0.0,761
+DI Yogyakarta,Minyak Goreng,traditional,0.39421813403416556,761
+DI Yogyakarta,Minyak Goreng,wholesale,0.0,761
+DI Yogyakarta,Telur Ayam,producer,0.0,761
+DI Yogyakarta,Telur Ayam,traditional,0.39421813403416556,761
+DI Yogyakarta,Telur Ayam,wholesale,0.0,761
+DKI Jakarta,Bawang Merah,traditional,0.9198423127463863,761
+DKI Jakarta,Bawang Merah,wholesale,0.0,761
+DKI Jakarta,Bawang Putih,traditional,0.9198423127463863,761
+DKI Jakarta,Bawang Putih,wholesale,0.0,761
+DKI Jakarta,Beras,traditional,0.9198423127463863,761
+DKI Jakarta,Beras,wholesale,0.0,761
+DKI Jakarta,Cabai Merah,traditional,0.9198423127463863,761
+DKI Jakarta,Cabai Merah,wholesale,0.0,761
+DKI Jakarta,Cabai Rawit,traditional,0.9198423127463863,761
+DKI Jakarta,Cabai Rawit,wholesale,0.0,761
+DKI Jakarta,Daging Ayam,traditional,0.9198423127463863,761
+DKI Jakarta,Daging Ayam,wholesale,0.0,761
+DKI Jakarta,Daging Sapi,traditional,0.9198423127463863,761
+DKI Jakarta,Daging Sapi,wholesale,0.0,761
+DKI Jakarta,Gula Pasir,traditional,0.9198423127463863,761
+DKI Jakarta,Gula Pasir,wholesale,0.0,761
+DKI Jakarta,Minyak Goreng,traditional,0.9198423127463863,761
+DKI Jakarta,Minyak Goreng,wholesale,0.0,761
+DKI Jakarta,Telur Ayam,traditional,0.9198423127463863,761
+DKI Jakarta,Telur Ayam,wholesale,0.0,761
+Gorontalo,Bawang Merah,producer,0.2628120893561104,761
+Gorontalo,Bawang Merah,traditional,0.39421813403416556,761
+Gorontalo,Bawang Merah,wholesale,0.5256241787122208,761
+Gorontalo,Bawang Putih,traditional,0.39421813403416556,761
+Gorontalo,Bawang Putih,wholesale,0.5256241787122208,761
+Gorontalo,Beras,producer,0.2628120893561104,761
+Gorontalo,Beras,traditional,0.39421813403416556,761
+Gorontalo,Beras,wholesale,0.5256241787122208,761
+Gorontalo,Cabai Merah,producer,0.2628120893561104,761
+Gorontalo,Cabai Merah,traditional,0.39421813403416556,761
+Gorontalo,Cabai Merah,wholesale,0.5256241787122208,761
+Gorontalo,Cabai Rawit,producer,0.2628120893561104,761
+Gorontalo,Cabai Rawit,traditional,0.39421813403416556,761
+Gorontalo,Cabai Rawit,wholesale,0.5256241787122208,761
+Gorontalo,Daging Ayam,producer,0.2628120893561104,761
+Gorontalo,Daging Ayam,traditional,0.39421813403416556,761
+Gorontalo,Daging Ayam,wholesale,0.5256241787122208,761
+Gorontalo,Daging Sapi,producer,0.2628120893561104,761
+Gorontalo,Daging Sapi,traditional,0.39421813403416556,761
+Gorontalo,Daging Sapi,wholesale,0.5256241787122208,761
+Gorontalo,Gula Pasir,producer,0.2628120893561104,761
+Gorontalo,Gula Pasir,traditional,0.39421813403416556,761
+Gorontalo,Gula Pasir,wholesale,0.5256241787122208,761
+Gorontalo,Minyak Goreng,producer,0.2628120893561104,761
+Gorontalo,Minyak Goreng,traditional,0.39421813403416556,761
+Gorontalo,Minyak Goreng,wholesale,0.5256241787122208,761
+Gorontalo,Telur Ayam,producer,0.2628120893561104,761
+Gorontalo,Telur Ayam,traditional,0.39421813403416556,761
+Gorontalo,Telur Ayam,wholesale,0.5256241787122208,761
+Jambi,Bawang Merah,traditional,0.2628120893561104,761
+Jambi,Bawang Merah,wholesale,0.5256241787122208,761
+Jambi,Bawang Putih,traditional,0.2628120893561104,761
+Jambi,Bawang Putih,wholesale,0.5256241787122208,761
+Jambi,Beras,producer,3.679369250985545,761
+Jambi,Beras,traditional,0.2628120893561104,761
+Jambi,Beras,wholesale,0.5256241787122208,761
+Jambi,Cabai Merah,producer,3.679369250985545,761
+Jambi,Cabai Merah,traditional,0.2628120893561104,761
+Jambi,Cabai Merah,wholesale,0.5256241787122208,761
+Jambi,Cabai Rawit,traditional,0.2628120893561104,761
+Jambi,Cabai Rawit,wholesale,0.5256241787122208,761
+Jambi,Daging Ayam,producer,3.8107752956636007,761
+Jambi,Daging Ayam,traditional,0.2628120893561104,761
+Jambi,Daging Ayam,wholesale,0.5256241787122208,761
+Jambi,Daging Sapi,producer,3.679369250985545,761
+Jambi,Daging Sapi,traditional,0.2628120893561104,761
+Jambi,Gula Pasir,traditional,0.2628120893561104,761
+Jambi,Gula Pasir,wholesale,0.5256241787122208,761
+Jambi,Minyak Goreng,producer,3.679369250985545,761
+Jambi,Minyak Goreng,traditional,0.2628120893561104,761
+Jambi,Minyak Goreng,wholesale,0.5256241787122208,761
+Jambi,Telur Ayam,producer,3.679369250985545,761
+Jambi,Telur Ayam,traditional,0.2628120893561104,761
+Jambi,Telur Ayam,wholesale,0.5256241787122208,761
+Jawa Barat,Bawang Merah,producer,0.0,761
+Jawa Barat,Bawang Merah,traditional,0.2628120893561104,761
+Jawa Barat,Bawang Merah,wholesale,0.0,761
+Jawa Barat,Bawang Putih,traditional,0.2628120893561104,761
+Jawa Barat,Bawang Putih,wholesale,0.0,761
+Jawa Barat,Beras,producer,0.0,761
+Jawa Barat,Beras,traditional,0.2628120893561104,761
+Jawa Barat,Beras,wholesale,0.0,761
+Jawa Barat,Cabai Merah,producer,0.0,761
+Jawa Barat,Cabai Merah,traditional,0.2628120893561104,761
+Jawa Barat,Cabai Merah,wholesale,0.0,761
+Jawa Barat,Cabai Rawit,producer,0.0,761
+Jawa Barat,Cabai Rawit,traditional,0.2628120893561104,761
+Jawa Barat,Cabai Rawit,wholesale,0.0,761
+Jawa Barat,Daging Ayam,producer,0.0,761
+Jawa Barat,Daging Ayam,traditional,0.2628120893561104,761
+Jawa Barat,Daging Ayam,wholesale,0.0,761
+Jawa Barat,Daging Sapi,producer,0.0,761
+Jawa Barat,Daging Sapi,traditional,0.2628120893561104,761
+Jawa Barat,Daging Sapi,wholesale,0.0,761
+Jawa Barat,Gula Pasir,producer,0.0,761
+Jawa Barat,Gula Pasir,traditional,0.2628120893561104,761
+Jawa Barat,Gula Pasir,wholesale,0.0,761
+Jawa Barat,Minyak Goreng,producer,0.657030223390276,761
+Jawa Barat,Minyak Goreng,traditional,0.2628120893561104,761
+Jawa Barat,Minyak Goreng,wholesale,0.0,761
+Jawa Barat,Telur Ayam,producer,0.0,761
+Jawa Barat,Telur Ayam,traditional,0.2628120893561104,761
+Jawa Barat,Telur Ayam,wholesale,0.0,761
+Jawa Tengah,Bawang Merah,producer,0.0,761
+Jawa Tengah,Bawang Merah,traditional,0.0,761
+Jawa Tengah,Bawang Merah,wholesale,0.0,761
+Jawa Tengah,Bawang Putih,traditional,0.0,761
+Jawa Tengah,Bawang Putih,wholesale,0.0,761
+Jawa Tengah,Beras,producer,0.0,761
+Jawa Tengah,Beras,traditional,0.0,761
+Jawa Tengah,Beras,wholesale,0.0,761
+Jawa Tengah,Cabai Merah,producer,0.0,761
+Jawa Tengah,Cabai Merah,traditional,0.0,761
+Jawa Tengah,Cabai Merah,wholesale,0.0,761
+Jawa Tengah,Cabai Rawit,producer,0.0,761
+Jawa Tengah,Cabai Rawit,traditional,0.0,761
+Jawa Tengah,Cabai Rawit,wholesale,0.0,761
+Jawa Tengah,Daging Ayam,producer,0.0,761
+Jawa Tengah,Daging Ayam,traditional,0.0,761
+Jawa Tengah,Daging Ayam,wholesale,0.0,761
+Jawa Tengah,Daging Sapi,producer,0.0,761
+Jawa Tengah,Daging Sapi,traditional,0.0,761
+Jawa Tengah,Daging Sapi,wholesale,0.0,761
+Jawa Tengah,Gula Pasir,producer,0.1314060446780552,761
+Jawa Tengah,Gula Pasir,traditional,0.0,761
+Jawa Tengah,Gula Pasir,wholesale,0.0,761
+Jawa Tengah,Minyak Goreng,producer,1.7082785808147174,761
+Jawa Tengah,Minyak Goreng,traditional,0.0,761
+Jawa Tengah,Minyak Goreng,wholesale,0.0,761
+Jawa Tengah,Telur Ayam,producer,0.0,761
+Jawa Tengah,Telur Ayam,traditional,0.0,761
+Jawa Tengah,Telur Ayam,wholesale,0.0,761
+Jawa Timur,Bawang Merah,producer,0.0,761
+Jawa Timur,Bawang Merah,traditional,0.0,761
+Jawa Timur,Bawang Merah,wholesale,0.0,761
+Jawa Timur,Bawang Putih,traditional,0.0,761
+Jawa Timur,Bawang Putih,wholesale,0.0,761
+Jawa Timur,Beras,producer,0.0,761
+Jawa Timur,Beras,traditional,0.0,761
+Jawa Timur,Beras,wholesale,0.0,761
+Jawa Timur,Cabai Merah,producer,0.0,761
+Jawa Timur,Cabai Merah,traditional,0.0,761
+Jawa Timur,Cabai Merah,wholesale,0.0,761
+Jawa Timur,Cabai Rawit,producer,0.0,761
+Jawa Timur,Cabai Rawit,traditional,0.0,761
+Jawa Timur,Cabai Rawit,wholesale,0.0,761
+Jawa Timur,Daging Ayam,producer,0.0,761
+Jawa Timur,Daging Ayam,traditional,0.0,761
+Jawa Timur,Daging Ayam,wholesale,0.0,761
+Jawa Timur,Daging Sapi,producer,0.0,761
+Jawa Timur,Daging Sapi,traditional,0.0,761
+Jawa Timur,Daging Sapi,wholesale,0.0,761
+Jawa Timur,Gula Pasir,producer,0.0,761
+Jawa Timur,Gula Pasir,traditional,0.0,761
+Jawa Timur,Gula Pasir,wholesale,0.0,761
+Jawa Timur,Minyak Goreng,producer,0.0,761
+Jawa Timur,Minyak Goreng,traditional,0.0,761
+Jawa Timur,Minyak Goreng,wholesale,0.0,761
+Jawa Timur,Telur Ayam,producer,0.0,761
+Jawa Timur,Telur Ayam,traditional,0.0,761
+Jawa Timur,Telur Ayam,wholesale,0.0,761
+Kalimantan Barat,Bawang Merah,traditional,2.102496714848883,761
+Kalimantan Barat,Bawang Merah,wholesale,0.1314060446780552,761
+Kalimantan Barat,Bawang Putih,traditional,2.102496714848883,761
+Kalimantan Barat,Bawang Putih,wholesale,0.1314060446780552,761
+Kalimantan Barat,Beras,producer,1.445466491458607,761
+Kalimantan Barat,Beras,traditional,2.102496714848883,761
+Kalimantan Barat,Beras,wholesale,0.1314060446780552,761
+Kalimantan Barat,Cabai Merah,producer,4.07358738501971,761
+Kalimantan Barat,Cabai Merah,traditional,2.102496714848883,761
+Kalimantan Barat,Cabai Merah,wholesale,0.1314060446780552,761
+Kalimantan Barat,Cabai Rawit,producer,3.5479632063074904,761
+Kalimantan Barat,Cabai Rawit,traditional,2.102496714848883,761
+Kalimantan Barat,Cabai Rawit,wholesale,0.1314060446780552,761
+Kalimantan Barat,Daging Ayam,producer,0.7884362680683311,761
+Kalimantan Barat,Daging Ayam,traditional,2.102496714848883,761
+Kalimantan Barat,Daging Ayam,wholesale,0.1314060446780552,761
+Kalimantan Barat,Daging Sapi,producer,0.7884362680683311,761
+Kalimantan Barat,Daging Sapi,traditional,2.102496714848883,761
+Kalimantan Barat,Daging Sapi,wholesale,0.1314060446780552,761
+Kalimantan Barat,Gula Pasir,traditional,2.102496714848883,761
+Kalimantan Barat,Gula Pasir,wholesale,0.1314060446780552,761
+Kalimantan Barat,Minyak Goreng,traditional,2.102496714848883,761
+Kalimantan Barat,Minyak Goreng,wholesale,0.1314060446780552,761
+Kalimantan Barat,Telur Ayam,producer,0.7884362680683311,761
+Kalimantan Barat,Telur Ayam,traditional,2.102496714848883,761
+Kalimantan Barat,Telur Ayam,wholesale,0.1314060446780552,761
+Kalimantan Selatan,Bawang Merah,producer,0.0,761
+Kalimantan Selatan,Bawang Merah,traditional,1.314060446780552,761
+Kalimantan Selatan,Bawang Merah,wholesale,0.0,761
+Kalimantan Selatan,Bawang Putih,traditional,1.314060446780552,761
+Kalimantan Selatan,Bawang Putih,wholesale,0.0,761
+Kalimantan Selatan,Beras,producer,0.0,761
+Kalimantan Selatan,Beras,traditional,1.314060446780552,761
+Kalimantan Selatan,Beras,wholesale,0.0,761
+Kalimantan Selatan,Cabai Merah,producer,0.0,761
+Kalimantan Selatan,Cabai Merah,traditional,1.314060446780552,761
+Kalimantan Selatan,Cabai Merah,wholesale,0.0,761
+Kalimantan Selatan,Cabai Rawit,producer,0.0,761
+Kalimantan Selatan,Cabai Rawit,traditional,1.314060446780552,761
+Kalimantan Selatan,Cabai Rawit,wholesale,0.0,761
+Kalimantan Selatan,Daging Ayam,producer,0.0,761
+Kalimantan Selatan,Daging Ayam,traditional,1.314060446780552,761
+Kalimantan Selatan,Daging Ayam,wholesale,0.0,761
+Kalimantan Selatan,Daging Sapi,producer,0.0,761
+Kalimantan Selatan,Daging Sapi,traditional,1.314060446780552,761
+Kalimantan Selatan,Daging Sapi,wholesale,0.5256241787122208,761
+Kalimantan Selatan,Gula Pasir,traditional,1.314060446780552,761
+Kalimantan Selatan,Gula Pasir,wholesale,0.0,761
+Kalimantan Selatan,Minyak Goreng,producer,0.0,761
+Kalimantan Selatan,Minyak Goreng,traditional,1.314060446780552,761
+Kalimantan Selatan,Minyak Goreng,wholesale,0.0,761
+Kalimantan Selatan,Telur Ayam,producer,0.0,761
+Kalimantan Selatan,Telur Ayam,traditional,1.314060446780552,761
+Kalimantan Selatan,Telur Ayam,wholesale,0.5256241787122208,761
+Kalimantan Tengah,Bawang Merah,traditional,0.9198423127463863,761
+Kalimantan Tengah,Bawang Merah,wholesale,0.0,761
+Kalimantan Tengah,Bawang Putih,traditional,0.9198423127463863,761
+Kalimantan Tengah,Bawang Putih,wholesale,0.0,761
+Kalimantan Tengah,Beras,producer,2.890932982917214,761
+Kalimantan Tengah,Beras,traditional,0.9198423127463863,761
+Kalimantan Tengah,Beras,wholesale,0.0,761
+Kalimantan Tengah,Cabai Merah,producer,2.890932982917214,761
+Kalimantan Tengah,Cabai Merah,traditional,0.9198423127463863,761
+Kalimantan Tengah,Cabai Merah,wholesale,0.0,761
+Kalimantan Tengah,Cabai Rawit,producer,2.890932982917214,761
+Kalimantan Tengah,Cabai Rawit,traditional,0.9198423127463863,761
+Kalimantan Tengah,Cabai Rawit,wholesale,0.0,761
+Kalimantan Tengah,Daging Ayam,producer,2.890932982917214,761
+Kalimantan Tengah,Daging Ayam,traditional,0.9198423127463863,761
+Kalimantan Tengah,Daging Ayam,wholesale,0.0,761
+Kalimantan Tengah,Daging Sapi,producer,2.890932982917214,761
+Kalimantan Tengah,Daging Sapi,traditional,0.9198423127463863,761
+Kalimantan Tengah,Daging Sapi,wholesale,0.0,761
+Kalimantan Tengah,Gula Pasir,producer,2.890932982917214,761
+Kalimantan Tengah,Gula Pasir,traditional,0.9198423127463863,761
+Kalimantan Tengah,Gula Pasir,wholesale,0.0,761
+Kalimantan Tengah,Minyak Goreng,producer,2.890932982917214,761
+Kalimantan Tengah,Minyak Goreng,traditional,0.9198423127463863,761
+Kalimantan Tengah,Minyak Goreng,wholesale,0.0,761
+Kalimantan Tengah,Telur Ayam,producer,2.890932982917214,761
+Kalimantan Tengah,Telur Ayam,traditional,0.9198423127463863,761
+Kalimantan Tengah,Telur Ayam,wholesale,0.0,761
+Kalimantan Timur,Bawang Merah,traditional,0.5256241787122208,761
+Kalimantan Timur,Bawang Merah,wholesale,0.5256241787122208,761
+Kalimantan Timur,Bawang Putih,traditional,0.5256241787122208,761
+Kalimantan Timur,Bawang Putih,wholesale,0.5256241787122208,761
+Kalimantan Timur,Beras,producer,0.2628120893561104,761
+Kalimantan Timur,Beras,traditional,0.5256241787122208,761
+Kalimantan Timur,Beras,wholesale,0.5256241787122208,761
+Kalimantan Timur,Cabai Merah,producer,0.7884362680683311,761
+Kalimantan Timur,Cabai Merah,traditional,0.5256241787122208,761
+Kalimantan Timur,Cabai Merah,wholesale,0.5256241787122208,761
+Kalimantan Timur,Cabai Rawit,producer,0.7884362680683311,761
+Kalimantan Timur,Cabai Rawit,traditional,0.5256241787122208,761
+Kalimantan Timur,Cabai Rawit,wholesale,0.5256241787122208,761
+Kalimantan Timur,Daging Ayam,producer,0.2628120893561104,761
+Kalimantan Timur,Daging Ayam,traditional,0.5256241787122208,761
+Kalimantan Timur,Daging Ayam,wholesale,0.5256241787122208,761
+Kalimantan Timur,Daging Sapi,producer,0.7884362680683311,761
+Kalimantan Timur,Daging Sapi,traditional,0.5256241787122208,761
+Kalimantan Timur,Daging Sapi,wholesale,0.5256241787122208,761
+Kalimantan Timur,Gula Pasir,traditional,0.5256241787122208,761
+Kalimantan Timur,Gula Pasir,wholesale,0.5256241787122208,761
+Kalimantan Timur,Minyak Goreng,traditional,0.5256241787122208,761
+Kalimantan Timur,Minyak Goreng,wholesale,0.5256241787122208,761
+Kalimantan Timur,Telur Ayam,producer,0.2628120893561104,761
+Kalimantan Timur,Telur Ayam,traditional,0.5256241787122208,761
+Kalimantan Timur,Telur Ayam,wholesale,0.5256241787122208,761
+Kalimantan Utara,Bawang Merah,producer,2.102496714848883,761
+Kalimantan Utara,Bawang Merah,traditional,2.4967148488830486,761
+Kalimantan Utara,Bawang Merah,wholesale,0.0,761
+Kalimantan Utara,Bawang Putih,producer,2.102496714848883,761
+Kalimantan Utara,Bawang Putih,traditional,2.4967148488830486,761
+Kalimantan Utara,Bawang Putih,wholesale,0.0,761
+Kalimantan Utara,Beras,producer,2.102496714848883,761
+Kalimantan Utara,Beras,traditional,2.4967148488830486,761
+Kalimantan Utara,Beras,wholesale,0.0,761
+Kalimantan Utara,Cabai Merah,producer,2.102496714848883,761
+Kalimantan Utara,Cabai Merah,traditional,2.4967148488830486,761
+Kalimantan Utara,Cabai Merah,wholesale,0.0,761
+Kalimantan Utara,Cabai Rawit,producer,2.102496714848883,761
+Kalimantan Utara,Cabai Rawit,traditional,2.4967148488830486,761
+Kalimantan Utara,Cabai Rawit,wholesale,0.0,761
+Kalimantan Utara,Daging Ayam,producer,2.102496714848883,761
+Kalimantan Utara,Daging Ayam,traditional,2.4967148488830486,761
+Kalimantan Utara,Daging Ayam,wholesale,0.0,761
+Kalimantan Utara,Daging Sapi,producer,2.102496714848883,761
+Kalimantan Utara,Daging Sapi,traditional,2.4967148488830486,761
+Kalimantan Utara,Daging Sapi,wholesale,0.0,761
+Kalimantan Utara,Gula Pasir,traditional,2.4967148488830486,761
+Kalimantan Utara,Gula Pasir,wholesale,0.0,761
+Kalimantan Utara,Minyak Goreng,traditional,2.4967148488830486,761
+Kalimantan Utara,Minyak Goreng,wholesale,0.0,761
+Kalimantan Utara,Telur Ayam,producer,2.102496714848883,761
+Kalimantan Utara,Telur Ayam,traditional,2.4967148488830486,761
+Kalimantan Utara,Telur Ayam,wholesale,0.0,761
+Kepulauan Bangka Belitung,Bawang Merah,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Bawang Merah,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Bawang Merah,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Bawang Putih,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Bawang Putih,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Beras,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Beras,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Beras,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Cabai Merah,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Cabai Merah,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Cabai Merah,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Cabai Rawit,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Cabai Rawit,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Cabai Rawit,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Daging Ayam,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Daging Ayam,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Daging Ayam,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Daging Sapi,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Daging Sapi,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Daging Sapi,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Gula Pasir,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Gula Pasir,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Minyak Goreng,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Minyak Goreng,wholesale,0.5256241787122208,761
+Kepulauan Bangka Belitung,Telur Ayam,producer,0.2628120893561104,761
+Kepulauan Bangka Belitung,Telur Ayam,traditional,1.0512483574244416,761
+Kepulauan Bangka Belitung,Telur Ayam,wholesale,0.5256241787122208,761
+Kepulauan Riau,Bawang Merah,producer,13.66622864651774,761
+Kepulauan Riau,Bawang Merah,traditional,1.971090670170828,761
+Kepulauan Riau,Bawang Merah,wholesale,0.0,761
+Kepulauan Riau,Bawang Putih,traditional,1.971090670170828,761
+Kepulauan Riau,Bawang Putih,wholesale,0.0,761
+Kepulauan Riau,Beras,traditional,1.971090670170828,761
+Kepulauan Riau,Beras,wholesale,0.0,761
+Kepulauan Riau,Cabai Merah,producer,13.14060446780552,761
+Kepulauan Riau,Cabai Merah,traditional,1.971090670170828,761
+Kepulauan Riau,Cabai Merah,wholesale,0.0,761
+Kepulauan Riau,Cabai Rawit,producer,13.14060446780552,761
+Kepulauan Riau,Cabai Rawit,traditional,1.971090670170828,761
+Kepulauan Riau,Cabai Rawit,wholesale,0.0,761
+Kepulauan Riau,Daging Ayam,producer,13.14060446780552,761
+Kepulauan Riau,Daging Ayam,traditional,1.971090670170828,761
+Kepulauan Riau,Daging Ayam,wholesale,0.0,761
+Kepulauan Riau,Daging Sapi,traditional,1.971090670170828,761
+Kepulauan Riau,Daging Sapi,wholesale,0.0,761
+Kepulauan Riau,Gula Pasir,traditional,1.971090670170828,761
+Kepulauan Riau,Gula Pasir,wholesale,0.0,761
+Kepulauan Riau,Minyak Goreng,traditional,1.971090670170828,761
+Kepulauan Riau,Minyak Goreng,wholesale,0.0,761
+Kepulauan Riau,Telur Ayam,producer,13.14060446780552,761
+Kepulauan Riau,Telur Ayam,traditional,1.971090670170828,761
+Kepulauan Riau,Telur Ayam,wholesale,0.0,761
+Lampung,Bawang Merah,traditional,0.5256241787122208,761
+Lampung,Bawang Merah,wholesale,0.1314060446780552,761
+Lampung,Bawang Putih,traditional,0.5256241787122208,761
+Lampung,Bawang Putih,wholesale,0.1314060446780552,761
+Lampung,Beras,producer,0.1314060446780552,761
+Lampung,Beras,traditional,0.5256241787122208,761
+Lampung,Beras,wholesale,0.1314060446780552,761
+Lampung,Cabai Merah,producer,0.1314060446780552,761
+Lampung,Cabai Merah,traditional,0.5256241787122208,761
+Lampung,Cabai Merah,wholesale,0.1314060446780552,761
+Lampung,Cabai Rawit,producer,0.1314060446780552,761
+Lampung,Cabai Rawit,traditional,0.5256241787122208,761
+Lampung,Cabai Rawit,wholesale,0.1314060446780552,761
+Lampung,Daging Ayam,producer,0.1314060446780552,761
+Lampung,Daging Ayam,traditional,0.5256241787122208,761
+Lampung,Daging Ayam,wholesale,0.1314060446780552,761
+Lampung,Daging Sapi,producer,0.1314060446780552,761
+Lampung,Daging Sapi,traditional,0.5256241787122208,761
+Lampung,Daging Sapi,wholesale,0.1314060446780552,761
+Lampung,Gula Pasir,producer,0.1314060446780552,761
+Lampung,Gula Pasir,traditional,0.5256241787122208,761
+Lampung,Gula Pasir,wholesale,0.1314060446780552,761
+Lampung,Minyak Goreng,producer,0.1314060446780552,761
+Lampung,Minyak Goreng,traditional,0.5256241787122208,761
+Lampung,Minyak Goreng,wholesale,0.1314060446780552,761
+Lampung,Telur Ayam,producer,0.1314060446780552,761
+Lampung,Telur Ayam,traditional,0.5256241787122208,761
+Lampung,Telur Ayam,wholesale,0.1314060446780552,761
+Maluku,Bawang Merah,traditional,2.102496714848883,761
+Maluku,Bawang Merah,wholesale,0.0,761
+Maluku,Bawang Putih,traditional,2.102496714848883,761
+Maluku,Bawang Putih,wholesale,0.0,761
+Maluku,Beras,producer,8.541392904073588,761
+Maluku,Beras,traditional,2.102496714848883,761
+Maluku,Beras,wholesale,0.0,761
+Maluku,Cabai Merah,producer,8.541392904073588,761
+Maluku,Cabai Merah,traditional,2.102496714848883,761
+Maluku,Cabai Merah,wholesale,0.0,761
+Maluku,Cabai Rawit,producer,8.541392904073588,761
+Maluku,Cabai Rawit,traditional,2.102496714848883,761
+Maluku,Cabai Rawit,wholesale,0.0,761
+Maluku,Daging Ayam,producer,8.541392904073588,761
+Maluku,Daging Ayam,traditional,2.102496714848883,761
+Maluku,Daging Sapi,producer,8.541392904073588,761
+Maluku,Daging Sapi,traditional,2.102496714848883,761
+Maluku,Daging Sapi,wholesale,0.0,761
+Maluku,Gula Pasir,traditional,2.102496714848883,761
+Maluku,Gula Pasir,wholesale,0.0,761
+Maluku,Minyak Goreng,traditional,2.102496714848883,761
+Maluku,Minyak Goreng,wholesale,0.0,761
+Maluku,Telur Ayam,producer,8.541392904073588,761
+Maluku,Telur Ayam,traditional,2.102496714848883,761
+Maluku,Telur Ayam,wholesale,0.0,761
+Maluku Utara,Bawang Merah,producer,6.57030223390276,761
+Maluku Utara,Bawang Merah,traditional,2.3653088042049935,761
+Maluku Utara,Bawang Merah,wholesale,1.314060446780552,761
+Maluku Utara,Bawang Putih,traditional,2.3653088042049935,761
+Maluku Utara,Bawang Putih,wholesale,1.314060446780552,761
+Maluku Utara,Beras,producer,6.57030223390276,761
+Maluku Utara,Beras,traditional,2.3653088042049935,761
+Maluku Utara,Beras,wholesale,1.8396846254927726,761
+Maluku Utara,Cabai Merah,producer,6.57030223390276,761
+Maluku Utara,Cabai Merah,traditional,2.3653088042049935,761
+Maluku Utara,Cabai Merah,wholesale,1.314060446780552,761
+Maluku Utara,Cabai Rawit,producer,9.198423127463863,761
+Maluku Utara,Cabai Rawit,traditional,2.3653088042049935,761
+Maluku Utara,Cabai Rawit,wholesale,4.467805519053877,761
+Maluku Utara,Daging Ayam,producer,7.095926412614981,761
+Maluku Utara,Daging Ayam,traditional,2.3653088042049935,761
+Maluku Utara,Daging Ayam,wholesale,1.314060446780552,761
+Maluku Utara,Daging Sapi,producer,9.198423127463863,761
+Maluku Utara,Daging Sapi,traditional,2.4967148488830486,761
+Maluku Utara,Daging Sapi,wholesale,3.416557161629435,761
+Maluku Utara,Gula Pasir,traditional,2.3653088042049935,761
+Maluku Utara,Gula Pasir,wholesale,1.8396846254927726,761
+Maluku Utara,Minyak Goreng,traditional,2.3653088042049935,761
+Maluku Utara,Minyak Goreng,wholesale,1.8396846254927726,761
+Maluku Utara,Telur Ayam,producer,9.592641261498029,761
+Maluku Utara,Telur Ayam,traditional,2.3653088042049935,761
+Maluku Utara,Telur Ayam,wholesale,1.314060446780552,761
+Nusa Tenggara Barat,Bawang Merah,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Bawang Merah,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Bawang Merah,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Bawang Putih,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Bawang Putih,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Bawang Putih,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Beras,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Beras,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Beras,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Cabai Merah,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Cabai Merah,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Cabai Merah,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Cabai Rawit,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Cabai Rawit,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Cabai Rawit,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Daging Ayam,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Daging Ayam,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Daging Ayam,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Daging Sapi,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Daging Sapi,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Daging Sapi,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Gula Pasir,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Gula Pasir,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Minyak Goreng,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Minyak Goreng,wholesale,0.5256241787122208,761
+Nusa Tenggara Barat,Telur Ayam,producer,0.1314060446780552,761
+Nusa Tenggara Barat,Telur Ayam,traditional,0.2628120893561104,761
+Nusa Tenggara Barat,Telur Ayam,wholesale,0.5256241787122208,761
+Nusa Tenggara Timur,Bawang Merah,producer,97.76609724047306,761
+Nusa Tenggara Timur,Bawang Merah,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Bawang Merah,wholesale,0.0,761
+Nusa Tenggara Timur,Bawang Putih,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Bawang Putih,wholesale,0.0,761
+Nusa Tenggara Timur,Beras,producer,97.76609724047306,761
+Nusa Tenggara Timur,Beras,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Beras,wholesale,0.0,761
+Nusa Tenggara Timur,Cabai Merah,producer,97.76609724047306,761
+Nusa Tenggara Timur,Cabai Merah,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Cabai Merah,wholesale,0.0,761
+Nusa Tenggara Timur,Cabai Rawit,producer,97.76609724047306,761
+Nusa Tenggara Timur,Cabai Rawit,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Cabai Rawit,wholesale,0.0,761
+Nusa Tenggara Timur,Daging Ayam,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Daging Ayam,wholesale,0.0,761
+Nusa Tenggara Timur,Daging Sapi,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Daging Sapi,wholesale,0.0,761
+Nusa Tenggara Timur,Gula Pasir,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Gula Pasir,wholesale,0.0,761
+Nusa Tenggara Timur,Minyak Goreng,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Minyak Goreng,wholesale,0.0,761
+Nusa Tenggara Timur,Telur Ayam,producer,97.76609724047306,761
+Nusa Tenggara Timur,Telur Ayam,traditional,0.39421813403416556,761
+Nusa Tenggara Timur,Telur Ayam,wholesale,0.0,761
+Papua,Bawang Merah,producer,0.0,761
+Papua,Bawang Merah,traditional,0.7884362680683311,761
+Papua,Bawang Merah,wholesale,1.445466491458607,761
+Papua,Bawang Putih,traditional,0.7884362680683311,761
+Papua,Bawang Putih,wholesale,1.445466491458607,761
+Papua,Beras,producer,0.0,761
+Papua,Beras,traditional,0.7884362680683311,761
+Papua,Beras,wholesale,1.0512483574244416,761
+Papua,Cabai Merah,producer,0.0,761
+Papua,Cabai Merah,traditional,0.7884362680683311,761
+Papua,Cabai Merah,wholesale,1.445466491458607,761
+Papua,Cabai Rawit,producer,0.0,761
+Papua,Cabai Rawit,traditional,0.7884362680683311,761
+Papua,Cabai Rawit,wholesale,1.445466491458607,761
+Papua,Daging Ayam,producer,0.0,761
+Papua,Daging Ayam,traditional,0.7884362680683311,761
+Papua,Daging Ayam,wholesale,1.445466491458607,761
+Papua,Daging Sapi,producer,0.0,761
+Papua,Daging Sapi,traditional,0.7884362680683311,761
+Papua,Daging Sapi,wholesale,1.445466491458607,761
+Papua,Gula Pasir,traditional,0.7884362680683311,761
+Papua,Gula Pasir,wholesale,1.0512483574244416,761
+Papua,Minyak Goreng,traditional,0.7884362680683311,761
+Papua,Minyak Goreng,wholesale,1.445466491458607,761
+Papua,Telur Ayam,producer,0.0,761
+Papua,Telur Ayam,traditional,0.7884362680683311,761
+Papua,Telur Ayam,wholesale,1.445466491458607,761
+Papua Barat,Bawang Merah,traditional,0.39421813403416556,761
+Papua Barat,Bawang Merah,wholesale,0.0,761
+Papua Barat,Bawang Putih,traditional,0.39421813403416556,761
+Papua Barat,Bawang Putih,wholesale,0.0,761
+Papua Barat,Beras,producer,0.1314060446780552,761
+Papua Barat,Beras,traditional,0.39421813403416556,761
+Papua Barat,Beras,wholesale,0.0,761
+Papua Barat,Cabai Merah,producer,0.1314060446780552,761
+Papua Barat,Cabai Merah,traditional,0.39421813403416556,761
+Papua Barat,Cabai Merah,wholesale,0.0,761
+Papua Barat,Cabai Rawit,producer,0.1314060446780552,761
+Papua Barat,Cabai Rawit,traditional,0.39421813403416556,761
+Papua Barat,Cabai Rawit,wholesale,0.0,761
+Papua Barat,Daging Ayam,producer,0.1314060446780552,761
+Papua Barat,Daging Ayam,traditional,0.39421813403416556,761
+Papua Barat,Daging Ayam,wholesale,0.0,761
+Papua Barat,Daging Sapi,traditional,0.39421813403416556,761
+Papua Barat,Gula Pasir,traditional,0.39421813403416556,761
+Papua Barat,Gula Pasir,wholesale,0.0,761
+Papua Barat,Minyak Goreng,traditional,0.39421813403416556,761
+Papua Barat,Minyak Goreng,wholesale,0.0,761
+Papua Barat,Telur Ayam,producer,0.1314060446780552,761
+Papua Barat,Telur Ayam,traditional,0.39421813403416556,761
+Papua Barat,Telur Ayam,wholesale,0.0,761
+Riau,Bawang Merah,traditional,0.7884362680683311,761
+Riau,Bawang Merah,wholesale,0.0,761
+Riau,Bawang Putih,traditional,0.7884362680683311,761
+Riau,Bawang Putih,wholesale,0.0,761
+Riau,Beras,producer,2.890932982917214,761
+Riau,Beras,traditional,0.7884362680683311,761
+Riau,Beras,wholesale,0.0,761
+Riau,Cabai Merah,producer,2.890932982917214,761
+Riau,Cabai Merah,traditional,0.7884362680683311,761
+Riau,Cabai Merah,wholesale,0.0,761
+Riau,Cabai Rawit,producer,2.890932982917214,761
+Riau,Cabai Rawit,traditional,0.7884362680683311,761
+Riau,Cabai Rawit,wholesale,0.0,761
+Riau,Daging Ayam,producer,2.890932982917214,761
+Riau,Daging Ayam,traditional,0.7884362680683311,761
+Riau,Daging Ayam,wholesale,0.0,761
+Riau,Daging Sapi,traditional,0.7884362680683311,761
+Riau,Daging Sapi,wholesale,0.0,761
+Riau,Gula Pasir,traditional,0.7884362680683311,761
+Riau,Gula Pasir,wholesale,0.0,761
+Riau,Minyak Goreng,traditional,0.7884362680683311,761
+Riau,Minyak Goreng,wholesale,0.0,761
+Riau,Telur Ayam,producer,2.890932982917214,761
+Riau,Telur Ayam,traditional,0.7884362680683311,761
+Riau,Telur Ayam,wholesale,0.0,761
+Sulawesi Barat,Bawang Merah,producer,0.39421813403416556,761
+Sulawesi Barat,Bawang Merah,traditional,0.39421813403416556,761
+Sulawesi Barat,Bawang Merah,wholesale,0.0,761
+Sulawesi Barat,Bawang Putih,traditional,0.39421813403416556,761
+Sulawesi Barat,Bawang Putih,wholesale,0.0,761
+Sulawesi Barat,Beras,producer,0.39421813403416556,761
+Sulawesi Barat,Beras,traditional,0.39421813403416556,761
+Sulawesi Barat,Beras,wholesale,0.5256241787122208,761
+Sulawesi Barat,Cabai Merah,producer,0.39421813403416556,761
+Sulawesi Barat,Cabai Merah,traditional,0.39421813403416556,761
+Sulawesi Barat,Cabai Merah,wholesale,0.0,761
+Sulawesi Barat,Cabai Rawit,producer,0.39421813403416556,761
+Sulawesi Barat,Cabai Rawit,traditional,0.39421813403416556,761
+Sulawesi Barat,Cabai Rawit,wholesale,0.0,761
+Sulawesi Barat,Daging Ayam,producer,0.39421813403416556,761
+Sulawesi Barat,Daging Ayam,traditional,0.39421813403416556,761
+Sulawesi Barat,Daging Ayam,wholesale,0.5256241787122208,761
+Sulawesi Barat,Daging Sapi,producer,0.39421813403416556,761
+Sulawesi Barat,Daging Sapi,traditional,0.39421813403416556,761
+Sulawesi Barat,Daging Sapi,wholesale,0.5256241787122208,761
+Sulawesi Barat,Gula Pasir,traditional,0.39421813403416556,761
+Sulawesi Barat,Gula Pasir,wholesale,0.5256241787122208,761
+Sulawesi Barat,Minyak Goreng,traditional,0.39421813403416556,761
+Sulawesi Barat,Minyak Goreng,wholesale,0.0,761
+Sulawesi Barat,Telur Ayam,producer,0.39421813403416556,761
+Sulawesi Barat,Telur Ayam,traditional,0.39421813403416556,761
+Sulawesi Barat,Telur Ayam,wholesale,0.0,761
+Sulawesi Selatan,Bawang Merah,producer,0.0,761
+Sulawesi Selatan,Bawang Merah,traditional,0.39421813403416556,761
+Sulawesi Selatan,Bawang Merah,wholesale,0.0,761
+Sulawesi Selatan,Bawang Putih,traditional,0.39421813403416556,761
+Sulawesi Selatan,Bawang Putih,wholesale,0.0,761
+Sulawesi Selatan,Beras,producer,0.0,761
+Sulawesi Selatan,Beras,traditional,0.39421813403416556,761
+Sulawesi Selatan,Beras,wholesale,0.0,761
+Sulawesi Selatan,Cabai Merah,producer,0.0,761
+Sulawesi Selatan,Cabai Merah,traditional,0.39421813403416556,761
+Sulawesi Selatan,Cabai Merah,wholesale,0.0,761
+Sulawesi Selatan,Cabai Rawit,producer,0.0,761
+Sulawesi Selatan,Cabai Rawit,traditional,0.39421813403416556,761
+Sulawesi Selatan,Cabai Rawit,wholesale,0.0,761
+Sulawesi Selatan,Daging Ayam,producer,0.0,761
+Sulawesi Selatan,Daging Ayam,traditional,0.39421813403416556,761
+Sulawesi Selatan,Daging Ayam,wholesale,0.0,761
+Sulawesi Selatan,Daging Sapi,producer,0.0,761
+Sulawesi Selatan,Daging Sapi,traditional,0.39421813403416556,761
+Sulawesi Selatan,Daging Sapi,wholesale,0.0,761
+Sulawesi Selatan,Gula Pasir,producer,0.0,761
+Sulawesi Selatan,Gula Pasir,traditional,0.39421813403416556,761
+Sulawesi Selatan,Gula Pasir,wholesale,0.0,761
+Sulawesi Selatan,Minyak Goreng,traditional,0.39421813403416556,761
+Sulawesi Selatan,Minyak Goreng,wholesale,0.0,761
+Sulawesi Selatan,Telur Ayam,producer,0.0,761
+Sulawesi Selatan,Telur Ayam,traditional,0.39421813403416556,761
+Sulawesi Selatan,Telur Ayam,wholesale,0.0,761
+Sulawesi Tengah,Bawang Merah,producer,0.0,761
+Sulawesi Tengah,Bawang Merah,traditional,0.9198423127463863,761
+Sulawesi Tengah,Bawang Merah,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Bawang Putih,traditional,0.9198423127463863,761
+Sulawesi Tengah,Bawang Putih,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Beras,producer,0.0,761
+Sulawesi Tengah,Beras,traditional,0.9198423127463863,761
+Sulawesi Tengah,Beras,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Cabai Merah,producer,0.2628120893561104,761
+Sulawesi Tengah,Cabai Merah,traditional,0.9198423127463863,761
+Sulawesi Tengah,Cabai Merah,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Cabai Rawit,producer,0.0,761
+Sulawesi Tengah,Cabai Rawit,traditional,0.9198423127463863,761
+Sulawesi Tengah,Cabai Rawit,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Daging Ayam,producer,0.0,761
+Sulawesi Tengah,Daging Ayam,traditional,0.9198423127463863,761
+Sulawesi Tengah,Daging Ayam,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Daging Sapi,producer,0.0,761
+Sulawesi Tengah,Daging Sapi,traditional,0.9198423127463863,761
+Sulawesi Tengah,Daging Sapi,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Gula Pasir,traditional,0.9198423127463863,761
+Sulawesi Tengah,Gula Pasir,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Minyak Goreng,traditional,0.9198423127463863,761
+Sulawesi Tengah,Minyak Goreng,wholesale,0.5256241787122208,761
+Sulawesi Tengah,Telur Ayam,producer,0.0,761
+Sulawesi Tengah,Telur Ayam,traditional,0.9198423127463863,761
+Sulawesi Tengah,Telur Ayam,wholesale,0.5256241787122208,761
+Sulawesi Tenggara,Bawang Merah,producer,0.0,761
+Sulawesi Tenggara,Bawang Merah,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Bawang Merah,wholesale,0.0,761
+Sulawesi Tenggara,Bawang Putih,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Bawang Putih,wholesale,0.0,761
+Sulawesi Tenggara,Beras,producer,0.0,761
+Sulawesi Tenggara,Beras,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Beras,wholesale,0.0,761
+Sulawesi Tenggara,Cabai Merah,producer,0.0,761
+Sulawesi Tenggara,Cabai Merah,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Cabai Merah,wholesale,0.0,761
+Sulawesi Tenggara,Cabai Rawit,producer,0.0,761
+Sulawesi Tenggara,Cabai Rawit,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Cabai Rawit,wholesale,0.0,761
+Sulawesi Tenggara,Daging Ayam,producer,0.0,761
+Sulawesi Tenggara,Daging Ayam,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Daging Ayam,wholesale,0.0,761
+Sulawesi Tenggara,Daging Sapi,producer,0.0,761
+Sulawesi Tenggara,Daging Sapi,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Daging Sapi,wholesale,0.0,761
+Sulawesi Tenggara,Gula Pasir,producer,2.628120893561104,761
+Sulawesi Tenggara,Gula Pasir,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Gula Pasir,wholesale,0.0,761
+Sulawesi Tenggara,Minyak Goreng,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Minyak Goreng,wholesale,0.0,761
+Sulawesi Tenggara,Telur Ayam,producer,0.0,761
+Sulawesi Tenggara,Telur Ayam,traditional,0.1314060446780552,761
+Sulawesi Tenggara,Telur Ayam,wholesale,0.0,761
+Sulawesi Utara,Bawang Merah,producer,0.1314060446780552,761
+Sulawesi Utara,Bawang Merah,traditional,0.2628120893561104,761
+Sulawesi Utara,Bawang Merah,wholesale,0.0,761
+Sulawesi Utara,Bawang Putih,traditional,0.2628120893561104,761
+Sulawesi Utara,Bawang Putih,wholesale,0.0,761
+Sulawesi Utara,Beras,producer,0.1314060446780552,761
+Sulawesi Utara,Beras,traditional,0.2628120893561104,761
+Sulawesi Utara,Beras,wholesale,0.0,761
+Sulawesi Utara,Cabai Merah,producer,0.1314060446780552,761
+Sulawesi Utara,Cabai Merah,traditional,0.2628120893561104,761
+Sulawesi Utara,Cabai Merah,wholesale,0.0,761
+Sulawesi Utara,Cabai Rawit,producer,0.1314060446780552,761
+Sulawesi Utara,Cabai Rawit,traditional,0.2628120893561104,761
+Sulawesi Utara,Cabai Rawit,wholesale,0.0,761
+Sulawesi Utara,Daging Ayam,producer,0.1314060446780552,761
+Sulawesi Utara,Daging Ayam,traditional,0.2628120893561104,761
+Sulawesi Utara,Daging Ayam,wholesale,0.0,761
+Sulawesi Utara,Daging Sapi,producer,0.1314060446780552,761
+Sulawesi Utara,Daging Sapi,traditional,0.2628120893561104,761
+Sulawesi Utara,Daging Sapi,wholesale,0.0,761
+Sulawesi Utara,Gula Pasir,producer,0.1314060446780552,761
+Sulawesi Utara,Gula Pasir,traditional,0.2628120893561104,761
+Sulawesi Utara,Gula Pasir,wholesale,0.0,761
+Sulawesi Utara,Minyak Goreng,producer,0.1314060446780552,761
+Sulawesi Utara,Minyak Goreng,traditional,0.2628120893561104,761
+Sulawesi Utara,Minyak Goreng,wholesale,0.0,761
+Sulawesi Utara,Telur Ayam,producer,0.1314060446780552,761
+Sulawesi Utara,Telur Ayam,traditional,0.2628120893561104,761
+Sulawesi Utara,Telur Ayam,wholesale,0.0,761
+Sumatera Barat,Bawang Merah,producer,2.759526938239159,761
+Sumatera Barat,Bawang Merah,traditional,2.628120893561104,761
+Sumatera Barat,Bawang Merah,wholesale,1.0512483574244416,761
+Sumatera Barat,Bawang Putih,traditional,2.628120893561104,761
+Sumatera Barat,Bawang Putih,wholesale,1.0512483574244416,761
+Sumatera Barat,Beras,producer,0.0,761
+Sumatera Barat,Beras,traditional,2.628120893561104,761
+Sumatera Barat,Beras,wholesale,1.0512483574244416,761
+Sumatera Barat,Cabai Merah,producer,0.0,761
+Sumatera Barat,Cabai Merah,traditional,2.628120893561104,761
+Sumatera Barat,Cabai Merah,wholesale,1.0512483574244416,761
+Sumatera Barat,Cabai Rawit,producer,0.0,761
+Sumatera Barat,Cabai Rawit,traditional,2.628120893561104,761
+Sumatera Barat,Cabai Rawit,wholesale,1.0512483574244416,761
+Sumatera Barat,Daging Ayam,producer,0.0,761
+Sumatera Barat,Daging Ayam,traditional,2.628120893561104,761
+Sumatera Barat,Daging Ayam,wholesale,1.0512483574244416,761
+Sumatera Barat,Daging Sapi,producer,0.0,761
+Sumatera Barat,Daging Sapi,traditional,2.628120893561104,761
+Sumatera Barat,Daging Sapi,wholesale,1.0512483574244416,761
+Sumatera Barat,Gula Pasir,traditional,2.628120893561104,761
+Sumatera Barat,Gula Pasir,wholesale,1.0512483574244416,761
+Sumatera Barat,Minyak Goreng,producer,2.759526938239159,761
+Sumatera Barat,Minyak Goreng,traditional,2.628120893561104,761
+Sumatera Barat,Minyak Goreng,wholesale,1.0512483574244416,761
+Sumatera Barat,Telur Ayam,producer,0.0,761
+Sumatera Barat,Telur Ayam,traditional,2.628120893561104,761
+Sumatera Barat,Telur Ayam,wholesale,1.0512483574244416,761
+Sumatera Selatan,Bawang Merah,producer,0.39421813403416556,761
+Sumatera Selatan,Bawang Merah,traditional,0.9198423127463863,761
+Sumatera Selatan,Bawang Merah,wholesale,0.0,761
+Sumatera Selatan,Bawang Putih,traditional,0.9198423127463863,761
+Sumatera Selatan,Bawang Putih,wholesale,0.0,761
+Sumatera Selatan,Beras,producer,0.39421813403416556,761
+Sumatera Selatan,Beras,traditional,0.9198423127463863,761
+Sumatera Selatan,Beras,wholesale,1.1826544021024967,761
+Sumatera Selatan,Cabai Merah,producer,0.39421813403416556,761
+Sumatera Selatan,Cabai Merah,traditional,0.9198423127463863,761
+Sumatera Selatan,Cabai Merah,wholesale,0.0,761
+Sumatera Selatan,Cabai Rawit,producer,0.39421813403416556,761
+Sumatera Selatan,Cabai Rawit,traditional,0.9198423127463863,761
+Sumatera Selatan,Cabai Rawit,wholesale,0.0,761
+Sumatera Selatan,Daging Ayam,producer,0.39421813403416556,761
+Sumatera Selatan,Daging Ayam,traditional,0.9198423127463863,761
+Sumatera Selatan,Daging Ayam,wholesale,0.0,761
+Sumatera Selatan,Daging Sapi,producer,0.39421813403416556,761
+Sumatera Selatan,Daging Sapi,traditional,0.9198423127463863,761
+Sumatera Selatan,Daging Sapi,wholesale,0.0,761
+Sumatera Selatan,Gula Pasir,producer,0.39421813403416556,761
+Sumatera Selatan,Gula Pasir,traditional,0.9198423127463863,761
+Sumatera Selatan,Gula Pasir,wholesale,1.1826544021024967,761
+Sumatera Selatan,Minyak Goreng,producer,0.39421813403416556,761
+Sumatera Selatan,Minyak Goreng,traditional,0.9198423127463863,761
+Sumatera Selatan,Minyak Goreng,wholesale,1.1826544021024967,761
+Sumatera Selatan,Telur Ayam,producer,0.39421813403416556,761
+Sumatera Selatan,Telur Ayam,traditional,0.9198423127463863,761
+Sumatera Selatan,Telur Ayam,wholesale,1.1826544021024967,761
+Sumatera Utara,Bawang Merah,producer,6.044678055190539,761
+Sumatera Utara,Bawang Merah,traditional,0.2628120893561104,761
+Sumatera Utara,Bawang Merah,wholesale,0.0,761
+Sumatera Utara,Bawang Putih,traditional,0.2628120893561104,761
+Sumatera Utara,Bawang Putih,wholesale,0.0,761
+Sumatera Utara,Beras,producer,0.1314060446780552,761
+Sumatera Utara,Beras,traditional,0.2628120893561104,761
+Sumatera Utara,Beras,wholesale,0.0,761
+Sumatera Utara,Cabai Merah,producer,0.1314060446780552,761
+Sumatera Utara,Cabai Merah,traditional,0.2628120893561104,761
+Sumatera Utara,Cabai Merah,wholesale,0.0,761
+Sumatera Utara,Cabai Rawit,producer,0.1314060446780552,761
+Sumatera Utara,Cabai Rawit,traditional,0.2628120893561104,761
+Sumatera Utara,Cabai Rawit,wholesale,0.0,761
+Sumatera Utara,Daging Ayam,producer,0.1314060446780552,761
+Sumatera Utara,Daging Ayam,traditional,0.2628120893561104,761
+Sumatera Utara,Daging Ayam,wholesale,0.0,761
+Sumatera Utara,Daging Sapi,producer,0.1314060446780552,761
+Sumatera Utara,Daging Sapi,traditional,0.2628120893561104,761
+Sumatera Utara,Daging Sapi,wholesale,0.0,761
+Sumatera Utara,Gula Pasir,traditional,0.2628120893561104,761
+Sumatera Utara,Gula Pasir,wholesale,0.0,761
+Sumatera Utara,Minyak Goreng,producer,26.149802890932982,761
+Sumatera Utara,Minyak Goreng,traditional,0.2628120893561104,761
+Sumatera Utara,Minyak Goreng,wholesale,0.0,761
+Sumatera Utara,Telur Ayam,producer,6.044678055190539,761
+Sumatera Utara,Telur Ayam,traditional,0.2628120893561104,761
+Sumatera Utara,Telur Ayam,wholesale,0.0,761
