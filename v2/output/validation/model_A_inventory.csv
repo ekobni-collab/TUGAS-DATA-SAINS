@@ -1,0 +1,13 @@
+model,sample,aggregation,observations,provinces,entities,months,file
+A1,A,mean,7776,32,237,34,model_A1_sample_A_mean.parquet
+A2,A,mean,11447,34,337,34,model_A2_sample_A_mean.parquet
+A1,A,eom,7708,32,237,34,model_A1_sample_A_eom.parquet
+A2,A,eom,11447,34,337,34,model_A2_sample_A_eom.parquet
+A1,B,mean,6076,32,185,34,model_A1_sample_B_mean.parquet
+A2,B,mean,6827,34,201,34,model_A2_sample_B_mean.parquet
+A1,B,eom,6020,32,185,34,model_A1_sample_B_eom.parquet
+A2,B,eom,6827,34,201,34,model_A2_sample_B_eom.parquet
+A1,C,mean,5814,23,171,34,model_A1_sample_C_mean.parquet
+A2,C,mean,5814,23,171,34,model_A2_sample_C_mean.parquet
+A1,C,eom,5790,23,171,34,model_A1_sample_C_eom.parquet
+A2,C,eom,5814,23,171,34,model_A2_sample_C_eom.parquet
