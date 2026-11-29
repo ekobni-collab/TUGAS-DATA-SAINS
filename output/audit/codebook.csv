@@ -1,0 +1,86 @@
+dataset,variable,definition,source,unit,period,missing_pct,n_rows
+pihps_daily,date,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,province,"Nama provinsi kanonis, key merge",PIHPS/BPS/Kemenag,kategori,2024–2026,0.0,700881
+pihps_daily,market_level,Produsen/wholesale/traditional,PIHPS,kategori,harian,0.0,700881
+pihps_daily,commodity,Nama jenis pangan,PIHPS,kategori,2023-12 s.d. 2026-10,0.0,700881
+pihps_daily,price,"Harga terlapor, tanpa perubahan unit",PIHPS,"unit asli file, verifikasi",harian,1.496,700881
+pihps_daily,source_file,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,source_sheet,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,missing_price,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,invalid_nonpositive,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,price_missing,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,jawa,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,geo_group,Jawa vs luar Jawa (6 provinsi Jawa),Definisi geografi,kategori,tetap,0.0,700881
+pihps_daily,outlier_level,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,logprice,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,1.496,700881
+pihps_daily,log_return,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,1.966,700881
+pihps_daily,gap_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.131,700881
+pihps_daily,outlier_change,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,phase,"Pre/during/post/other, jendela ±30 hari",Kalender Kemenag,kategori,harian,0.0,700881
+pihps_daily,ramadan,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,eid_window,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_daily,event_year,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,74.77,700881
+pihps_daily,rel_day,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,74.77,700881
+pihps_daily,month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,700881
+pihps_monthly,province,"Nama provinsi kanonis, key merge",PIHPS/BPS/Kemenag,kategori,2024–2026,0.0,32235
+pihps_monthly,commodity,Nama jenis pangan,PIHPS,kategori,2023-12 s.d. 2026-10,0.0,32235
+pihps_monthly,market_level,Produsen/wholesale/traditional,PIHPS,kategori,harian,0.0,32235
+pihps_monthly,month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,price_mean,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.642,32235
+pihps_monthly,price_median,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.642,32235
+pihps_monthly,days_observed,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,daily_rows,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,daily_missing,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,ramadan_days_observed,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,outlier_n,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,days_in_month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,32235
+pihps_monthly,coverage_ratio,Jumlah hari terlapor / hari kalender dalam bulan,PIHPS olahan,0–1,bulanan,0.0,32235
+pihps_monthly,log_price,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.642,32235
+pihps_monthly,prev_month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,2.857,32235
+pihps_monthly,delta_log_price,100 × perubahan log harga rerata bulanan,PIHPS olahan,log-point (%),bulanan,4.315,32235
+master_panel,province,"Nama provinsi kanonis, key merge",PIHPS/BPS/Kemenag,kategori,2024–2026,0.0,11560
+master_panel,commodity,Nama jenis pangan,PIHPS,kategori,2023-12 s.d. 2026-10,0.0,11560
+master_panel,month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,dlog_producer,100 × Δlog harga rerata produsen,PIHPS olahan,log-point,bulanan,32.206,11560
+master_panel,dlog_traditional,100 × Δlog harga rerata pasar tradisional,PIHPS olahan,log-point,bulanan,0.087,11560
+master_panel,dlog_wholesale,100 × Δlog harga rerata pedagang besar,PIHPS olahan,log-point,bulanan,0.891,11560
+master_panel,price_producer,Rerata harga produsen bulanan,PIHPS olahan,harga sesuai berkas,bulanan,30.0,11560
+master_panel,price_traditional,Rerata harga tradisional bulanan,PIHPS olahan,harga sesuai berkas,bulanan,0.0,11560
+master_panel,price_wholesale,Rerata harga wholesale bulanan,PIHPS olahan,harga sesuai berkas,bulanan,0.882,11560
+master_panel,ramadan_share,Proporsi hari dalam bulan yang merupakan Ramadan,Kalender Kemenag,0–1,bulanan,0.0,11560
+master_panel,eid_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,pre_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,during_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,post_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,merge_calendar,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,year,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,muslim_share,Jumlah penduduk Muslim / total penduduk,Demografi Kemenag,0–1,tahunan; 2026 proxy 2025,0.0,11560
+master_panel,demography_reference_year,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,merge_demo,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,inflation_mtm,"Inflasi M-to-M kelompok 01 makanan,minuman,tembakau",BPS,persen M-to-M,bulanan,0.0,11560
+master_panel,merge_bps,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+master_panel,geo_group,Jawa vs luar Jawa (6 provinsi Jawa),Definisi geografi,kategori,tetap,0.0,11560
+master_panel,missing_model_vars,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,11560
+model_panel,province,"Nama provinsi kanonis, key merge",PIHPS/BPS/Kemenag,kategori,2024–2026,0.0,7768
+model_panel,commodity,Nama jenis pangan,PIHPS,kategori,2023-12 s.d. 2026-10,0.0,7768
+model_panel,month,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,dlog_producer,100 × Δlog harga rerata produsen,PIHPS olahan,log-point,bulanan,0.0,7768
+model_panel,dlog_traditional,100 × Δlog harga rerata pasar tradisional,PIHPS olahan,log-point,bulanan,0.0,7768
+model_panel,dlog_wholesale,100 × Δlog harga rerata pedagang besar,PIHPS olahan,log-point,bulanan,0.0,7768
+model_panel,price_producer,Rerata harga produsen bulanan,PIHPS olahan,harga sesuai berkas,bulanan,0.0,7768
+model_panel,price_traditional,Rerata harga tradisional bulanan,PIHPS olahan,harga sesuai berkas,bulanan,0.0,7768
+model_panel,price_wholesale,Rerata harga wholesale bulanan,PIHPS olahan,harga sesuai berkas,bulanan,0.0,7768
+model_panel,ramadan_share,Proporsi hari dalam bulan yang merupakan Ramadan,Kalender Kemenag,0–1,bulanan,0.0,7768
+model_panel,eid_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,pre_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,during_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,post_days,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,merge_calendar,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,year,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,muslim_share,Jumlah penduduk Muslim / total penduduk,Demografi Kemenag,0–1,tahunan; 2026 proxy 2025,0.0,7768
+model_panel,demography_reference_year,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,merge_demo,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,inflation_mtm,"Inflasi M-to-M kelompok 01 makanan,minuman,tembakau",BPS,persen M-to-M,bulanan,0.0,7768
+model_panel,merge_bps,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
+model_panel,geo_group,Jawa vs luar Jawa (6 provinsi Jawa),Definisi geografi,kategori,tetap,0.0,7768
+model_panel,missing_model_vars,Variabel turunan / audit,Pipeline,sesuai dtype,lihat dataset,0.0,7768
