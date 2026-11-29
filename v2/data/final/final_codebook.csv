@@ -1,0 +1,49 @@
+variable,definition,source,unit,frequency,period,data_type,total_rows,valid_values,missing_values,missing_pct,documentation_status
+province,Standardized province name used as geographic merge key.,PIHPS/BPS,Category,Monthly,2024-01 to 2026-10,object,11560,11560,0,0.0,DEFINED
+commodity,PIHPS food commodity category.,PIHPS,Category,Monthly,2024-01 to 2026-10,object,11560,11560,0,0.0,DEFINED
+month,Calendar month represented by the first day of the month.,Derived,Month,Monthly,2024-01 to 2026-10,datetime64[ns],11560,11560,0,0.0,DEFINED
+price_mean_producer,Monthly average price at producer market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,7954,3606,31.19377162629758,DEFINED
+price_mean_traditional,Monthly average price at traditional market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+price_mean_wholesale,Monthly average price at wholesale market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,11458,102,0.8823529411764706,DEFINED
+price_eom_producer,Last valid monthly price near month-end at producer market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,7894,3666,31.71280276816609,DEFINED
+price_eom_traditional,Last valid monthly price near month-end at traditional market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+price_eom_wholesale,Last valid monthly price near month-end at wholesale market level.,PIHPS,IDR per source unit,Monthly,2024-01 to 2026-10,float64,11560,11458,102,0.8823529411764706,DEFINED
+dlog_mean_producer,100 times monthly log price difference at producer market level using mean aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,7837,3723,32.20588235294118,DEFINED
+dlog_mean_traditional,100 times monthly log price difference at traditional market level using mean aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,11550,10,0.08650519031141869,DEFINED
+dlog_mean_wholesale,100 times monthly log price difference at wholesale market level using mean aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,11457,103,0.8910034602076125,DEFINED
+dlog_eom_producer,100 times monthly log price difference at producer market level using eom aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,7766,3794,32.82006920415225,DEFINED
+dlog_eom_traditional,100 times monthly log price difference at traditional market level using eom aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,11550,10,0.08650519031141869,DEFINED
+dlog_eom_wholesale,100 times monthly log price difference at wholesale market level using eom aggregation.,PIHPS,Log percent,Monthly,2024-01 to 2026-10,float64,11560,11457,103,0.8910034602076125,DEFINED
+coverage_ratio_producer,Valid daily price observations divided by calendar days for producer market level.,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,11560,8296,3264,28.235294117647058,DEFINED
+coverage_ratio_traditional,Valid daily price observations divided by calendar days for traditional market level.,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+coverage_ratio_wholesale,Valid daily price observations divided by calendar days for wholesale market level.,PIHPS,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11458,102,0.8823529411764706,DEFINED
+province_key,Normalized province name,Derived,Category,Monthly,2024-01 to 2026-10,object,11560,11560,0,0.0,DEFINED
+inflation_mtm,"BPS food subgroup inflation, month-to-month, in percent.",BPS,Percent,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+pre_days,Calendar days in pre,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+ramadan_days,Calendar days in ramadan,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+eid_days,Calendar days in eid,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+post_days,Calendar days in post,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+non_event_days,Calendar days in non_event,Ramadan calendar,Days,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+pre_share,Share of calendar days within 30 days before Ramadan.,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+ramadan_share,Number of Ramadan days divided by calendar days in the month.,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+eid_share,Share of calendar days within Eid day through six days after Eid.,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+post_share,Share of calendar days within 30 days after the Eid window.,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+non_event_share,Share of calendar days outside the defined event windows.,Ramadan calendar,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+year,Observation year,Derived,Year,Monthly,2024-01 to 2026-10,int32,11560,11560,0,0.0,DEFINED
+jawa,Indicator for province located on Java Island.,Derived,Binary,Monthly,2024-01 to 2026-10,int64,11560,11560,0,0.0,DEFINED
+geo_group,Geographic classification: Jawa or Luar Jawa.,Derived,Category,Monthly,2024-01 to 2026-10,object,11560,11560,0,0.0,DEFINED
+muslim_share,Muslim population divided by total population at province level.,Kemenag,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+muslim_share_2024,Province-level Muslim population share in 2024.,Kemenag,Proportion,Monthly,2024-01 to 2026-10,float64,11560,11560,0,0.0,DEFINED
+demography_reference_year,Actual source year of demographic data; 2026 uses 2025.,Kemenag,Year,Monthly,2024-01 to 2026-10,int32,11560,11560,0,0.0,DEFINED
+demography_proxy,Indicator that demographic source year differs from observation year.,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+sample_A,Full available master sample.,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+sample_B,Six core food commodity sample.,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_A1_mean,Data availability indicator: eligible_A1_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_A2_mean,Data availability indicator: eligible_A2_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_B_input_mean,Data availability indicator: eligible_B_input_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_full_chain_mean,Data availability indicator: eligible_full_chain_mean,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_A1_eom,Data availability indicator: eligible_A1_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_A2_eom,Data availability indicator: eligible_A2_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_B_input_eom,Data availability indicator: eligible_B_input_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+eligible_full_chain_eom,Data availability indicator: eligible_full_chain_eom,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
+sample_C,Balanced full-chain province-commodity sample using monthly average.,Derived,Binary,Monthly,2024-01 to 2026-10,bool,11560,11560,0,0.0,DEFINED
