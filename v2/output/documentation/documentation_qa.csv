@@ -1,0 +1,9 @@
+check,status
+Raw file inventory,PASS
+Cleaning log row reconciliation,PASS
+No row loss during reconstructed merge,PASS
+Model exclusion counts,PASS
+All excluded rows retained in master,PASS
+All exclusion reasons documented,PASS
+Final master QA,PASS
+Documentation workbook exists,PASS
