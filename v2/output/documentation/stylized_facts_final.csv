@@ -1,0 +1,6 @@
+id,theme,finding,evidence,source_file,status
+SF1,Ramadan Price Pressure,Food inflation and downstream price volatility are higher during Ramadan.,Mean food inflation: 0.985% vs 0.228%; traditional weekly volatility +21.9%.,food_inflation_descriptive_v2.csv; weekly_volatility_summary.csv,Descriptive
+SF2,Transmission Attenuation,Descriptive transmission slopes are lower across all three paths.,A1 -18.3%; A2 -8.9%; B -14.8%.,full_chain_transmission_comparison.csv,Descriptive
+SF3,Commodity Heterogeneity,Transmission moderation differs across commodities.,Five commodities weaken on both market paths; four strengthen.,commodity_transmission_comparison.csv,Descriptive
+SF4,Spatial and Demographic Heterogeneity,Geographic differences exist; demographic patterns are mixed.,A1 attenuation stronger in Java; A2 attenuation stronger outside Java.,geographic_transmission_comparison.csv; demographic_transmission_comparison.csv,Descriptive
+SF5,Timing and Measurement Sensitivity,Transmission timing depends on price aggregation.,Model B mean-price correlation peaks at lag 0 (0.674); EOM at lag 1 (0.467).,food_inflation_lead_lag.csv,Descriptive
