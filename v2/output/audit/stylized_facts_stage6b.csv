@@ -1,0 +1,14 @@
+theme,model,finding,evidence,status
+Ramadan transmission,A1,Descriptive transmission is weaker during Ramadan. Non-event slope = 0.3761; Ramadan slope = 0.3073; difference = -0.0688.,full_chain_transmission_comparison.csv,Descriptive
+Ramadan transmission,A2,Descriptive transmission is weaker during Ramadan. Non-event slope = 0.7759; Ramadan slope = 0.7070; difference = -0.0689.,full_chain_transmission_comparison.csv,Descriptive
+Ramadan transmission,B,Descriptive transmission is weaker during Ramadan. Non-event slope = 0.2448; Ramadan slope = 0.2086; difference = -0.0362.,full_chain_transmission_comparison.csv,Descriptive
+Commodity heterogeneity,A1,5 of 10 commodities show negative descriptive slope differences.,commodity_transmission_comparison.csv,Descriptive
+Commodity heterogeneity,A2,6 of 10 commodities show negative descriptive slope differences.,commodity_transmission_comparison.csv,Descriptive
+Geographic heterogeneity,A1,Jawa: slope difference = -0.1667.,geographic_transmission_comparison.csv,Descriptive
+Geographic heterogeneity,A1,Luar Jawa: slope difference = -0.0544.,geographic_transmission_comparison.csv,Descriptive
+Geographic heterogeneity,A2,Jawa: slope difference = -0.0395.,geographic_transmission_comparison.csv,Descriptive
+Geographic heterogeneity,A2,Luar Jawa: slope difference = -0.0789.,geographic_transmission_comparison.csv,Descriptive
+Demographic heterogeneity,A1,Province-level Pearson correlation between Muslim population share and Ramadan slope difference = -0.1080; provinces = 32.,demographic_continuous_correlation.csv,Descriptive
+Demographic heterogeneity,A2,Province-level Pearson correlation between Muslim population share and Ramadan slope difference = -0.0964; provinces = 34.,demographic_continuous_correlation.csv,Descriptive
+Inflation transmission timing,B,"eom: highest Pearson correlation at lag 1, correlation = 0.4666.",food_inflation_lead_lag.csv,Descriptive
+Inflation transmission timing,B,"mean: highest Pearson correlation at lag 0, correlation = 0.6741.",food_inflation_lead_lag.csv,Descriptive
