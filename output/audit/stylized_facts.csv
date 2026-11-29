@@ -1,0 +1,27 @@
+topic,scope,metric,value
+volatilitas,producer:during,median abs log-return daily (%),0.0
+volatilitas,producer:other,median abs log-return daily (%),0.0
+volatilitas,producer:post,median abs log-return daily (%),0.0
+volatilitas,producer:pre,median abs log-return daily (%),0.0
+volatilitas,traditional:during,median abs log-return daily (%),0.0
+volatilitas,traditional:other,median abs log-return daily (%),0.0
+volatilitas,traditional:post,median abs log-return daily (%),0.0
+volatilitas,traditional:pre,median abs log-return daily (%),0.0
+volatilitas,wholesale:during,median abs log-return daily (%),0.0
+volatilitas,wholesale:other,median abs log-return daily (%),0.0
+volatilitas,wholesale:post,median abs log-return daily (%),0.0
+volatilitas,wholesale:pre,median abs log-return daily (%),0.0
+markup,Daging Sapi,median markup producer→traditional Ramadan (%),10.56
+markup,Telur Ayam,median markup producer→traditional Ramadan (%),14.035
+markup,Beras,median markup producer→traditional Ramadan (%),14.237
+markup,Gula Pasir,median markup producer→traditional Ramadan (%),14.688
+markup,Minyak Goreng,median markup producer→traditional Ramadan (%),15.489
+markup,Daging Ayam,median markup producer→traditional Ramadan (%),38.93
+markup,Cabai Rawit,median markup producer→traditional Ramadan (%),42.788
+markup,Cabai Merah,median markup producer→traditional Ramadan (%),50.443
+markup,Bawang Merah,median markup producer→traditional Ramadan (%),54.565
+markup,Bawang Putih,median markup producer→traditional Ramadan (%),147.542
+inflasi,Jawa:Non-overlap,mean M-to-M inflasi 01 (%),0.0015
+inflasi,Jawa:Overlap Ramadan,mean M-to-M inflasi 01 (%),1.46
+inflasi,Luar Jawa:Non-overlap,mean M-to-M inflasi 01 (%),0.2302
+inflasi,Luar Jawa:Overlap Ramadan,mean M-to-M inflasi 01 (%),0.8829
