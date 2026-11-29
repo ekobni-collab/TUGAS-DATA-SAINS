@@ -1,0 +1,4 @@
+activity,rows_before,rows_after,rows_deleted,values_changed,reason
+Load V1 daily data,700881,700881,0,0,Preserve baseline
+Add quality flags,700881,700881,0,0,Identify anomalies for review
+Create price_v2,700881,700881,0,0,Nonpositive prices excluded from log analysis
