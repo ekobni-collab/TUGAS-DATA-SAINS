@@ -1,0 +1,341 @@
+province,commodity,months,complete_months,sample_C
+Aceh,Bawang Merah,34,34,True
+Aceh,Bawang Putih,34,0,False
+Aceh,Beras,34,34,True
+Aceh,Cabai Merah,34,34,True
+Aceh,Cabai Rawit,34,34,True
+Aceh,Daging Ayam,34,34,True
+Aceh,Daging Sapi,34,34,True
+Aceh,Gula Pasir,34,28,False
+Aceh,Minyak Goreng,34,28,False
+Aceh,Telur Ayam,34,34,True
+Bali,Bawang Merah,34,34,True
+Bali,Bawang Putih,34,0,False
+Bali,Beras,34,34,True
+Bali,Cabai Merah,34,34,True
+Bali,Cabai Rawit,34,34,True
+Bali,Daging Ayam,34,34,True
+Bali,Daging Sapi,34,34,True
+Bali,Gula Pasir,34,0,False
+Bali,Minyak Goreng,34,0,False
+Bali,Telur Ayam,34,34,True
+Banten,Bawang Merah,34,28,False
+Banten,Bawang Putih,34,0,False
+Banten,Beras,34,28,False
+Banten,Cabai Merah,34,28,False
+Banten,Cabai Rawit,34,28,False
+Banten,Daging Ayam,34,28,False
+Banten,Daging Sapi,34,28,False
+Banten,Gula Pasir,34,28,False
+Banten,Minyak Goreng,34,28,False
+Banten,Telur Ayam,34,28,False
+Bengkulu,Bawang Merah,34,0,False
+Bengkulu,Bawang Putih,34,0,False
+Bengkulu,Beras,34,31,False
+Bengkulu,Cabai Merah,34,30,False
+Bengkulu,Cabai Rawit,34,28,False
+Bengkulu,Daging Ayam,34,24,False
+Bengkulu,Daging Sapi,34,24,False
+Bengkulu,Gula Pasir,34,0,False
+Bengkulu,Minyak Goreng,34,0,False
+Bengkulu,Telur Ayam,34,26,False
+DI Yogyakarta,Bawang Merah,34,34,True
+DI Yogyakarta,Bawang Putih,34,0,False
+DI Yogyakarta,Beras,34,34,True
+DI Yogyakarta,Cabai Merah,34,34,True
+DI Yogyakarta,Cabai Rawit,34,34,True
+DI Yogyakarta,Daging Ayam,34,34,True
+DI Yogyakarta,Daging Sapi,34,34,True
+DI Yogyakarta,Gula Pasir,34,34,True
+DI Yogyakarta,Minyak Goreng,34,0,False
+DI Yogyakarta,Telur Ayam,34,34,True
+DKI Jakarta,Bawang Merah,34,0,False
+DKI Jakarta,Bawang Putih,34,0,False
+DKI Jakarta,Beras,34,0,False
+DKI Jakarta,Cabai Merah,34,0,False
+DKI Jakarta,Cabai Rawit,34,0,False
+DKI Jakarta,Daging Ayam,34,0,False
+DKI Jakarta,Daging Sapi,34,0,False
+DKI Jakarta,Gula Pasir,34,0,False
+DKI Jakarta,Minyak Goreng,34,0,False
+DKI Jakarta,Telur Ayam,34,0,False
+Gorontalo,Bawang Merah,34,34,True
+Gorontalo,Bawang Putih,34,0,False
+Gorontalo,Beras,34,34,True
+Gorontalo,Cabai Merah,34,34,True
+Gorontalo,Cabai Rawit,34,34,True
+Gorontalo,Daging Ayam,34,34,True
+Gorontalo,Daging Sapi,34,34,True
+Gorontalo,Gula Pasir,34,34,True
+Gorontalo,Minyak Goreng,34,34,True
+Gorontalo,Telur Ayam,34,34,True
+Jambi,Bawang Merah,34,0,False
+Jambi,Bawang Putih,34,0,False
+Jambi,Beras,34,32,False
+Jambi,Cabai Merah,34,32,False
+Jambi,Cabai Rawit,34,0,False
+Jambi,Daging Ayam,34,32,False
+Jambi,Daging Sapi,34,0,False
+Jambi,Gula Pasir,34,0,False
+Jambi,Minyak Goreng,34,32,False
+Jambi,Telur Ayam,34,32,False
+Jawa Barat,Bawang Merah,34,34,True
+Jawa Barat,Bawang Putih,34,0,False
+Jawa Barat,Beras,34,34,True
+Jawa Barat,Cabai Merah,34,34,True
+Jawa Barat,Cabai Rawit,34,34,True
+Jawa Barat,Daging Ayam,34,34,True
+Jawa Barat,Daging Sapi,34,34,True
+Jawa Barat,Gula Pasir,34,34,True
+Jawa Barat,Minyak Goreng,34,34,True
+Jawa Barat,Telur Ayam,34,34,True
+Jawa Tengah,Bawang Merah,34,34,True
+Jawa Tengah,Bawang Putih,34,0,False
+Jawa Tengah,Beras,34,34,True
+Jawa Tengah,Cabai Merah,34,34,True
+Jawa Tengah,Cabai Rawit,34,34,True
+Jawa Tengah,Daging Ayam,34,34,True
+Jawa Tengah,Daging Sapi,34,34,True
+Jawa Tengah,Gula Pasir,34,34,True
+Jawa Tengah,Minyak Goreng,34,34,True
+Jawa Tengah,Telur Ayam,34,34,True
+Jawa Timur,Bawang Merah,34,34,True
+Jawa Timur,Bawang Putih,34,0,False
+Jawa Timur,Beras,34,34,True
+Jawa Timur,Cabai Merah,34,34,True
+Jawa Timur,Cabai Rawit,34,34,True
+Jawa Timur,Daging Ayam,34,34,True
+Jawa Timur,Daging Sapi,34,34,True
+Jawa Timur,Gula Pasir,34,34,True
+Jawa Timur,Minyak Goreng,34,34,True
+Jawa Timur,Telur Ayam,34,34,True
+Kalimantan Barat,Bawang Merah,34,0,False
+Kalimantan Barat,Bawang Putih,34,0,False
+Kalimantan Barat,Beras,34,34,True
+Kalimantan Barat,Cabai Merah,34,32,False
+Kalimantan Barat,Cabai Rawit,34,32,False
+Kalimantan Barat,Daging Ayam,34,34,True
+Kalimantan Barat,Daging Sapi,34,34,True
+Kalimantan Barat,Gula Pasir,34,0,False
+Kalimantan Barat,Minyak Goreng,34,0,False
+Kalimantan Barat,Telur Ayam,34,34,True
+Kalimantan Selatan,Bawang Merah,34,34,True
+Kalimantan Selatan,Bawang Putih,34,0,False
+Kalimantan Selatan,Beras,34,34,True
+Kalimantan Selatan,Cabai Merah,34,34,True
+Kalimantan Selatan,Cabai Rawit,34,34,True
+Kalimantan Selatan,Daging Ayam,34,34,True
+Kalimantan Selatan,Daging Sapi,34,34,True
+Kalimantan Selatan,Gula Pasir,34,0,False
+Kalimantan Selatan,Minyak Goreng,34,34,True
+Kalimantan Selatan,Telur Ayam,34,34,True
+Kalimantan Tengah,Bawang Merah,34,0,False
+Kalimantan Tengah,Bawang Putih,34,0,False
+Kalimantan Tengah,Beras,34,33,False
+Kalimantan Tengah,Cabai Merah,34,33,False
+Kalimantan Tengah,Cabai Rawit,34,33,False
+Kalimantan Tengah,Daging Ayam,34,33,False
+Kalimantan Tengah,Daging Sapi,34,33,False
+Kalimantan Tengah,Gula Pasir,34,33,False
+Kalimantan Tengah,Minyak Goreng,34,33,False
+Kalimantan Tengah,Telur Ayam,34,33,False
+Kalimantan Timur,Bawang Merah,34,0,False
+Kalimantan Timur,Bawang Putih,34,0,False
+Kalimantan Timur,Beras,34,34,True
+Kalimantan Timur,Cabai Merah,34,34,True
+Kalimantan Timur,Cabai Rawit,34,34,True
+Kalimantan Timur,Daging Ayam,34,34,True
+Kalimantan Timur,Daging Sapi,34,34,True
+Kalimantan Timur,Gula Pasir,34,0,False
+Kalimantan Timur,Minyak Goreng,34,0,False
+Kalimantan Timur,Telur Ayam,34,34,True
+Kalimantan Utara,Bawang Merah,34,34,True
+Kalimantan Utara,Bawang Putih,34,34,True
+Kalimantan Utara,Beras,34,34,True
+Kalimantan Utara,Cabai Merah,34,34,True
+Kalimantan Utara,Cabai Rawit,34,34,True
+Kalimantan Utara,Daging Ayam,34,34,True
+Kalimantan Utara,Daging Sapi,34,34,True
+Kalimantan Utara,Gula Pasir,34,0,False
+Kalimantan Utara,Minyak Goreng,34,0,False
+Kalimantan Utara,Telur Ayam,34,34,True
+Kepulauan Bangka Belitung,Bawang Merah,34,34,True
+Kepulauan Bangka Belitung,Bawang Putih,34,0,False
+Kepulauan Bangka Belitung,Beras,34,34,True
+Kepulauan Bangka Belitung,Cabai Merah,34,34,True
+Kepulauan Bangka Belitung,Cabai Rawit,34,34,True
+Kepulauan Bangka Belitung,Daging Ayam,34,34,True
+Kepulauan Bangka Belitung,Daging Sapi,34,34,True
+Kepulauan Bangka Belitung,Gula Pasir,34,0,False
+Kepulauan Bangka Belitung,Minyak Goreng,34,0,False
+Kepulauan Bangka Belitung,Telur Ayam,34,34,True
+Kepulauan Riau,Bawang Merah,34,23,False
+Kepulauan Riau,Bawang Putih,34,0,False
+Kepulauan Riau,Beras,34,0,False
+Kepulauan Riau,Cabai Merah,34,23,False
+Kepulauan Riau,Cabai Rawit,34,23,False
+Kepulauan Riau,Daging Ayam,34,23,False
+Kepulauan Riau,Daging Sapi,34,0,False
+Kepulauan Riau,Gula Pasir,34,0,False
+Kepulauan Riau,Minyak Goreng,34,0,False
+Kepulauan Riau,Telur Ayam,34,23,False
+Lampung,Bawang Merah,34,0,False
+Lampung,Bawang Putih,34,0,False
+Lampung,Beras,34,34,True
+Lampung,Cabai Merah,34,34,True
+Lampung,Cabai Rawit,34,34,True
+Lampung,Daging Ayam,34,34,True
+Lampung,Daging Sapi,34,34,True
+Lampung,Gula Pasir,34,34,True
+Lampung,Minyak Goreng,34,34,True
+Lampung,Telur Ayam,34,34,True
+Maluku,Bawang Merah,34,0,False
+Maluku,Bawang Putih,34,0,False
+Maluku,Beras,34,28,False
+Maluku,Cabai Merah,34,28,False
+Maluku,Cabai Rawit,34,28,False
+Maluku,Daging Ayam,34,0,False
+Maluku,Daging Sapi,34,28,False
+Maluku,Gula Pasir,34,0,False
+Maluku,Minyak Goreng,34,0,False
+Maluku,Telur Ayam,34,28,False
+Maluku Utara,Bawang Merah,34,30,False
+Maluku Utara,Bawang Putih,34,0,False
+Maluku Utara,Beras,34,30,False
+Maluku Utara,Cabai Merah,34,30,False
+Maluku Utara,Cabai Rawit,34,27,False
+Maluku Utara,Daging Ayam,34,30,False
+Maluku Utara,Daging Sapi,34,28,False
+Maluku Utara,Gula Pasir,34,0,False
+Maluku Utara,Minyak Goreng,34,0,False
+Maluku Utara,Telur Ayam,34,28,False
+Nusa Tenggara Barat,Bawang Merah,34,34,True
+Nusa Tenggara Barat,Bawang Putih,34,34,True
+Nusa Tenggara Barat,Beras,34,34,True
+Nusa Tenggara Barat,Cabai Merah,34,34,True
+Nusa Tenggara Barat,Cabai Rawit,34,34,True
+Nusa Tenggara Barat,Daging Ayam,34,34,True
+Nusa Tenggara Barat,Daging Sapi,34,34,True
+Nusa Tenggara Barat,Gula Pasir,34,0,False
+Nusa Tenggara Barat,Minyak Goreng,34,0,False
+Nusa Tenggara Barat,Telur Ayam,34,34,True
+Nusa Tenggara Timur,Bawang Merah,34,0,False
+Nusa Tenggara Timur,Bawang Putih,34,0,False
+Nusa Tenggara Timur,Beras,34,0,False
+Nusa Tenggara Timur,Cabai Merah,34,0,False
+Nusa Tenggara Timur,Cabai Rawit,34,0,False
+Nusa Tenggara Timur,Daging Ayam,34,0,False
+Nusa Tenggara Timur,Daging Sapi,34,0,False
+Nusa Tenggara Timur,Gula Pasir,34,0,False
+Nusa Tenggara Timur,Minyak Goreng,34,0,False
+Nusa Tenggara Timur,Telur Ayam,34,0,False
+Papua,Bawang Merah,34,34,True
+Papua,Bawang Putih,34,0,False
+Papua,Beras,34,34,True
+Papua,Cabai Merah,34,34,True
+Papua,Cabai Rawit,34,34,True
+Papua,Daging Ayam,34,34,True
+Papua,Daging Sapi,34,34,True
+Papua,Gula Pasir,34,0,False
+Papua,Minyak Goreng,34,0,False
+Papua,Telur Ayam,34,34,True
+Papua Barat,Bawang Merah,34,0,False
+Papua Barat,Bawang Putih,34,0,False
+Papua Barat,Beras,34,34,True
+Papua Barat,Cabai Merah,34,34,True
+Papua Barat,Cabai Rawit,34,34,True
+Papua Barat,Daging Ayam,34,34,True
+Papua Barat,Daging Sapi,34,0,False
+Papua Barat,Gula Pasir,34,0,False
+Papua Barat,Minyak Goreng,34,0,False
+Papua Barat,Telur Ayam,34,34,True
+Riau,Bawang Merah,34,0,False
+Riau,Bawang Putih,34,0,False
+Riau,Beras,34,32,False
+Riau,Cabai Merah,34,32,False
+Riau,Cabai Rawit,34,32,False
+Riau,Daging Ayam,34,32,False
+Riau,Daging Sapi,34,0,False
+Riau,Gula Pasir,34,0,False
+Riau,Minyak Goreng,34,0,False
+Riau,Telur Ayam,34,32,False
+Sulawesi Barat,Bawang Merah,34,34,True
+Sulawesi Barat,Bawang Putih,34,0,False
+Sulawesi Barat,Beras,34,34,True
+Sulawesi Barat,Cabai Merah,34,34,True
+Sulawesi Barat,Cabai Rawit,34,34,True
+Sulawesi Barat,Daging Ayam,34,34,True
+Sulawesi Barat,Daging Sapi,34,34,True
+Sulawesi Barat,Gula Pasir,34,0,False
+Sulawesi Barat,Minyak Goreng,34,0,False
+Sulawesi Barat,Telur Ayam,34,34,True
+Sulawesi Selatan,Bawang Merah,34,34,True
+Sulawesi Selatan,Bawang Putih,34,0,False
+Sulawesi Selatan,Beras,34,34,True
+Sulawesi Selatan,Cabai Merah,34,34,True
+Sulawesi Selatan,Cabai Rawit,34,34,True
+Sulawesi Selatan,Daging Ayam,34,34,True
+Sulawesi Selatan,Daging Sapi,34,34,True
+Sulawesi Selatan,Gula Pasir,34,34,True
+Sulawesi Selatan,Minyak Goreng,34,0,False
+Sulawesi Selatan,Telur Ayam,34,34,True
+Sulawesi Tengah,Bawang Merah,34,34,True
+Sulawesi Tengah,Bawang Putih,34,0,False
+Sulawesi Tengah,Beras,34,34,True
+Sulawesi Tengah,Cabai Merah,34,34,True
+Sulawesi Tengah,Cabai Rawit,34,34,True
+Sulawesi Tengah,Daging Ayam,34,34,True
+Sulawesi Tengah,Daging Sapi,34,34,True
+Sulawesi Tengah,Gula Pasir,34,0,False
+Sulawesi Tengah,Minyak Goreng,34,0,False
+Sulawesi Tengah,Telur Ayam,34,34,True
+Sulawesi Tenggara,Bawang Merah,34,34,True
+Sulawesi Tenggara,Bawang Putih,34,0,False
+Sulawesi Tenggara,Beras,34,34,True
+Sulawesi Tenggara,Cabai Merah,34,34,True
+Sulawesi Tenggara,Cabai Rawit,34,34,True
+Sulawesi Tenggara,Daging Ayam,34,34,True
+Sulawesi Tenggara,Daging Sapi,34,34,True
+Sulawesi Tenggara,Gula Pasir,34,32,False
+Sulawesi Tenggara,Minyak Goreng,34,0,False
+Sulawesi Tenggara,Telur Ayam,34,34,True
+Sulawesi Utara,Bawang Merah,34,34,True
+Sulawesi Utara,Bawang Putih,34,0,False
+Sulawesi Utara,Beras,34,34,True
+Sulawesi Utara,Cabai Merah,34,34,True
+Sulawesi Utara,Cabai Rawit,34,34,True
+Sulawesi Utara,Daging Ayam,34,34,True
+Sulawesi Utara,Daging Sapi,34,34,True
+Sulawesi Utara,Gula Pasir,34,34,True
+Sulawesi Utara,Minyak Goreng,34,34,True
+Sulawesi Utara,Telur Ayam,34,34,True
+Sumatera Barat,Bawang Merah,34,31,False
+Sumatera Barat,Bawang Putih,34,0,False
+Sumatera Barat,Beras,34,33,False
+Sumatera Barat,Cabai Merah,34,33,False
+Sumatera Barat,Cabai Rawit,34,33,False
+Sumatera Barat,Daging Ayam,34,33,False
+Sumatera Barat,Daging Sapi,34,33,False
+Sumatera Barat,Gula Pasir,34,0,False
+Sumatera Barat,Minyak Goreng,34,31,False
+Sumatera Barat,Telur Ayam,34,33,False
+Sumatera Selatan,Bawang Merah,34,34,True
+Sumatera Selatan,Bawang Putih,34,0,False
+Sumatera Selatan,Beras,34,34,True
+Sumatera Selatan,Cabai Merah,34,34,True
+Sumatera Selatan,Cabai Rawit,34,34,True
+Sumatera Selatan,Daging Ayam,34,34,True
+Sumatera Selatan,Daging Sapi,34,34,True
+Sumatera Selatan,Gula Pasir,34,34,True
+Sumatera Selatan,Minyak Goreng,34,34,True
+Sumatera Selatan,Telur Ayam,34,34,True
+Sumatera Utara,Bawang Merah,34,30,False
+Sumatera Utara,Bawang Putih,34,0,False
+Sumatera Utara,Beras,34,34,True
+Sumatera Utara,Cabai Merah,34,34,True
+Sumatera Utara,Cabai Rawit,34,34,True
+Sumatera Utara,Daging Ayam,34,34,True
+Sumatera Utara,Daging Sapi,34,34,True
+Sumatera Utara,Gula Pasir,34,0,False
+Sumatera Utara,Minyak Goreng,34,25,False
+Sumatera Utara,Telur Ayam,34,30,False
