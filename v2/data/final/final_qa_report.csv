@@ -1,0 +1,17 @@
+check,status,detail
+Total observations,PASS,11560
+Unique primary key,PASS,0
+Province coverage,PASS,34
+Commodity coverage,PASS,10
+Monthly coverage,PASS,34
+Start period,PASS,2024-01-01 00:00:00
+End period,PASS,2026-10-01 00:00:00
+Inflation completeness,PASS,0
+Demography completeness,PASS,0
+Ramadan exposure validity,PASS,Expected range 0–1
+Demography share validity,PASS,Expected range 0–1
+Event exposure consistency,PASS,All event shares must sum to 1
+No infinite numeric values,PASS,No positive or negative infinity
+2026 demographic reference year,PASS,2026 uses 2025 demographic data
+Inflation consistency across commodities,PASS,One inflation value per province-month
+Complete master grid,PASS,0
