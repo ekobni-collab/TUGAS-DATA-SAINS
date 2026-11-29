@@ -1,0 +1,12 @@
+role,concept,variable,source,unit,unit_of_analysis,period
+Outcome,Inflasi pangan,inflation_mtm,BPS,persen M-to-M,provinsi×bulan,2024-01 – 2026-10
+Outcome tahap 1,Δ harga pedagang besar,dlog_wholesale,PIHPS,100×Δlog,provinsi×komoditas×bulan,2024-01 – 2026-10
+Outcome tahap 2,Δ harga tradisional,dlog_traditional,PIHPS,100×Δlog,provinsi×komoditas×bulan,2024-01 – 2026-10
+Treatment/intensitas,Paparan Ramadan,ramadan_share,Kalender Kemenag,proporsi hari,bulan,2024–2026
+Prediktor,Δ harga produsen,dlog_producer,PIHPS,100×Δlog,provinsi×komoditas×bulan,2024-01 – 2026-10
+Prediktor,Δ harga grosir,dlog_wholesale,PIHPS,100×Δlog,provinsi×komoditas×bulan,2024-01 – 2026-10
+Prediktor,Δ harga eceran rata-rata komoditas,retail_change_avg,PIHPS olahan,100×Δlog,provinsi×bulan,2024-01 – 2026-10
+Moderator,Proporsi pemeluk Islam,muslim_share,Demografi Kemenag,0–1,provinsi×tahun,2024–2025; 2026 proxy 2025
+Moderator,Kelompok geografis,geo_group,nama provinsi,Jawa/Luar Jawa,provinsi,tetap
+Kontrol,Jendela Idul Fitri,eid_days,Kalender Kemenag,hari dalam bulan,bulan,2024–2026
+FE,"Provinsi, bulan-tahun",province; month,identitas geografis dan kalender,kategori,provinsi×bulan,2024–2026
