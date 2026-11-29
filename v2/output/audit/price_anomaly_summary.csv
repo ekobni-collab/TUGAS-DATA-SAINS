@@ -1,0 +1,31 @@
+commodity,market_level,observations,extreme_25,extreme_50,extreme_100,reversal
+Bawang Merah,producer,18264,185,49,3,0
+Bawang Merah,traditional,25874,24,5,1,2
+Bawang Merah,wholesale,25874,129,17,1,0
+Bawang Putih,producer,1522,3,1,0,0
+Bawang Putih,traditional,25874,3,1,0,1
+Bawang Putih,wholesale,25874,15,1,0,0
+Beras,producer,24352,0,0,0,0
+Beras,traditional,25874,0,0,0,0
+Beras,wholesale,25874,0,0,0,0
+Cabai Merah,producer,25113,455,160,27,0
+Cabai Merah,traditional,25874,155,16,1,1
+Cabai Merah,wholesale,25874,613,92,6,0
+Cabai Rawit,producer,24352,472,174,40,0
+Cabai Rawit,traditional,25874,131,9,2,1
+Cabai Rawit,wholesale,25874,468,58,4,0
+Daging Ayam,producer,24352,50,5,0,0
+Daging Ayam,traditional,25874,5,1,1,0
+Daging Ayam,wholesale,25113,20,0,0,0
+Daging Sapi,producer,22069,0,0,0,0
+Daging Sapi,traditional,25874,5,0,0,0
+Daging Sapi,wholesale,24352,0,0,0,0
+Gula Pasir,producer,9893,0,0,0,0
+Gula Pasir,traditional,25874,4,2,0,2
+Gula Pasir,wholesale,25874,0,0,0,0
+Minyak Goreng,producer,10654,2,0,0,0
+Minyak Goreng,traditional,25874,1,0,0,0
+Minyak Goreng,wholesale,25874,0,0,0,0
+Telur Ayam,producer,25113,4,1,0,0
+Telur Ayam,traditional,25874,3,0,0,0
+Telur Ayam,wholesale,25874,1,0,0,0
