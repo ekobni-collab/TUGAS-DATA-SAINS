@@ -1,0 +1,5 @@
+province,month,sample,aggregation,expected_commodities,available_commodities,basket_coverage,exclusion_reason,retained_in_master
+Sumatera Barat,2024-01-01,A,mean,10,0,0.0,Complete fixed retail price basket unavailable,True
+Sumatera Barat,2024-01-01,A,eom,10,0,0.0,Complete fixed retail price basket unavailable,True
+Sumatera Barat,2024-01-01,B,mean,6,0,0.0,Complete fixed retail price basket unavailable,True
+Sumatera Barat,2024-01-01,B,eom,6,0,0.0,Complete fixed retail price basket unavailable,True
