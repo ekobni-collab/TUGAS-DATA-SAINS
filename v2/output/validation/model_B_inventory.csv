@@ -1,0 +1,7 @@
+sample,aggregation,province_month_rows,provinces,complete_basket_rows,eligible_model_B,mean_basket_coverage,file
+A,mean,1156,34,1155,1155,0.9991349480968859,model_B_sample_A_mean.parquet
+A,eom,1156,34,1155,1155,0.9991349480968859,model_B_sample_A_eom.parquet
+B,mean,1156,34,1155,1155,0.9991349480968859,model_B_sample_B_mean.parquet
+B,eom,1156,34,1155,1155,0.9991349480968859,model_B_sample_B_eom.parquet
+C,mean,782,23,782,782,1.0,model_B_sample_C_mean.parquet
+C,eom,782,23,782,782,1.0,model_B_sample_C_eom.parquet
