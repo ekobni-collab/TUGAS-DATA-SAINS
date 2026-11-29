@@ -1,0 +1,4 @@
+format,rows,columns,same_shape,same_columns,same_missing_values,mismatch_columns,max_numeric_difference,status
+Parquet,11560,48,True,True,True,,0.0,PASS
+CSV,11560,48,True,True,True,,2.9103830456733704e-11,PASS
+Excel,11560,48,True,True,True,,5.820766091346741e-11,PASS
