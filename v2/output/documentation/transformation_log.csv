@@ -1,0 +1,14 @@
+step_id,activity,input,output,method,criteria
+T01,Raw PIHPS to long format,Wide Excel,Daily long panel,Reshape price observations,Province + Commodity + Market + Date
+T02,Province normalization,Original province name,Standardized province name,Normalize text and province aliases,"Province name, not numeric code"
+T03,Invalid price handling,Raw price,Valid positive price,Nonpositive prices treated as missing,No automatic imputation
+T04,Quality flagging,Daily prices,Daily prices with audit flags,"Flag outliers, reversals and stagnation",Flagged values retained
+T05,Monthly average aggregation,Daily valid prices,Monthly average price,Arithmetic mean of valid daily prices,Minimum coverage ratio 0.50
+T06,End-of-month aggregation,Daily valid prices,Last valid monthly price,Last valid price near month-end,Coverage >= 0.50; month-end gap <= 6 days
+T07,Monthly price change,Monthly price,Monthly log price difference,100 * ln(P_t / P_t-1),Consecutive calendar months required
+T08,Research period restriction,Dec 2023 - Oct 2026,Jan 2024 - Oct 2026,December 2023 used as lag buffer,340 master-grid rows outside target period
+T09,Ramadan exposure,Daily event calendar,Monthly event share,Event days / calendar days in month,"Pre, Ramadan, Eid, Post, Non-event"
+T10,Demography integration,Annual demographic data,Province-year covariates,Muslim population / total population,2026 uses 2025 proxy
+T11,Retail food price basket,Commodity-level log price change,Province-month price change,Equal-weight mean of commodity log changes,Complete fixed basket required
+T12,Model sample selection,Master panel,Model-specific samples,Eligibility based on required variables,Master observations retained
+T13,Lag construction,Monthly price change,Lagged price change,Exact calendar-month matching,Lag 1 and lag 2
