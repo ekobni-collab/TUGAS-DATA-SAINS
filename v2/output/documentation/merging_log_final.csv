@@ -1,0 +1,7 @@
+source,merge_keys,merge_method,cardinality,left_rows_before,right_rows_before,rows_after,matched_left_rows,unmatched_left_rows,rows_removed,reason
+PIHPS - producer,province + commodity + month,Left join,one_to_one,11560,8296,11560,8296,3264,0,Preserve master panel observations
+PIHPS - wholesale,province + commodity + month,Left join,one_to_one,11560,11458,11560,11458,102,0,Preserve master panel observations
+PIHPS - traditional,province + commodity + month,Left join,one_to_one,11560,11560,11560,11560,0,0,Preserve master panel observations
+BPS - Food Inflation,province_key + month,Left join,many_to_one,11560,1156,11560,11560,0,0,Preserve master panel observations
+Ramadan and Eid Calendar,month,Left join,many_to_one,11560,34,11560,11560,0,0,Preserve master panel observations
+Kemenag - Demography,province_key + year,Left join,many_to_one,11560,102,11560,11560,0,0,Preserve master panel observations
