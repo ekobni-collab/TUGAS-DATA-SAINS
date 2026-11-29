@@ -1,0 +1,17 @@
+{
+  "files": 36,
+  "pihps_rows": 700881,
+  "pihps_missing_pct": 1.5,
+  "duplicates_found": 0,
+  "outlier_levels_flagged": 7365,
+  "outlier_changes_flagged": 979,
+  "provinces_by_market": {
+    "producer": 33,
+    "traditional": 34,
+    "wholesale": 34
+  },
+  "model_rows": 7768,
+  "master_rows": 11560,
+  "unmatched_bps": 0,
+  "unmatched_demo": 0
+}
