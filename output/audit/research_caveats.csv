@@ -1,0 +1,10 @@
+risk,issue,mitigation
+Calendar overlap,Ramadan melintasi dua bulan Masehi; share bukan dummy tunggal,Sudah: ramadan_share
+Sampling,Provinsi tidak selalu tersedia di semua level,Periksa pihps_coverage.csv
+Seasonality,3 observasi Ramadan dan musim lokal,Uji month-year FE & month-of-year alternatif
+Inflation outcome,Inflasi Makanan Minuman Tembakau != inflasi 10 komoditas,Interpretasi ecological/mapping terbatas
+Simultaneity,Harga dan CPI bergerak bersama,"Uji lag, shocks exogenous / IV teruji"
+Missingness,Missing berpotensi tidak random,Banding complete vs low-missing balanced sample
+Units,"Nominal Rp/kg, Rp/liter/butir berbeda",Gunakan perubahan log; gap hanya within commodity
+Stat inference,"Cluster 38 provinsi, 3 Ramadan",Wild cluster bootstrap jika tersedia
+Demography,Data Muslim 2026 proxy 2025,Laporkan asumsi dan uji hanya 2024–2025
