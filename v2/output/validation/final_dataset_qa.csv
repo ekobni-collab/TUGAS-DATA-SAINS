@@ -1,0 +1,49 @@
+check,status,detail
+Master panel row count,PASS,11560
+Unique master keys,PASS,0
+Province coverage,PASS,34
+Commodity coverage,PASS,10
+Month coverage,PASS,34
+Inflation completeness,PASS,0
+Demography completeness,PASS,0
+Exposure shares sum to one,PASS,Expected total = 1
+Six Java provinces,PASS,6
+No infinite numeric values,PASS,Infinity validation
+Sample C is nonempty,PASS,5814
+Sample C balanced,PASS,5814
+Unique keys: model_A1_sample_A_eom.parquet,PASS,7708
+Usable observations: model_A1_sample_A_eom.parquet,PASS,7708
+Unique keys: model_A1_sample_A_mean.parquet,PASS,7776
+Usable observations: model_A1_sample_A_mean.parquet,PASS,7776
+Unique keys: model_A1_sample_B_eom.parquet,PASS,6020
+Usable observations: model_A1_sample_B_eom.parquet,PASS,6020
+Unique keys: model_A1_sample_B_mean.parquet,PASS,6076
+Usable observations: model_A1_sample_B_mean.parquet,PASS,6076
+Unique keys: model_A1_sample_C_eom.parquet,PASS,5790
+Usable observations: model_A1_sample_C_eom.parquet,PASS,5790
+Unique keys: model_A1_sample_C_mean.parquet,PASS,5814
+Usable observations: model_A1_sample_C_mean.parquet,PASS,5814
+Unique keys: model_A2_sample_A_eom.parquet,PASS,11447
+Usable observations: model_A2_sample_A_eom.parquet,PASS,11447
+Unique keys: model_A2_sample_A_mean.parquet,PASS,11447
+Usable observations: model_A2_sample_A_mean.parquet,PASS,11447
+Unique keys: model_A2_sample_B_eom.parquet,PASS,6827
+Usable observations: model_A2_sample_B_eom.parquet,PASS,6827
+Unique keys: model_A2_sample_B_mean.parquet,PASS,6827
+Usable observations: model_A2_sample_B_mean.parquet,PASS,6827
+Unique keys: model_A2_sample_C_eom.parquet,PASS,5814
+Usable observations: model_A2_sample_C_eom.parquet,PASS,5814
+Unique keys: model_A2_sample_C_mean.parquet,PASS,5814
+Usable observations: model_A2_sample_C_mean.parquet,PASS,5814
+Unique keys: model_B_sample_A_eom.parquet,PASS,1156
+Usable observations: model_B_sample_A_eom.parquet,PASS,1155
+Unique keys: model_B_sample_A_mean.parquet,PASS,1156
+Usable observations: model_B_sample_A_mean.parquet,PASS,1155
+Unique keys: model_B_sample_B_eom.parquet,PASS,1156
+Usable observations: model_B_sample_B_eom.parquet,PASS,1155
+Unique keys: model_B_sample_B_mean.parquet,PASS,1156
+Usable observations: model_B_sample_B_mean.parquet,PASS,1155
+Unique keys: model_B_sample_C_eom.parquet,PASS,782
+Usable observations: model_B_sample_C_eom.parquet,PASS,782
+Unique keys: model_B_sample_C_mean.parquet,PASS,782
+Usable observations: model_B_sample_C_mean.parquet,PASS,782
