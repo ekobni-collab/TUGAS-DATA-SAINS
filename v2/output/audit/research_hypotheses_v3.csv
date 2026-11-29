@@ -1,0 +1,10 @@
+hypothesis,model,description,alternative_hypothesis,priority,development_stage,inference
+H1,A1,Producer price transmission,beta > 0,Baseline,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H2,A2,Wholesale price transmission,beta > 0,Baseline,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H3,B,Food price transmission to inflation,beta > 0,Baseline,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H4a,A1,Ramadan moderation,delta != 0,Primary,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H4b,A2,Ramadan moderation,delta != 0,Primary,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H4c,B,Ramadan moderation,delta != 0,Primary,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H5,A1/A2,Commodity heterogeneity,Interaction differences != 0,Extension,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H6,A1/A2/B,Geographic heterogeneity,Triple interaction != 0,Extension,Post-baseline exploratory hypothesis,Two-sided statistical tests
+H7,A1/A2/B,Demographic heterogeneity,Triple interaction != 0,Extension,Post-baseline exploratory hypothesis,Two-sided statistical tests
