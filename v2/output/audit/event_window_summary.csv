@@ -1,0 +1,14 @@
+event_year_v2,event_phase,calendar_days
+2024.0,Eid,7
+2024.0,Post-Eid,30
+2024.0,Pre-Ramadan,30
+2024.0,Ramadan,29
+2025.0,Eid,7
+2025.0,Post-Eid,30
+2025.0,Pre-Ramadan,30
+2025.0,Ramadan,30
+2026.0,Eid,7
+2026.0,Post-Eid,30
+2026.0,Pre-Ramadan,30
+2026.0,Ramadan,30
+,Non-event,775
