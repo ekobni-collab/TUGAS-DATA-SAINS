@@ -1,0 +1,25 @@
+sample,aggregation,model,unit,rows_before,rows_after,rows_excluded,retention_pct
+A,mean,A1,Province-Commodity-Month,11560,7776,3784,67.26643598615917
+A,mean,A2,Province-Commodity-Month,11560,11447,113,99.02249134948097
+A,mean,Full chain,Province-Commodity-Month,11560,7768,3792,67.19723183391004
+A,mean,B,Province-Month,1156,1155,1,99.91349480968859
+A,eom,A1,Province-Commodity-Month,11560,7708,3852,66.67820069204153
+A,eom,A2,Province-Commodity-Month,11560,11447,113,99.02249134948097
+A,eom,Full chain,Province-Commodity-Month,11560,7700,3860,66.60899653979239
+A,eom,B,Province-Month,1156,1155,1,99.91349480968859
+B,mean,A1,Province-Commodity-Month,6936,6076,860,87.60092272202999
+B,mean,A2,Province-Commodity-Month,6936,6827,109,98.42848904267589
+B,mean,Full chain,Province-Commodity-Month,6936,6070,866,87.51441753171856
+B,mean,B,Province-Month,1156,1155,1,99.91349480968859
+B,eom,A1,Province-Commodity-Month,6936,6020,916,86.79354094579008
+B,eom,A2,Province-Commodity-Month,6936,6827,109,98.42848904267589
+B,eom,Full chain,Province-Commodity-Month,6936,6014,922,86.70703575547866
+B,eom,B,Province-Month,1156,1155,1,99.91349480968859
+C,mean,A1,Province-Commodity-Month,5814,5814,0,100.0
+C,mean,A2,Province-Commodity-Month,5814,5814,0,100.0
+C,mean,Full chain,Province-Commodity-Month,5814,5814,0,100.0
+C,mean,B,Province-Month,782,782,0,100.0
+C,eom,A1,Province-Commodity-Month,5814,5790,24,99.58720330237358
+C,eom,A2,Province-Commodity-Month,5814,5814,0,100.0
+C,eom,Full chain,Province-Commodity-Month,5814,5790,24,99.58720330237358
+C,eom,B,Province-Month,782,782,0,100.0
