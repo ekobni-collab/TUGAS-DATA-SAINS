@@ -1,0 +1,73 @@
+commodity,market_level,event_phase,median_index,series_count
+Beras,producer,Eid,100.54036243822075,91
+Beras,producer,Post-Eid,100.33234859675036,91
+Beras,producer,Pre-Ramadan,100.0,91
+Beras,producer,Ramadan,100.33234859675036,91
+Beras,traditional,Eid,100.35087719298245,91
+Beras,traditional,Post-Eid,100.37964955425761,91
+Beras,traditional,Pre-Ramadan,100.0,91
+Beras,traditional,Ramadan,100.32649253731344,91
+Beras,wholesale,Eid,100.53587377195593,91
+Beras,wholesale,Post-Eid,100.70099454603786,91
+Beras,wholesale,Pre-Ramadan,100.0,91
+Beras,wholesale,Ramadan,100.51231201454306,91
+Cabai Merah,producer,Eid,101.61699429296132,92
+Cabai Merah,producer,Post-Eid,97.12918660287082,93
+Cabai Merah,producer,Pre-Ramadan,100.0,93
+Cabai Merah,producer,Ramadan,100.76502011475301,93
+Cabai Merah,traditional,Eid,106.24101939717565,92
+Cabai Merah,traditional,Post-Eid,95.39247663291421,93
+Cabai Merah,traditional,Pre-Ramadan,100.0,93
+Cabai Merah,traditional,Ramadan,99.60985312117502,93
+Cabai Merah,wholesale,Eid,104.90230967159735,92
+Cabai Merah,wholesale,Post-Eid,100.05816076718109,93
+Cabai Merah,wholesale,Pre-Ramadan,100.0,93
+Cabai Merah,wholesale,Ramadan,98.65758754863813,93
+Cabai Rawit,producer,Eid,110.36522872391285,90
+Cabai Rawit,producer,Post-Eid,105.60344827586208,91
+Cabai Rawit,producer,Pre-Ramadan,100.0,91
+Cabai Rawit,producer,Ramadan,104.46092413006276,91
+Cabai Rawit,traditional,Eid,112.88028923725275,90
+Cabai Rawit,traditional,Post-Eid,98.49948171712478,91
+Cabai Rawit,traditional,Pre-Ramadan,100.0,91
+Cabai Rawit,traditional,Ramadan,109.93409309350542,91
+Cabai Rawit,wholesale,Eid,112.44605736540598,90
+Cabai Rawit,wholesale,Post-Eid,100.16759776536313,91
+Cabai Rawit,wholesale,Pre-Ramadan,100.0,91
+Cabai Rawit,wholesale,Ramadan,111.4188325521943,91
+Daging Ayam,producer,Eid,100.92131474103586,89
+Daging Ayam,producer,Post-Eid,101.8799272286234,89
+Daging Ayam,producer,Pre-Ramadan,100.0,89
+Daging Ayam,producer,Ramadan,100.89959373186304,89
+Daging Ayam,traditional,Eid,104.75924278998858,89
+Daging Ayam,traditional,Post-Eid,99.56004082095475,89
+Daging Ayam,traditional,Pre-Ramadan,100.0,89
+Daging Ayam,traditional,Ramadan,102.39434933556807,89
+Daging Ayam,wholesale,Eid,104.6044370029301,89
+Daging Ayam,wholesale,Post-Eid,102.24719101123596,89
+Daging Ayam,wholesale,Pre-Ramadan,100.0,89
+Daging Ayam,wholesale,Ramadan,102.92665726375178,89
+Daging Sapi,producer,Eid,100.87707182320442,82
+Daging Sapi,producer,Post-Eid,100.98124588903403,82
+Daging Sapi,producer,Pre-Ramadan,100.0,82
+Daging Sapi,producer,Ramadan,100.15703051212674,82
+Daging Sapi,traditional,Eid,102.87561810583311,82
+Daging Sapi,traditional,Post-Eid,100.85196898964622,82
+Daging Sapi,traditional,Pre-Ramadan,100.0,82
+Daging Sapi,traditional,Ramadan,101.00387963316558,82
+Daging Sapi,wholesale,Eid,101.56498287047162,82
+Daging Sapi,wholesale,Post-Eid,100.7611595150167,82
+Daging Sapi,wholesale,Pre-Ramadan,100.0,82
+Daging Sapi,wholesale,Ramadan,100.39917172762182,82
+Telur Ayam,producer,Eid,105.03225806451613,91
+Telur Ayam,producer,Post-Eid,102.96636376418812,92
+Telur Ayam,producer,Pre-Ramadan,100.0,92
+Telur Ayam,producer,Ramadan,102.43080459815262,92
+Telur Ayam,traditional,Eid,102.99676025917925,91
+Telur Ayam,traditional,Post-Eid,101.01200795179533,92
+Telur Ayam,traditional,Pre-Ramadan,100.0,92
+Telur Ayam,traditional,Ramadan,102.70568552608299,92
+Telur Ayam,wholesale,Eid,104.11245132491214,91
+Telur Ayam,wholesale,Post-Eid,102.42290087611549,92
+Telur Ayam,wholesale,Pre-Ramadan,100.0,92
+Telur Ayam,wholesale,Ramadan,104.2196627534551,92
