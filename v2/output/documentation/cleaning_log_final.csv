@@ -1,0 +1,8 @@
+version,dataset,activity,rows_before,rows_after,rows_removed,values_changed,reason,row_count_check
+V1,PIHPS,invalid_nonpositive_to_NA,700881,700881,0,,"Tidak membuang observasi; nilai <=0 ditandai NA, audit flag tersimpan",PASS
+V1,panel,restrict_target_period,11900,11560,340,,BPS rentang 2024-Jan sampai 2026-Okt,PASS
+V1,panel,merge_calendar_demo_bps_left,11560,11560,0,,"Left join preservasi semua baris PIHPS; mismatch disimpan sebagai file, bukan dibuang",PASS
+V1,panel,model_complete_cases,11560,7768,3792,,Dropped hanya di estimation sample; master tanpa drop tetap disimpan,PASS
+V2,PIHPS daily,Load V1 daily data,700881,700881,0,0,Preserve baseline,PASS
+V2,PIHPS daily,Add quality flags,700881,700881,0,0,Identify anomalies for review,PASS
+V2,PIHPS daily,Create price_v2,700881,700881,0,0,Nonpositive prices excluded from log analysis,PASS
