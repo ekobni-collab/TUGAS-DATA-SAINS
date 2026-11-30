@@ -1,0 +1,4 @@
+model,province_clusters,month_clusters,observed_intersections,possible_intersections,intersection_coverage_pct,min_intersection_size,max_intersection_size,mean_intersection_size,singleton_intersections,ramadan_exposure_months,ramadan_cycles
+A1,32,34,1055,1088,96.96691176470588,1,9,7.3706161137440755,1,5,3
+A2,34,34,1155,1156,99.91349480968859,9,10,9.910822510822511,0,5,3
+B,34,34,1155,1156,99.91349480968859,1,1,1.0,1155,5,3

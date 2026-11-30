@@ -1,0 +1,257 @@
+file_name,file_type,size_mb,file_path
+bps_inflation_monthly.parquet,.parquet,0.0083,/content/ramadan_research/baseline_v1/data/cleaned/bps_inflation_monthly.parquet
+demography_province_year.parquet,.parquet,0.0075,/content/ramadan_research/baseline_v1/data/cleaned/demography_province_year.parquet
+pihps_long.parquet,.parquet,2.9487,/content/ramadan_research/baseline_v1/data/cleaned/pihps_long.parquet
+calendar_monthly.csv,.csv,0.0009,/content/ramadan_research/baseline_v1/data/processed/calendar_monthly.csv
+panel_inflation_province_month.parquet,.parquet,0.0487,/content/ramadan_research/baseline_v1/data/processed/panel_inflation_province_month.parquet
+panel_master_unbalanced.parquet,.parquet,0.4693,/content/ramadan_research/baseline_v1/data/processed/panel_master_unbalanced.parquet
+panel_model_complete_cases.parquet,.parquet,0.3603,/content/ramadan_research/baseline_v1/data/processed/panel_model_complete_cases.parquet
+pihps_monthly_long.parquet,.parquet,0.7486,/content/ramadan_research/baseline_v1/data/processed/pihps_monthly_long.parquet
+Inflasi Bulanan (M-to-M) Makanan 2024.xlsx,.xlsx,0.0116,/content/ramadan_research/baseline_v1/data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2024.xlsx
+Inflasi Bulanan (M-to-M) Makanan 2025.xlsx,.xlsx,0.0117,/content/ramadan_research/baseline_v1/data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2025.xlsx
+Inflasi Bulanan (M-to-M) Makanan 2026.xlsx,.xlsx,0.0112,/content/ramadan_research/baseline_v1/data/raw/bps_inflation/Inflasi Bulanan (M-to-M) Makanan 2026.xlsx
+ramadan_calendar.csv,.csv,0.0003,/content/ramadan_research/baseline_v1/data/raw/calendar/ramadan_calendar.csv
+jumlah-penduduk-menurut-agama-2024.xlsx,.xlsx,0.028,/content/ramadan_research/baseline_v1/data/raw/demografi/jumlah-penduduk-menurut-agama-2024.xlsx
+jumlah-penduduk-menurut-agama-2025.xlsx,.xlsx,0.0272,/content/ramadan_research/baseline_v1/data/raw/demografi/jumlah-penduduk-menurut-agama-2025.xlsx
+Tabel Harga Bawang Merah Produsen 2023 2026.xlsx,.xlsx,0.0801,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Tabel Harga Bawang Putih Produsen 2023 2026.xlsx,.xlsx,0.0217,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Bawang Putih Produsen 2023 2026.xlsx
+Tabel Harga Beras Produsen 2023 2026.xlsx,.xlsx,0.0971,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Beras Produsen 2023 2026.xlsx
+Tabel Harga Cabai Merah Produsen 2023 2026.xlsx,.xlsx,0.1045,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx,.xlsx,0.1023,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Tabel Harga Daging Ayam Produsen 2023 2026.xlsx,.xlsx,0.1012,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Tabel Harga Daging Sapi Produsen 2023 2026.xlsx,.xlsx,0.0865,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Daging Sapi Produsen 2023 2026.xlsx
+Tabel Harga Gula Pasir Produsen 2023 2026.xlsx,.xlsx,0.0489,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Gula Pasir Produsen 2023 2026.xlsx
+Tabel Harga Minyak Goreng Produsen 2023 2026.xlsx,.xlsx,0.0513,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Minyak Goreng Produsen 2023 2026.xlsx
+Tabel Harga Telur Ayam Produsen 2023 2026.xlsx,.xlsx,0.1023,/content/ramadan_research/baseline_v1/data/raw/pihps_producer/Tabel Harga Telur Ayam Produsen 2023 2026.xlsx
+Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1404,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Bawang Putih Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1254,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Bawang Putih Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Beras Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1076,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Beras Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1563,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1568,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Daging Ayam Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1367,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Daging Ayam Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Daging Sapi Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1074,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Daging Sapi Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Gula Pasir Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1072,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Gula Pasir Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Minyak Goreng Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1095,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Minyak Goreng Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Telur Ayam Pasar Tradisional 2023 2026.xlsx,.xlsx,0.1227,/content/ramadan_research/baseline_v1/data/raw/pihps_traditional/Tabel Harga Telur Ayam Pasar Tradisional 2023 2026.xlsx
+Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx,.xlsx,0.1176,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Tabel Harga Bawang Putih Pedagang Besar 2023 2026.xlsx,.xlsx,0.1127,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Bawang Putih Pedagang Besar 2023 2026.xlsx
+Tabel Harga Beras Pedagang Besar 2023 2026.xlsx,.xlsx,0.105,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Beras Pedagang Besar 2023 2026.xlsx
+Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx,.xlsx,0.1217,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx,.xlsx,0.1222,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Tabel Harga Daging Ayam Pedagang Besar 2023 2026.xlsx,.xlsx,0.1123,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Daging Ayam Pedagang Besar 2023 2026.xlsx
+Tabel Harga Daging Sapi Pedagang Besar 2023 2026.xlsx,.xlsx,0.0942,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Daging Sapi Pedagang Besar 2023 2026.xlsx
+Tabel Harga Gula Pasir Pedagang Besar 2023 2026.xlsx,.xlsx,0.1058,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Gula Pasir Pedagang Besar 2023 2026.xlsx
+Tabel Harga Minyak Goreng Pedagang Besar 2023 2026.xlsx,.xlsx,0.1064,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Minyak Goreng Pedagang Besar 2023 2026.xlsx
+Tabel Harga Telur Ayam Pedagang Besar 2023 2026.xlsx,.xlsx,0.1129,/content/ramadan_research/baseline_v1/data/raw/pihps_wholesale/Tabel Harga Telur Ayam Pedagang Besar 2023 2026.xlsx
+cleaning_merging_log.csv,.csv,0.0005,/content/ramadan_research/baseline_v1/output/audit/cleaning_merging_log.csv
+codebook.csv,.csv,0.0082,/content/ramadan_research/baseline_v1/output/audit/codebook.csv
+descriptive_geo.csv,.csv,0.0005,/content/ramadan_research/baseline_v1/output/audit/descriptive_geo.csv
+descriptive_inflation_overall.csv,.csv,0.0001,/content/ramadan_research/baseline_v1/output/audit/descriptive_inflation_overall.csv
+descriptive_inflation_ramadan.csv,.csv,0.0002,/content/ramadan_research/baseline_v1/output/audit/descriptive_inflation_ramadan.csv
+descriptive_market_level.csv,.csv,0.0003,/content/ramadan_research/baseline_v1/output/audit/descriptive_market_level.csv
+descriptive_overall_price.csv,.csv,0.0001,/content/ramadan_research/baseline_v1/output/audit/descriptive_overall_price.csv
+descriptive_ramadan_vs_nonramadan.csv,.csv,0.0005,/content/ramadan_research/baseline_v1/output/audit/descriptive_ramadan_vs_nonramadan.csv
+file_inventory.csv,.csv,0.0069,/content/ramadan_research/baseline_v1/output/audit/file_inventory.csv
+merge_bps_unmatched.csv,.csv,0.0003,/content/ramadan_research/baseline_v1/output/audit/merge_bps_unmatched.csv
+merge_calendar_unmatched.csv,.csv,0.0003,/content/ramadan_research/baseline_v1/output/audit/merge_calendar_unmatched.csv
+merge_demo_unmatched.csv,.csv,0.0003,/content/ramadan_research/baseline_v1/output/audit/merge_demo_unmatched.csv
+missing_by_series.csv,.csv,0.0469,/content/ramadan_research/baseline_v1/output/audit/missing_by_series.csv
+model_B_estimation_sample.csv,.csv,0.1612,/content/ramadan_research/baseline_v1/output/audit/model_B_estimation_sample.csv
+model_excluded_rows.csv,.csv,0.6632,/content/ramadan_research/baseline_v1/output/audit/model_excluded_rows.csv
+operationalization_table.csv,.csv,0.0012,/content/ramadan_research/baseline_v1/output/audit/operationalization_table.csv
+parser_failures.csv,.csv,0.0,/content/ramadan_research/baseline_v1/output/audit/parser_failures.csv
+pihps_coverage.csv,.csv,0.0734,/content/ramadan_research/baseline_v1/output/audit/pihps_coverage.csv
+pihps_duplicate_keys.csv,.csv,0.0001,/content/ramadan_research/baseline_v1/output/audit/pihps_duplicate_keys.csv
+pihps_parser_diagnostics.csv,.csv,0.0024,/content/ramadan_research/baseline_v1/output/audit/pihps_parser_diagnostics.csv
+research_caveats.csv,.csv,0.0008,/content/ramadan_research/baseline_v1/output/audit/research_caveats.csv
+stylized_facts.csv,.csv,0.0017,/content/ramadan_research/baseline_v1/output/audit/stylized_facts.csv
+05_demography_cross_tab.csv,.csv,0.0007,/content/ramadan_research/baseline_v1/output/visualization/05_demography_cross_tab.csv
+pihps_daily_v2.parquet,.parquet,6.0936,/content/ramadan_research/v2/data/cleaned/pihps_daily_v2.parquet
+Ramadan_Cleaning_Merging_Log_V2.xlsx,.xlsx,0.5877,/content/ramadan_research/v2/data/final/Ramadan_Cleaning_Merging_Log_V2.xlsx
+Ramadan_Descriptive_Statistics_V2.xlsx,.xlsx,0.6183,/content/ramadan_research/v2/data/final/Ramadan_Descriptive_Statistics_V2.xlsx
+Ramadan_Master_Dataset_V2_2024_2026.csv,.csv,4.6457,/content/ramadan_research/v2/data/final/Ramadan_Master_Dataset_V2_2024_2026.csv
+Ramadan_Master_Dataset_V2_2024_2026.parquet,.parquet,0.7385,/content/ramadan_research/v2/data/final/Ramadan_Master_Dataset_V2_2024_2026.parquet
+Ramadan_Master_Dataset_V2_2024_2026.xlsx,.xlsx,2.7489,/content/ramadan_research/v2/data/final/Ramadan_Master_Dataset_V2_2024_2026.xlsx
+cross_format_validation.csv,.csv,0.0003,/content/ramadan_research/v2/data/final/cross_format_validation.csv
+dataset_manifest.csv,.csv,0.0008,/content/ramadan_research/v2/data/final/dataset_manifest.csv
+final_codebook.csv,.csv,0.0072,/content/ramadan_research/v2/data/final/final_codebook.csv
+final_missing_profile.csv,.csv,0.0021,/content/ramadan_research/v2/data/final/final_missing_profile.csv
+final_qa_report.csv,.csv,0.0007,/content/ramadan_research/v2/data/final/final_qa_report.csv
+daily_volatility_series.csv,.csv,0.6378,/content/ramadan_research/v2/data/processed/daily_volatility_series.csv
+demography_v2.csv,.csv,0.009,/content/ramadan_research/v2/data/processed/demography_v2.csv
+event_calendar_daily_v2.csv,.csv,0.0283,/content/ramadan_research/v2/data/processed/event_calendar_daily_v2.csv
+matched_price_gap.csv,.csv,0.0778,/content/ramadan_research/v2/data/processed/matched_price_gap.csv
+model_A1_sample_A_eom.parquet,.parquet,0.6866,/content/ramadan_research/v2/data/processed/models/model_A1_sample_A_eom.parquet
+model_A1_sample_A_mean.parquet,.parquet,0.7265,/content/ramadan_research/v2/data/processed/models/model_A1_sample_A_mean.parquet
+model_A1_sample_B_eom.parquet,.parquet,0.554,/content/ramadan_research/v2/data/processed/models/model_A1_sample_B_eom.parquet
+model_A1_sample_B_mean.parquet,.parquet,0.5845,/content/ramadan_research/v2/data/processed/models/model_A1_sample_B_mean.parquet
+model_A1_sample_C_eom.parquet,.parquet,0.5319,/content/ramadan_research/v2/data/processed/models/model_A1_sample_C_eom.parquet
+model_A1_sample_C_mean.parquet,.parquet,0.5597,/content/ramadan_research/v2/data/processed/models/model_A1_sample_C_mean.parquet
+model_A2_sample_A_eom.parquet,.parquet,0.9013,/content/ramadan_research/v2/data/processed/models/model_A2_sample_A_eom.parquet
+model_A2_sample_A_mean.parquet,.parquet,0.9632,/content/ramadan_research/v2/data/processed/models/model_A2_sample_A_mean.parquet
+model_A2_sample_B_eom.parquet,.parquet,0.6041,/content/ramadan_research/v2/data/processed/models/model_A2_sample_B_eom.parquet
+model_A2_sample_B_mean.parquet,.parquet,0.6317,/content/ramadan_research/v2/data/processed/models/model_A2_sample_B_mean.parquet
+model_A2_sample_C_eom.parquet,.parquet,0.5418,/content/ramadan_research/v2/data/processed/models/model_A2_sample_C_eom.parquet
+model_A2_sample_C_mean.parquet,.parquet,0.5644,/content/ramadan_research/v2/data/processed/models/model_A2_sample_C_mean.parquet
+model_B_sample_A_eom.parquet,.parquet,0.0564,/content/ramadan_research/v2/data/processed/models/model_B_sample_A_eom.parquet
+model_B_sample_A_mean.parquet,.parquet,0.0564,/content/ramadan_research/v2/data/processed/models/model_B_sample_A_mean.parquet
+model_B_sample_B_eom.parquet,.parquet,0.0564,/content/ramadan_research/v2/data/processed/models/model_B_sample_B_eom.parquet
+model_B_sample_B_mean.parquet,.parquet,0.0564,/content/ramadan_research/v2/data/processed/models/model_B_sample_B_mean.parquet
+model_B_sample_C_eom.parquet,.parquet,0.0433,/content/ramadan_research/v2/data/processed/models/model_B_sample_C_eom.parquet
+model_B_sample_C_mean.parquet,.parquet,0.0433,/content/ramadan_research/v2/data/processed/models/model_B_sample_C_mean.parquet
+monthly_ramadan_exposure_v2.csv,.csv,0.0019,/content/ramadan_research/v2/data/processed/monthly_ramadan_exposure_v2.csv
+panel_lag_v2.parquet,.parquet,1.6183,/content/ramadan_research/v2/data/processed/panel_lag_v2.parquet
+panel_master_v2.parquet,.parquet,0.7385,/content/ramadan_research/v2/data/processed/panel_master_v2.parquet
+panel_with_eligibility_flags.parquet,.parquet,0.4735,/content/ramadan_research/v2/data/processed/panel_with_eligibility_flags.parquet
+pihps_daily_event_v2.parquet,.parquet,9.2949,/content/ramadan_research/v2/data/processed/pihps_daily_event_v2.parquet
+pihps_monthly_v2.parquet,.parquet,0.7418,/content/ramadan_research/v2/data/processed/pihps_monthly_v2.parquet
+pihps_weekly_v2.parquet,.parquet,1.1798,/content/ramadan_research/v2/data/processed/pihps_weekly_v2.parquet
+ramadan_event_index.csv,.csv,0.0112,/content/ramadan_research/v2/data/processed/ramadan_event_index.csv
+weekly_volatility_series.csv,.csv,0.2962,/content/ramadan_research/v2/data/processed/weekly_volatility_series.csv
+aggregation_common_sample_v2.csv,.csv,0.0007,/content/ramadan_research/v2/output/audit/aggregation_common_sample_v2.csv
+baseline_integrity.csv,.csv,0.0001,/content/ramadan_research/v2/output/audit/baseline_integrity.csv
+baseline_inventory.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/baseline_inventory.csv
+baseline_schema.csv,.csv,0.0048,/content/ramadan_research/v2/output/audit/baseline_schema.csv
+cleaning_log_v2.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/cleaning_log_v2.csv
+codebook_v2.csv,.csv,0.0053,/content/ramadan_research/v2/output/audit/codebook_v2.csv
+commodity_group_transmission.csv,.csv,0.0015,/content/ramadan_research/v2/output/audit/commodity_group_transmission.csv
+commodity_transmission_comparison.csv,.csv,0.0017,/content/ramadan_research/v2/output/audit/commodity_transmission_comparison.csv
+commodity_transmission_detail.csv,.csv,0.0068,/content/ramadan_research/v2/output/audit/commodity_transmission_detail.csv
+cross_market_gap_summary.csv,.csv,0.0009,/content/ramadan_research/v2/output/audit/cross_market_gap_summary.csv
+daily_volatility_summary.csv,.csv,0.0021,/content/ramadan_research/v2/output/audit/daily_volatility_summary.csv
+data_quality_summary.csv,.csv,0.0002,/content/ramadan_research/v2/output/audit/data_quality_summary.csv
+demographic_continuous_correlation.csv,.csv,0.0001,/content/ramadan_research/v2/output/audit/demographic_continuous_correlation.csv
+demographic_group_membership.csv,.csv,0.0015,/content/ramadan_research/v2/output/audit/demographic_group_membership.csv
+demographic_group_summary.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/demographic_group_summary.csv
+demographic_transmission_comparison.csv,.csv,0.0005,/content/ramadan_research/v2/output/audit/demographic_transmission_comparison.csv
+demographic_transmission_detail.csv,.csv,0.0022,/content/ramadan_research/v2/output/audit/demographic_transmission_detail.csv
+descriptive_commodity_v2.csv,.csv,0.0064,/content/ramadan_research/v2/output/audit/descriptive_commodity_v2.csv
+descriptive_models_v2.csv,.csv,0.0023,/content/ramadan_research/v2/output/audit/descriptive_models_v2.csv
+descriptive_ramadan_v2.csv,.csv,0.01,/content/ramadan_research/v2/output/audit/descriptive_ramadan_v2.csv
+event_price_index_summary.csv,.csv,0.0034,/content/ramadan_research/v2/output/audit/event_price_index_summary.csv
+event_window_summary.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/event_window_summary.csv
+extreme_cross_market_gap.csv,.csv,0.2865,/content/ramadan_research/v2/output/audit/extreme_cross_market_gap.csv
+extreme_price_cases.csv,.csv,0.0844,/content/ramadan_research/v2/output/audit/extreme_price_cases.csv
+feasibility_producer.csv,.csv,0.0042,/content/ramadan_research/v2/output/audit/feasibility_producer.csv
+feasibility_traditional.csv,.csv,0.0061,/content/ramadan_research/v2/output/audit/feasibility_traditional.csv
+feasibility_wholesale.csv,.csv,0.0041,/content/ramadan_research/v2/output/audit/feasibility_wholesale.csv
+food_inflation_demographic.csv,.csv,0.0011,/content/ramadan_research/v2/output/audit/food_inflation_demographic.csv
+food_inflation_descriptive_v2.csv,.csv,0.0005,/content/ramadan_research/v2/output/audit/food_inflation_descriptive_v2.csv
+food_inflation_geographic.csv,.csv,0.0007,/content/ramadan_research/v2/output/audit/food_inflation_geographic.csv
+food_inflation_lead_lag.csv,.csv,0.001,/content/ramadan_research/v2/output/audit/food_inflation_lead_lag.csv
+food_inflation_transmission_v2.csv,.csv,0.0004,/content/ramadan_research/v2/output/audit/food_inflation_transmission_v2.csv
+full_chain_transmission_comparison.csv,.csv,0.0004,/content/ramadan_research/v2/output/audit/full_chain_transmission_comparison.csv
+full_chain_transmission_detail.csv,.csv,0.0004,/content/ramadan_research/v2/output/audit/full_chain_transmission_detail.csv
+geographic_transmission_comparison.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/geographic_transmission_comparison.csv
+geographic_transmission_detail.csv,.csv,0.0014,/content/ramadan_research/v2/output/audit/geographic_transmission_detail.csv
+lead_lag_correlation_v2.csv,.csv,0.0022,/content/ramadan_research/v2/output/audit/lead_lag_correlation_v2.csv
+long_price_stagnation.csv,.csv,0.6337,/content/ramadan_research/v2/output/audit/long_price_stagnation.csv
+model_attrition_by_variable.csv,.csv,0.0002,/content/ramadan_research/v2/output/audit/model_attrition_by_variable.csv
+model_missing_patterns.csv,.csv,0.0003,/content/ramadan_research/v2/output/audit/model_missing_patterns.csv
+monthly_food_inflation_dynamics.csv,.csv,0.0019,/content/ramadan_research/v2/output/audit/monthly_food_inflation_dynamics.csv
+outlier_by_phase.csv,.csv,0.001,/content/ramadan_research/v2/output/audit/outlier_by_phase.csv
+outlier_summary.csv,.csv,0.0022,/content/ramadan_research/v2/output/audit/outlier_summary.csv
+price_anomaly_summary.csv,.csv,0.0011,/content/ramadan_research/v2/output/audit/price_anomaly_summary.csv
+price_stagnation_summary.csv,.csv,0.0011,/content/ramadan_research/v2/output/audit/price_stagnation_summary.csv
+price_update_by_monthday.csv,.csv,0.0035,/content/ramadan_research/v2/output/audit/price_update_by_monthday.csv
+price_update_by_weekday.csv,.csv,0.0007,/content/ramadan_research/v2/output/audit/price_update_by_weekday.csv
+price_update_frequency.csv,.csv,0.0015,/content/ramadan_research/v2/output/audit/price_update_frequency.csv
+province_transmission_comparison.csv,.csv,0.0079,/content/ramadan_research/v2/output/audit/province_transmission_comparison.csv
+province_transmission_detail.csv,.csv,0.0223,/content/ramadan_research/v2/output/audit/province_transmission_detail.csv
+ramadan_intensity_transmission_v2.csv,.csv,0.0005,/content/ramadan_research/v2/output/audit/ramadan_intensity_transmission_v2.csv
+ramadan_price_gap_summary.csv,.csv,0.0027,/content/ramadan_research/v2/output/audit/ramadan_price_gap_summary.csv
+ramadan_transmission_comparison_v2.csv,.csv,0.0006,/content/ramadan_research/v2/output/audit/ramadan_transmission_comparison_v2.csv
+research_hypotheses_v3.csv,.csv,0.0011,/content/ramadan_research/v2/output/audit/research_hypotheses_v3.csv
+sample_feasibility_commodity.csv,.csv,0.0006,/content/ramadan_research/v2/output/audit/sample_feasibility_commodity.csv
+sample_feasibility_province.csv,.csv,0.0013,/content/ramadan_research/v2/output/audit/sample_feasibility_province.csv
+structural_missingness.csv,.csv,0.0958,/content/ramadan_research/v2/output/audit/structural_missingness.csv
+structural_missingness_summary.csv,.csv,0.0001,/content/ramadan_research/v2/output/audit/structural_missingness_summary.csv
+stylized_facts_stage6b.csv,.csv,0.002,/content/ramadan_research/v2/output/audit/stylized_facts_stage6b.csv
+temporal_missingness.csv,.csv,0.077,/content/ramadan_research/v2/output/audit/temporal_missingness.csv
+temporal_missingness_summary.csv,.csv,0.0002,/content/ramadan_research/v2/output/audit/temporal_missingness_summary.csv
+weekly_volatility_summary.csv,.csv,0.001,/content/ramadan_research/v2/output/audit/weekly_volatility_summary.csv
+commodity_statistics.csv,.csv,0.0866,/content/ramadan_research/v2/output/descriptive/commodity_statistics.csv
+correlation_matrix.csv,.csv,0.0075,/content/ramadan_research/v2/output/descriptive/correlation_matrix.csv
+demographic_statistics.csv,.csv,0.0131,/content/ramadan_research/v2/output/descriptive/demographic_statistics.csv
+descriptive_qa.csv,.csv,0.0009,/content/ramadan_research/v2/output/descriptive/descriptive_qa.csv
+geographic_statistics.csv,.csv,0.0074,/content/ramadan_research/v2/output/descriptive/geographic_statistics.csv
+market_statistics.csv,.csv,0.0125,/content/ramadan_research/v2/output/descriptive/market_statistics.csv
+model_statistics.csv,.csv,0.0032,/content/ramadan_research/v2/output/descriptive/model_statistics.csv
+overall_statistics.csv,.csv,0.0034,/content/ramadan_research/v2/output/descriptive/overall_statistics.csv
+ramadan_daily_price_trend.csv,.csv,0.0112,/content/ramadan_research/v2/output/descriptive/ramadan_daily_price_trend.csv
+ramadan_price_phase_summary.csv,.csv,0.0025,/content/ramadan_research/v2/output/descriptive/ramadan_price_phase_summary.csv
+ramadan_statistics.csv,.csv,0.0032,/content/ramadan_research/v2/output/descriptive/ramadan_statistics.csv
+cleaning_log_final.csv,.csv,0.0008,/content/ramadan_research/v2/output/documentation/cleaning_log_final.csv
+documentation_qa.csv,.csv,0.0003,/content/ramadan_research/v2/output/documentation/documentation_qa.csv
+inflation_exclusion_detail.csv,.csv,0.0005,/content/ramadan_research/v2/output/documentation/inflation_exclusion_detail.csv
+merging_log_final.csv,.csv,0.0009,/content/ramadan_research/v2/output/documentation/merging_log_final.csv
+observation_exclusion_detail.csv,.csv,2.4677,/content/ramadan_research/v2/output/documentation/observation_exclusion_detail.csv
+raw_data_inventory.csv,.csv,0.0077,/content/ramadan_research/v2/output/documentation/raw_data_inventory.csv
+research_limitations_final.csv,.csv,0.0012,/content/ramadan_research/v2/output/documentation/research_limitations_final.csv
+sample_attrition_final.csv,.csv,0.0015,/content/ramadan_research/v2/output/documentation/sample_attrition_final.csv
+stylized_facts_final.csv,.csv,0.0011,/content/ramadan_research/v2/output/documentation/stylized_facts_final.csv
+transformation_log.csv,.csv,0.0017,/content/ramadan_research/v2/output/documentation/transformation_log.csv
+45A_model_dataset_overview.csv,.csv,0.0001,/content/ramadan_research/v2/output/modeling/45A_model_dataset_overview.csv
+45A_model_file_check.csv,.csv,0.0002,/content/ramadan_research/v2/output/modeling/45A_model_file_check.csv
+45A_model_variable_inventory.csv,.csv,0.0049,/content/ramadan_research/v2/output/modeling/45A_model_variable_inventory.csv
+45B1_model_B_correction.csv,.csv,0.0002,/content/ramadan_research/v2/output/modeling/45B1_model_B_correction.csv
+45B_core_variable_check.csv,.csv,0.0004,/content/ramadan_research/v2/output/modeling/45B_core_variable_check.csv
+45B_entity_completeness.csv,.csv,0.0378,/content/ramadan_research/v2/output/modeling/45B_entity_completeness.csv
+45B_monthly_coverage.csv,.csv,0.0027,/content/ramadan_research/v2/output/modeling/45B_monthly_coverage.csv
+45B_panel_structure_summary.csv,.csv,0.0004,/content/ramadan_research/v2/output/modeling/45B_panel_structure_summary.csv
+45B_panel_validation_qa.csv,.csv,0.0007,/content/ramadan_research/v2/output/modeling/45B_panel_validation_qa.csv
+45C_core_variable_missing_audit.csv,.csv,0.0004,/content/ramadan_research/v2/output/modeling/45C_core_variable_missing_audit.csv
+45C_ramadan_sample_coverage.csv,.csv,0.0003,/content/ramadan_research/v2/output/modeling/45C_ramadan_sample_coverage.csv
+45C_regression_eligibility_qa.csv,.csv,0.0007,/content/ramadan_research/v2/output/modeling/45C_regression_eligibility_qa.csv
+45C_regression_eligibility_summary.csv,.csv,0.0003,/content/ramadan_research/v2/output/modeling/45C_regression_eligibility_summary.csv
+45C_regression_exclusion_log.csv,.csv,0.0002,/content/ramadan_research/v2/output/modeling/45C_regression_exclusion_log.csv
+45D1_baseline_sample_integrity.csv,.csv,0.0001,/content/ramadan_research/v2/output/modeling/45D1_baseline_sample_integrity.csv
+45D1_distribution_summary.csv,.csv,0.0016,/content/ramadan_research/v2/output/modeling/45D1_distribution_summary.csv
+45D1_outlier_details.csv,.csv,2.6489,/content/ramadan_research/v2/output/modeling/45D1_outlier_details.csv
+45D1_outlier_flag_summary.csv,.csv,0.0006,/content/ramadan_research/v2/output/modeling/45D1_outlier_flag_summary.csv
+45D1_outliers_by_ramadan.csv,.csv,0.0006,/content/ramadan_research/v2/output/modeling/45D1_outliers_by_ramadan.csv
+45D1_top_extreme_observations.csv,.csv,0.0152,/content/ramadan_research/v2/output/modeling/45D1_top_extreme_observations.csv
+45D_correlation_matrix.csv,.csv,0.0015,/content/ramadan_research/v2/output/modeling/45D_correlation_matrix.csv
+45D_cross_model_calendar.csv,.csv,0.001,/content/ramadan_research/v2/output/modeling/45D_cross_model_calendar.csv
+45D_interaction_errors.csv,.csv,0.0001,/content/ramadan_research/v2/output/modeling/45D_interaction_errors.csv
+45D_interaction_validation.csv,.csv,0.0002,/content/ramadan_research/v2/output/modeling/45D_interaction_validation.csv
+45D_ramadan_calendar_validation.csv,.csv,0.0046,/content/ramadan_research/v2/output/modeling/45D_ramadan_calendar_validation.csv
+45D_ramadan_event_coverage.csv,.csv,0.0017,/content/ramadan_research/v2/output/modeling/45D_ramadan_event_coverage.csv
+45D_ramadan_validation_qa.csv,.csv,0.0012,/content/ramadan_research/v2/output/modeling/45D_ramadan_validation_qa.csv
+45D_variable_variation_summary.csv,.csv,0.0014,/content/ramadan_research/v2/output/modeling/45D_variable_variation_summary.csv
+45E1B_pending_dec2023.csv,.csv,0.0019,/content/ramadan_research/v2/output/modeling/step_45E/45E1B_pending_dec2023.csv
+45E1B_price_reconciliation.csv,.csv,0.0096,/content/ramadan_research/v2/output/modeling/step_45E/45E1B_price_reconciliation.csv
+45E1B_reconciliation_summary.csv,.csv,0.0002,/content/ramadan_research/v2/output/modeling/step_45E/45E1B_reconciliation_summary.csv
+45E1B_transformation_identification.csv,.csv,0.0003,/content/ramadan_research/v2/output/modeling/step_45E/45E1B_transformation_identification.csv
+45E1_extreme_verification_targets.csv,.csv,0.0034,/content/ramadan_research/v2/output/modeling/step_45E/45E1_extreme_verification_targets.csv
+45E1_source_variable_inventory.csv,.csv,0.0005,/content/ramadan_research/v2/output/modeling/step_45E/45E1_source_variable_inventory.csv
+balanced_series_v2.csv,.csv,0.0117,/content/ramadan_research/v2/output/validation/balanced_series_v2.csv
+bps_category_candidates.csv,.csv,0.0,/content/ramadan_research/v2/output/validation/bps_category_candidates.csv
+bps_category_summary.csv,.csv,0.0,/content/ramadan_research/v2/output/validation/bps_category_summary.csv
+bps_duplicate_keys.csv,.csv,0.0001,/content/ramadan_research/v2/output/validation/bps_duplicate_keys.csv
+bps_inflation_annual_summary.csv,.csv,0.0004,/content/ramadan_research/v2/output/validation/bps_inflation_annual_summary.csv
+bps_inflation_monthly_summary.csv,.csv,0.002,/content/ramadan_research/v2/output/validation/bps_inflation_monthly_summary.csv
+bps_monthly_coverage.csv,.csv,0.0022,/content/ramadan_research/v2/output/validation/bps_monthly_coverage.csv
+bps_raw_content.csv,.csv,0.0154,/content/ramadan_research/v2/output/validation/bps_raw_content.csv
+bps_raw_inventory.csv,.csv,0.0002,/content/ramadan_research/v2/output/validation/bps_raw_inventory.csv
+bps_raw_reconciliation_detail.csv,.csv,0.1014,/content/ramadan_research/v2/output/validation/bps_raw_reconciliation_detail.csv
+bps_raw_reconciliation_summary.csv,.csv,0.0001,/content/ramadan_research/v2/output/validation/bps_raw_reconciliation_summary.csv
+demography_proxy_correction.csv,.csv,0.0001,/content/ramadan_research/v2/output/validation/demography_proxy_correction.csv
+demography_validation.csv,.csv,0.009,/content/ramadan_research/v2/output/validation/demography_validation.csv
+final_dataset_qa.csv,.csv,0.0023,/content/ramadan_research/v2/output/validation/final_dataset_qa.csv
+geo_demography_summary.csv,.csv,0.0006,/content/ramadan_research/v2/output/validation/geo_demography_summary.csv
+model_A_inventory.csv,.csv,0.0007,/content/ramadan_research/v2/output/validation/model_A_inventory.csv
+model_B_excluded_detail.csv,.csv,0.0008,/content/ramadan_research/v2/output/validation/model_B_excluded_detail.csv
+model_B_excluded_observations.csv,.csv,0.0005,/content/ramadan_research/v2/output/validation/model_B_excluded_observations.csv
+model_B_inventory.csv,.csv,0.0005,/content/ramadan_research/v2/output/validation/model_B_inventory.csv
+monthly_aggregation_comparison.csv,.csv,0.0025,/content/ramadan_research/v2/output/validation/monthly_aggregation_comparison.csv
+monthly_aggregation_summary.csv,.csv,0.002,/content/ramadan_research/v2/output/validation/monthly_aggregation_summary.csv
+monthly_exposure_validation.csv,.csv,0.0019,/content/ramadan_research/v2/output/validation/monthly_exposure_validation.csv
+province_coverage_matrix.csv,.csv,0.0022,/content/ramadan_research/v2/output/validation/province_coverage_matrix.csv
+province_coverage_summary.csv,.csv,0.0003,/content/ramadan_research/v2/output/validation/province_coverage_summary.csv
+province_unrecognized_names.csv,.csv,0.0,/content/ramadan_research/v2/output/validation/province_unrecognized_names.csv
+sample_C_commodity_composition.csv,.csv,0.0004,/content/ramadan_research/v2/output/validation/sample_C_commodity_composition.csv
+sample_C_geo_composition.csv,.csv,0.0001,/content/ramadan_research/v2/output/validation/sample_C_geo_composition.csv
+sample_C_province_composition.csv,.csv,0.0009,/content/ramadan_research/v2/output/validation/sample_C_province_composition.csv
+sample_summary_v2.csv,.csv,0.0003,/content/ramadan_research/v2/output/validation/sample_summary_v2.csv
+v1_v2_reconciliation.csv,.csv,0.0006,/content/ramadan_research/v2/output/validation/v1_v2_reconciliation.csv

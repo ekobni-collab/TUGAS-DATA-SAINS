@@ -1,0 +1,2 @@
+model,source_row_id,province,commodity,entity_id,month,x,y,ramadan_share,x_ramadan,exclusion_reason
+B,1054,Sumatera Barat,,Sumatera Barat,2024-01-01,,-1.31,0.0,,x_missing; x_ramadan_missing

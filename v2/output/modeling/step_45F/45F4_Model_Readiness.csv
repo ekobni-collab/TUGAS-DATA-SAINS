@@ -1,0 +1,4 @@
+model,sample,aggregation,observations,provinces,entities,months,ramadan_observations,non_ramadan_observations,ramadan_exposure_months,ramadan_cycles,estimator,baseline_covariance,estimation_executed
+A1,A,monthly_mean,7776,32,237,34,1141,6635,5,3,Two-Way Fixed Effects,Province clustered,False
+A2,A,monthly_mean,11447,34,337,34,1685,9762,5,3,Two-Way Fixed Effects,Province clustered,False
+B,A,monthly_mean,1155,34,34,34,170,985,5,3,Two-Way Fixed Effects,Province clustered,False

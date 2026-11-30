@@ -1,0 +1,34 @@
+                          PanelOLS Estimation Summary                           
+================================================================================
+Dep. Variable:                      y   R-squared:                        0.7992
+Estimator:                   PanelOLS   R-squared (Between):              0.7667
+No. Observations:               11447   R-squared (Within):               0.8082
+Date:                Mon, Nov 30 2026   R-squared (Overall):              0.8081
+Time:                        12:29:05   Log-likelihood                -3.462e+04
+Cov. Estimator:             Clustered                                           
+                                        F-statistic:                   2.204e+04
+Entities:                         337   P-value                           0.0000
+Avg Obs:                       33.967   Distribution:                 F(2,11075)
+Min Obs:                       33.000                                           
+Max Obs:                       34.000   F-statistic (robust):             738.57
+                                        P-value                           0.0000
+Time periods:                      34   Distribution:                 F(2,11075)
+Avg Obs:                       336.68                                           
+Min Obs:                       326.00                                           
+Max Obs:                       337.00                                           
+                                                                                
+                             Parameter Estimates                              
+==============================================================================
+            Parameter  Std. Err.     T-stat    P-value    Lower CI    Upper CI
+------------------------------------------------------------------------------
+x              0.7587     0.0197     38.431     0.0000      0.7200      0.7974
+x_ramadan     -0.0787     0.0299    -2.6365     0.0084     -0.1373     -0.0202
+==============================================================================
+
+F-test for Poolability: 1.7023
+P-value: 0.0000
+Distribution: F(369,11075)
+
+Included effects: Entity, Time
+
+NOTE: Official reported coefficient inference uses province-cluster G-1 degrees of freedom. See Baseline_Coefficients.csv.

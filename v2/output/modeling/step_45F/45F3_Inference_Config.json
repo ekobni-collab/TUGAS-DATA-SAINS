@@ -1,0 +1,63 @@
+{
+    "step": "45F.3",
+    "specification_version": "V2_SPEC_01",
+    "frozen_dataset_version": "V2_BASELINE_01",
+    "estimator": "Two-Way Fixed Effects",
+    "baseline_sample": "A",
+    "aggregation": "monthly_mean",
+    "baseline_covariance": {
+        "type": "clustered",
+        "cluster_dimension": "province",
+        "finite_sample_correction_required": true,
+        "reference_distribution": "Student-t",
+        "degrees_of_freedom": "G_province_minus_1"
+    },
+    "two_way_robustness": {
+        "cluster_dimensions": [
+            "province",
+            "month"
+        ],
+        "reference_distribution": "Student-t",
+        "degrees_of_freedom": "min(G_province,G_month)-1",
+        "non_positive_variance_policy": "FLAG_AND_REVIEW"
+    },
+    "wild_cluster_bootstrap": {
+        "status": "PLANNED_NOT_EXECUTED",
+        "cluster_dimension": "province",
+        "target_parameter": "beta_2",
+        "null_imposed": true,
+        "proposed_replications": 9999,
+        "proposed_seed": 2026,
+        "proposed_weights": "Rademacher",
+        "implementation_validation_required": true
+    },
+    "driscoll_kraay": {
+        "status": "OPTIONAL_SENSITIVITY",
+        "proposed_kernel": "Bartlett",
+        "proposed_bandwidths": [
+            2,
+            3,
+            4
+        ],
+        "short_time_dimension_caution": true
+    },
+    "inference": {
+        "primary_parameter": "beta_2",
+        "alternative_hypothesis": "two_sided",
+        "significance_level": 0.05,
+        "confidence_level": 0.95,
+        "multiple_testing": "Report raw and Holm-adjusted p-values for three primary moderation hypotheses"
+    },
+    "limitations": {
+        "ramadan_cycles": 3,
+        "ramadan_exposure_months": 5,
+        "total_months": 34,
+        "causal_identification_established": false
+    },
+    "regression_estimation_executed": false,
+    "frozen_datasets_modified": false,
+    "validation_pass": 81,
+    "validation_fail": 0,
+    "status": "STRATEGY_DEFINED",
+    "created_at_utc": "2026-11-30T12:10:34.453524+00:00"
+}

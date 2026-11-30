@@ -1,0 +1,22 @@
+model,method,role,purpose,estimator,sample,aggregation,estimation_executed,selected_before_estimation
+A1,Conventional,BENCHMARK,Unadjusted covariance,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Heteroskedasticity robust,COMPARATOR,Heteroskedasticity adjustment,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Entity clustered,COMPARATOR,Within-entity dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Province clustered,PRIMARY_BASELINE,Within-province dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Province and month clustered,PRIMARY_ROBUSTNESS,Province and common month dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Wild cluster bootstrap,ADDITIONAL_ROBUSTNESS,Finite-cluster inference sensitivity,Two-Way Fixed Effects,A,monthly_mean,False,True
+A1,Driscoll-Kraay,OPTIONAL_SENSITIVITY,Cross-sectional and serial dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Conventional,BENCHMARK,Unadjusted covariance,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Heteroskedasticity robust,COMPARATOR,Heteroskedasticity adjustment,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Entity clustered,COMPARATOR,Within-entity dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Province clustered,PRIMARY_BASELINE,Within-province dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Province and month clustered,PRIMARY_ROBUSTNESS,Province and common month dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Wild cluster bootstrap,ADDITIONAL_ROBUSTNESS,Finite-cluster inference sensitivity,Two-Way Fixed Effects,A,monthly_mean,False,True
+A2,Driscoll-Kraay,OPTIONAL_SENSITIVITY,Cross-sectional and serial dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Conventional,BENCHMARK,Unadjusted covariance,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Heteroskedasticity robust,COMPARATOR,Heteroskedasticity adjustment,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Entity clustered,REDUNDANT_WITH_BASELINE,Within-entity dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Province clustered,PRIMARY_BASELINE,Within-province dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Province and month clustered,PRIMARY_ROBUSTNESS,Province and common month dependence,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Wild cluster bootstrap,ADDITIONAL_ROBUSTNESS,Finite-cluster inference sensitivity,Two-Way Fixed Effects,A,monthly_mean,False,True
+B,Driscoll-Kraay,OPTIONAL_SENSITIVITY,Cross-sectional and serial dependence,Two-Way Fixed Effects,A,monthly_mean,False,True

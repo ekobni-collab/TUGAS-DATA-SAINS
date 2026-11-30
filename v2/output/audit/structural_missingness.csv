@@ -1,0 +1,1021 @@
+province,commodity,market_level,total_records,valid_records,first_date,last_date,structural_missing,missing_records,missing_pct,coverage_status
+Aceh,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Bawang Merah,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Aceh,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Bawang Putih,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Beras,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Cabai Merah,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Cabai Rawit,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Daging Ayam,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Daging Sapi,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Gula Pasir,producer,761,635,2023-12-01,2026-10-30,False,126,16.557161629434955,Moderate Missing
+Aceh,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Gula Pasir,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Minyak Goreng,producer,761,635,2023-12-01,2026-10-30,False,126,16.557161629434955,Moderate Missing
+Aceh,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Minyak Goreng,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Aceh,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Aceh,Telur Ayam,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Bali,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Bawang Merah,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Bali,Bawang Putih,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Beras,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Beras,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Cabai Merah,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Cabai Rawit,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Daging Ayam,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Daging Sapi,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Bali,Gula Pasir,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Bali,Minyak Goreng,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Bali,Telur Ayam,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bali,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Banten,Bawang Merah,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Banten,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Beras,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Beras,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Cabai Merah,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Cabai Rawit,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Daging Ayam,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Daging Sapi,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Gula Pasir,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Minyak Goreng,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Banten,Telur Ayam,producer,761,693,2023-12-01,2026-10-30,False,68,8.935611038107753,Moderate Missing
+Banten,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Banten,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Bengkulu,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Bengkulu,Bawang Merah,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Bawang Merah,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Bengkulu,Bawang Putih,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Bawang Putih,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Beras,producer,761,719,2023-12-01,2026-10-30,False,42,5.519053876478318,Moderate Missing
+Bengkulu,Beras,wholesale,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Bengkulu,Beras,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Cabai Merah,producer,761,716,2023-12-01,2026-10-30,False,45,5.913272010512483,Moderate Missing
+Bengkulu,Cabai Merah,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Cabai Merah,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Cabai Rawit,producer,761,695,2023-12-01,2026-10-30,False,66,8.672798948751643,Moderate Missing
+Bengkulu,Cabai Rawit,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Cabai Rawit,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Daging Ayam,producer,761,641,2023-12-01,2026-10-30,False,120,15.768725361366624,Moderate Missing
+Bengkulu,Daging Ayam,wholesale,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Bengkulu,Daging Ayam,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Daging Sapi,producer,761,641,2023-12-01,2026-10-30,False,120,15.768725361366624,Moderate Missing
+Bengkulu,Daging Sapi,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Daging Sapi,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Bengkulu,Gula Pasir,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Gula Pasir,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Bengkulu,Minyak Goreng,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Minyak Goreng,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Bengkulu,Telur Ayam,producer,761,659,2023-12-01,2026-10-30,False,102,13.403416557161629,Moderate Missing
+Bengkulu,Telur Ayam,wholesale,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Bengkulu,Telur Ayam,traditional,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+DI Yogyakarta,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+DI Yogyakarta,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+DI Yogyakarta,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DI Yogyakarta,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DI Yogyakarta,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+DKI Jakarta,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Beras,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Beras,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Cabai Merah,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Cabai Rawit,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Daging Ayam,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Daging Sapi,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+DKI Jakarta,Telur Ayam,producer,0,0,,,True,0,,Structural Missing
+DKI Jakarta,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+DKI Jakarta,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Gorontalo,Bawang Merah,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Gorontalo,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Beras,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Cabai Rawit,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Daging Sapi,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Gula Pasir,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Minyak Goreng,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Gorontalo,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Gorontalo,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Gorontalo,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Jambi,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Jambi,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Jambi,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Beras,producer,761,733,2023-12-01,2026-10-30,False,28,3.679369250985545,Good Coverage
+Jambi,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Cabai Merah,producer,761,733,2023-12-01,2026-10-30,False,28,3.679369250985545,Good Coverage
+Jambi,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Cabai Rawit,producer,0,0,,,True,0,,Structural Missing
+Jambi,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Daging Ayam,producer,761,732,2023-12-01,2026-10-30,False,29,3.8107752956636007,Good Coverage
+Jambi,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Daging Sapi,producer,761,733,2023-12-01,2026-10-30,False,28,3.679369250985545,Good Coverage
+Jambi,Daging Sapi,wholesale,0,0,,,True,0,,Structural Missing
+Jambi,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Jambi,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Minyak Goreng,producer,761,733,2023-12-01,2026-10-30,False,28,3.679369250985545,Good Coverage
+Jambi,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jambi,Telur Ayam,producer,761,733,2023-12-01,2026-10-30,False,28,3.679369250985545,Good Coverage
+Jambi,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Jambi,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Jawa Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Minyak Goreng,producer,761,756,2023-12-01,2026-10-30,False,5,0.657030223390276,Good Coverage
+Jawa Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Barat,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Barat,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Jawa Tengah,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Bawang Merah,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Jawa Tengah,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Bawang Putih,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Beras,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Merah,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Cabai Rawit,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Ayam,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Daging Sapi,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Jawa Tengah,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Gula Pasir,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Minyak Goreng,producer,761,748,2023-12-01,2026-10-30,False,13,1.7082785808147174,Good Coverage
+Jawa Tengah,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Minyak Goreng,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Tengah,Telur Ayam,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Bawang Merah,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Jawa Timur,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Bawang Putih,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Beras,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Merah,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Cabai Rawit,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Ayam,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Daging Sapi,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Gula Pasir,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Minyak Goreng,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Minyak Goreng,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Jawa Timur,Telur Ayam,traditional,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Barat,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Barat,Bawang Merah,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Bawang Merah,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Barat,Bawang Putih,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Bawang Putih,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Beras,producer,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Kalimantan Barat,Beras,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Beras,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Cabai Merah,producer,761,730,2023-12-01,2026-10-30,False,31,4.073587385019711,Good Coverage
+Kalimantan Barat,Cabai Merah,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Cabai Merah,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Cabai Rawit,producer,761,734,2023-12-01,2026-10-30,False,27,3.54796320630749,Good Coverage
+Kalimantan Barat,Cabai Rawit,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Cabai Rawit,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Daging Ayam,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Barat,Daging Ayam,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Daging Ayam,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Daging Sapi,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Barat,Daging Sapi,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Daging Sapi,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Barat,Gula Pasir,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Gula Pasir,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Barat,Minyak Goreng,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Minyak Goreng,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Barat,Telur Ayam,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Barat,Telur Ayam,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Kalimantan Barat,Telur Ayam,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Selatan,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Bawang Merah,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Bawang Putih,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Beras,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Cabai Merah,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Cabai Rawit,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Daging Ayam,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Selatan,Daging Sapi,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Selatan,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Gula Pasir,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Minyak Goreng,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Minyak Goreng,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Selatan,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Selatan,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Selatan,Telur Ayam,traditional,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Kalimantan Tengah,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Tengah,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Tengah,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Beras,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Beras,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Cabai Merah,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Cabai Rawit,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Daging Ayam,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Daging Sapi,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Gula Pasir,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Minyak Goreng,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Tengah,Telur Ayam,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Kalimantan Tengah,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Tengah,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Kalimantan Timur,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Timur,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Timur,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Beras,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kalimantan Timur,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Beras,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Cabai Merah,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Timur,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Cabai Rawit,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Timur,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kalimantan Timur,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Daging Sapi,producer,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Kalimantan Timur,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Timur,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Timur,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kalimantan Timur,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Timur,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kalimantan Utara,Bawang Merah,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Bawang Merah,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Bawang Putih,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Bawang Putih,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Beras,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Beras,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Cabai Merah,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Cabai Merah,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Cabai Rawit,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Cabai Rawit,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Daging Ayam,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Daging Ayam,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Daging Sapi,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Daging Sapi,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Gula Pasir,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Kalimantan Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Minyak Goreng,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kalimantan Utara,Telur Ayam,producer,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Kalimantan Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kalimantan Utara,Telur Ayam,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Kepulauan Bangka Belitung,Bawang Merah,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Bawang Merah,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Bangka Belitung,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Bawang Putih,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Beras,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Beras,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Cabai Merah,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Cabai Rawit,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Cabai Rawit,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Daging Ayam,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Daging Sapi,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Daging Sapi,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Bangka Belitung,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Gula Pasir,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Bangka Belitung,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Minyak Goreng,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Bangka Belitung,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Kepulauan Bangka Belitung,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Kepulauan Bangka Belitung,Telur Ayam,traditional,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Kepulauan Riau,Bawang Merah,producer,761,657,2023-12-01,2026-10-30,False,104,13.66622864651774,Moderate Missing
+Kepulauan Riau,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Bawang Merah,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Riau,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Bawang Putih,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Beras,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Riau,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Beras,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Cabai Merah,producer,761,661,2023-12-01,2026-10-30,False,100,13.140604467805518,Moderate Missing
+Kepulauan Riau,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Cabai Merah,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Cabai Rawit,producer,761,661,2023-12-01,2026-10-30,False,100,13.140604467805518,Moderate Missing
+Kepulauan Riau,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Cabai Rawit,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Daging Ayam,producer,761,661,2023-12-01,2026-10-30,False,100,13.140604467805518,Moderate Missing
+Kepulauan Riau,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Daging Ayam,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Daging Sapi,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Riau,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Daging Sapi,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Riau,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Gula Pasir,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Kepulauan Riau,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Minyak Goreng,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Kepulauan Riau,Telur Ayam,producer,761,661,2023-12-01,2026-10-30,False,100,13.140604467805518,Moderate Missing
+Kepulauan Riau,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Kepulauan Riau,Telur Ayam,traditional,761,746,2023-12-01,2026-10-30,False,15,1.971090670170828,Good Coverage
+Lampung,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Lampung,Bawang Merah,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Lampung,Bawang Putih,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Beras,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Beras,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Beras,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Cabai Merah,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Cabai Rawit,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Daging Ayam,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Daging Sapi,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Gula Pasir,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Minyak Goreng,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Minyak Goreng,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Lampung,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Telur Ayam,wholesale,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Lampung,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Maluku,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Maluku,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Bawang Merah,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Maluku,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Bawang Putih,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Beras,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Beras,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Cabai Merah,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Cabai Merah,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Cabai Rawit,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Cabai Rawit,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Daging Ayam,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Daging Ayam,wholesale,0,0,,,True,0,,Structural Missing
+Maluku,Daging Ayam,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Daging Sapi,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Daging Sapi,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Maluku,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Gula Pasir,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Maluku,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Minyak Goreng,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku,Telur Ayam,producer,761,696,2023-12-01,2026-10-30,False,65,8.541392904073588,Moderate Missing
+Maluku,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Maluku,Telur Ayam,traditional,761,745,2023-12-01,2026-10-30,False,16,2.102496714848883,Good Coverage
+Maluku Utara,Bawang Merah,producer,761,711,2023-12-01,2026-10-30,False,50,6.570302233902759,Moderate Missing
+Maluku Utara,Bawang Merah,wholesale,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Maluku Utara,Bawang Merah,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Maluku Utara,Bawang Putih,wholesale,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Maluku Utara,Bawang Putih,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Beras,producer,761,711,2023-12-01,2026-10-30,False,50,6.570302233902759,Moderate Missing
+Maluku Utara,Beras,wholesale,761,747,2023-12-01,2026-10-30,False,14,1.8396846254927726,Good Coverage
+Maluku Utara,Beras,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Cabai Merah,producer,761,711,2023-12-01,2026-10-30,False,50,6.570302233902759,Moderate Missing
+Maluku Utara,Cabai Merah,wholesale,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Maluku Utara,Cabai Merah,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Cabai Rawit,producer,761,691,2023-12-01,2026-10-30,False,70,9.198423127463863,Moderate Missing
+Maluku Utara,Cabai Rawit,wholesale,761,727,2023-12-01,2026-10-30,False,34,4.467805519053877,Good Coverage
+Maluku Utara,Cabai Rawit,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Daging Ayam,producer,761,707,2023-12-01,2026-10-30,False,54,7.09592641261498,Moderate Missing
+Maluku Utara,Daging Ayam,wholesale,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Maluku Utara,Daging Ayam,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Daging Sapi,producer,761,691,2023-12-01,2026-10-30,False,70,9.198423127463863,Moderate Missing
+Maluku Utara,Daging Sapi,wholesale,761,735,2023-12-01,2026-10-30,False,26,3.416557161629435,Good Coverage
+Maluku Utara,Daging Sapi,traditional,761,742,2023-12-01,2026-10-30,False,19,2.4967148488830486,Good Coverage
+Maluku Utara,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Maluku Utara,Gula Pasir,wholesale,761,747,2023-12-01,2026-10-30,False,14,1.8396846254927726,Good Coverage
+Maluku Utara,Gula Pasir,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Maluku Utara,Minyak Goreng,wholesale,761,747,2023-12-01,2026-10-30,False,14,1.8396846254927726,Good Coverage
+Maluku Utara,Minyak Goreng,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Maluku Utara,Telur Ayam,producer,761,688,2023-12-01,2026-10-30,False,73,9.592641261498029,Moderate Missing
+Maluku Utara,Telur Ayam,wholesale,761,751,2023-12-01,2026-10-30,False,10,1.314060446780552,Good Coverage
+Maluku Utara,Telur Ayam,traditional,761,743,2023-12-01,2026-10-30,False,18,2.3653088042049935,Good Coverage
+Nusa Tenggara Barat,Bawang Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Bawang Putih,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Beras,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Barat,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Barat,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Barat,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Nusa Tenggara Barat,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Nusa Tenggara Barat,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Nusa Tenggara Timur,Bawang Merah,producer,761,17,2023-12-01,2026-10-30,False,744,97.76609724047306,High Missing
+Nusa Tenggara Timur,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Timur,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Beras,producer,761,17,2023-12-01,2026-10-30,False,744,97.76609724047306,High Missing
+Nusa Tenggara Timur,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Cabai Merah,producer,761,17,2023-12-01,2026-10-30,False,744,97.76609724047306,High Missing
+Nusa Tenggara Timur,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Cabai Rawit,producer,761,17,2023-12-01,2026-10-30,False,744,97.76609724047306,High Missing
+Nusa Tenggara Timur,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Daging Ayam,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Timur,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Daging Sapi,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Timur,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Timur,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Nusa Tenggara Timur,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Nusa Tenggara Timur,Telur Ayam,producer,761,17,2023-12-01,2026-10-30,False,744,97.76609724047306,High Missing
+Nusa Tenggara Timur,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Nusa Tenggara Timur,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Bawang Merah,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Bawang Merah,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Papua,Bawang Putih,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Bawang Putih,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Beras,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Papua,Beras,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Cabai Merah,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Cabai Merah,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Cabai Rawit,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Cabai Rawit,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Daging Ayam,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Daging Ayam,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Daging Sapi,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Daging Sapi,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Papua,Gula Pasir,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Papua,Gula Pasir,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Papua,Minyak Goreng,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Minyak Goreng,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua,Telur Ayam,wholesale,761,750,2023-12-01,2026-10-30,False,11,1.445466491458607,Good Coverage
+Papua,Telur Ayam,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Papua Barat,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Papua Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Papua Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Beras,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Papua Barat,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Papua Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Papua Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Papua Barat,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Daging Sapi,producer,0,0,,,True,0,,Structural Missing
+Papua Barat,Daging Sapi,wholesale,0,0,,,True,0,,Structural Missing
+Papua Barat,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Papua Barat,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Papua Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Papua Barat,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Papua Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Papua Barat,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Riau,Bawang Merah,producer,0,0,,,True,0,,Structural Missing
+Riau,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Bawang Merah,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Riau,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Bawang Putih,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Beras,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Riau,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Beras,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Cabai Merah,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Riau,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Cabai Merah,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Cabai Rawit,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Riau,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Cabai Rawit,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Daging Ayam,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Riau,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Daging Ayam,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Daging Sapi,producer,0,0,,,True,0,,Structural Missing
+Riau,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Daging Sapi,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Riau,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Gula Pasir,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Riau,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Minyak Goreng,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Riau,Telur Ayam,producer,761,739,2023-12-01,2026-10-30,False,22,2.890932982917214,Good Coverage
+Riau,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Riau,Telur Ayam,traditional,761,755,2023-12-01,2026-10-30,False,6,0.7884362680683311,Good Coverage
+Sulawesi Barat,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Beras,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Barat,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Barat,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Barat,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Barat,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Barat,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Barat,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Beras,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Selatan,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Selatan,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Selatan,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sulawesi Tengah,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Tengah,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Beras,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Beras,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Tengah,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Tengah,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Tengah,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tengah,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tengah,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,False,4,0.5256241787122208,Good Coverage
+Sulawesi Tengah,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sulawesi Tenggara,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Bawang Merah,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Tenggara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Bawang Putih,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Beras,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Cabai Merah,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Cabai Rawit,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Daging Ayam,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Daging Sapi,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Gula Pasir,producer,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sulawesi Tenggara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Gula Pasir,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Minyak Goreng,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Tenggara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Minyak Goreng,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Tenggara,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Tenggara,Telur Ayam,traditional,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Bawang Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sulawesi Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Beras,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Minyak Goreng,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sulawesi Utara,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sulawesi Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sulawesi Utara,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Barat,Bawang Merah,producer,761,740,2023-12-01,2026-10-30,False,21,2.759526938239159,Good Coverage
+Sumatera Barat,Bawang Merah,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Bawang Merah,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sumatera Barat,Bawang Putih,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Bawang Putih,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Beras,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Beras,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Beras,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Cabai Merah,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Cabai Merah,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Cabai Rawit,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Cabai Rawit,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Daging Ayam,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Daging Ayam,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Daging Sapi,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Daging Sapi,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Sumatera Barat,Gula Pasir,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Gula Pasir,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Minyak Goreng,producer,761,740,2023-12-01,2026-10-30,False,21,2.759526938239159,Good Coverage
+Sumatera Barat,Minyak Goreng,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Minyak Goreng,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Barat,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Barat,Telur Ayam,wholesale,761,753,2023-12-01,2026-10-30,False,8,1.0512483574244416,Good Coverage
+Sumatera Barat,Telur Ayam,traditional,761,741,2023-12-01,2026-10-30,False,20,2.628120893561104,Good Coverage
+Sumatera Selatan,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sumatera Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Beras,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Beras,wholesale,761,752,2023-12-01,2026-10-30,False,9,1.1826544021024967,Good Coverage
+Sumatera Selatan,Beras,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Selatan,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Gula Pasir,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Gula Pasir,wholesale,761,752,2023-12-01,2026-10-30,False,9,1.1826544021024967,Good Coverage
+Sumatera Selatan,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Minyak Goreng,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Minyak Goreng,wholesale,761,752,2023-12-01,2026-10-30,False,9,1.1826544021024967,Good Coverage
+Sumatera Selatan,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Selatan,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,False,3,0.39421813403416556,Good Coverage
+Sumatera Selatan,Telur Ayam,wholesale,761,752,2023-12-01,2026-10-30,False,9,1.1826544021024967,Good Coverage
+Sumatera Selatan,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,False,7,0.9198423127463863,Good Coverage
+Sumatera Utara,Bawang Merah,producer,761,715,2023-12-01,2026-10-30,False,46,6.044678055190539,Moderate Missing
+Sumatera Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Bawang Putih,producer,0,0,,,True,0,,Structural Missing
+Sumatera Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Beras,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sumatera Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Beras,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sumatera Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sumatera Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sumatera Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,False,1,0.1314060446780552,Good Coverage
+Sumatera Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Gula Pasir,producer,0,0,,,True,0,,Structural Missing
+Sumatera Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Minyak Goreng,producer,761,562,2023-12-01,2026-10-30,False,199,26.149802890932982,High Missing
+Sumatera Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage
+Sumatera Utara,Telur Ayam,producer,761,715,2023-12-01,2026-10-30,False,46,6.044678055190539,Moderate Missing
+Sumatera Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,False,0,0.0,Good Coverage
+Sumatera Utara,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,False,2,0.2628120893561104,Good Coverage

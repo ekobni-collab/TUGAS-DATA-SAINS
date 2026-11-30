@@ -1,0 +1,120 @@
+dataset,variable,dtype,missing_pct,unique_values
+PIHPS Daily,date,datetime64[ns],0.0,761
+PIHPS Daily,province,object,0.0,34
+PIHPS Daily,market_level,object,0.0,3
+PIHPS Daily,commodity,object,0.0,10
+PIHPS Daily,price,float64,1.5,2760
+PIHPS Daily,source_file,object,0.0,30
+PIHPS Daily,source_sheet,object,0.0,1
+PIHPS Daily,missing_price,bool,0.0,2
+PIHPS Daily,invalid_nonpositive,bool,0.0,1
+PIHPS Daily,price_missing,bool,0.0,2
+PIHPS Daily,jawa,bool,0.0,2
+PIHPS Daily,geo_group,object,0.0,2
+PIHPS Daily,outlier_level,bool,0.0,2
+PIHPS Daily,logprice,float64,1.5,2760
+PIHPS Daily,log_return,float64,1.97,48905
+PIHPS Daily,gap_days,float64,0.13,2
+PIHPS Daily,outlier_change,bool,0.0,2
+PIHPS Daily,phase,object,0.0,4
+PIHPS Daily,ramadan,int64,0.0,2
+PIHPS Daily,eid_window,int64,0.0,2
+PIHPS Daily,event_year,float64,74.77,3
+PIHPS Daily,rel_day,float64,74.77,90
+PIHPS Daily,month,datetime64[ns],0.0,35
+BPS Inflation,province,object,0.0,34
+BPS Inflation,month,datetime64[ns],0.0,34
+BPS Inflation,inflation_mtm,float64,0.0,516
+BPS Inflation,source_file,object,0.0,3
+BPS Inflation,source_sheet,object,0.0,1
+BPS Inflation,inflation_missing,bool,0.0,1
+Demography,province,object,0.0,38
+Demography,year,int64,0.0,3
+Demography,muslim,float64,0.0,76
+Demography,population,float64,0.0,76
+Demography,source_file,object,0.0,2
+Demography,source_sheet,object,0.0,1
+Demography,muslim_share,float64,0.0,76
+Demography,demography_reference_year,int64,0.0,2
+PIHPS Monthly,province,object,0.0,34
+PIHPS Monthly,commodity,object,0.0,10
+PIHPS Monthly,market_level,object,0.0,3
+PIHPS Monthly,month,datetime64[ns],0.0,35
+PIHPS Monthly,price_mean,float64,0.64,21743
+PIHPS Monthly,price_median,float64,0.64,2778
+PIHPS Monthly,days_observed,int64,0.0,20
+PIHPS Monthly,daily_rows,int64,0.0,4
+PIHPS Monthly,daily_missing,int64,0.0,21
+PIHPS Monthly,ramadan_days_observed,int64,0.0,5
+PIHPS Monthly,outlier_n,int64,0.0,24
+PIHPS Monthly,days_in_month,int32,0.0,4
+PIHPS Monthly,coverage_ratio,float64,0.0,37
+PIHPS Monthly,log_price,float64,0.64,21743
+PIHPS Monthly,prev_month,datetime64[ns],2.86,34
+PIHPS Monthly,delta_log_price,float64,4.32,28016
+Panel Master,province,object,0.0,34
+Panel Master,commodity,object,0.0,10
+Panel Master,month,datetime64[ns],0.0,34
+Panel Master,dlog_producer,float64,32.21,6702
+Panel Master,dlog_traditional,float64,0.09,11028
+Panel Master,dlog_wholesale,float64,0.89,10424
+Panel Master,price_producer,float64,30.0,5841
+Panel Master,price_traditional,float64,0.0,9922
+Panel Master,price_wholesale,float64,0.88,8530
+Panel Master,ramadan_share,float64,0.0,5
+Panel Master,eid_days,int64,0.0,4
+Panel Master,pre_days,int64,0.0,7
+Panel Master,during_days,int64,0.0,5
+Panel Master,post_days,int64,0.0,7
+Panel Master,merge_calendar,category,0.0,1
+Panel Master,year,int32,0.0,3
+Panel Master,muslim_share,float64,0.0,68
+Panel Master,demography_reference_year,int64,0.0,2
+Panel Master,merge_demo,category,0.0,1
+Panel Master,inflation_mtm,float64,0.0,516
+Panel Master,merge_bps,category,0.0,1
+Panel Master,geo_group,object,0.0,2
+Panel Master,missing_model_vars,bool,0.0,2
+Panel Complete Cases,province,object,0.0,32
+Panel Complete Cases,commodity,object,0.0,10
+Panel Complete Cases,month,datetime64[ns],0.0,34
+Panel Complete Cases,dlog_producer,float64,0.0,6656
+Panel Complete Cases,dlog_traditional,float64,0.0,7445
+Panel Complete Cases,dlog_wholesale,float64,0.0,7140
+Panel Complete Cases,price_producer,float64,0.0,5717
+Panel Complete Cases,price_traditional,float64,0.0,6928
+Panel Complete Cases,price_wholesale,float64,0.0,6239
+Panel Complete Cases,ramadan_share,float64,0.0,5
+Panel Complete Cases,eid_days,int64,0.0,4
+Panel Complete Cases,pre_days,int64,0.0,7
+Panel Complete Cases,during_days,int64,0.0,5
+Panel Complete Cases,post_days,int64,0.0,7
+Panel Complete Cases,merge_calendar,category,0.0,1
+Panel Complete Cases,year,int32,0.0,3
+Panel Complete Cases,muslim_share,float64,0.0,64
+Panel Complete Cases,demography_reference_year,int64,0.0,2
+Panel Complete Cases,merge_demo,category,0.0,1
+Panel Complete Cases,inflation_mtm,float64,0.0,497
+Panel Complete Cases,merge_bps,category,0.0,1
+Panel Complete Cases,geo_group,object,0.0,2
+Panel Complete Cases,missing_model_vars,bool,0.0,1
+Panel Inflation,province,object,0.0,34
+Panel Inflation,month,datetime64[ns],0.0,34
+Panel Inflation,inflation_mtm,float64,0.0,516
+Panel Inflation,retail_change_avg,float64,0.09,1155
+Panel Inflation,wholesale_change_avg,float64,0.0,1156
+Panel Inflation,ramadan_share,float64,0.0,5
+Panel Inflation,eid_days,int64,0.0,4
+Panel Inflation,muslim_share,float64,0.0,68
+Panel Inflation,geo_group,object,0.0,2
+Panel Inflation,n_commodities,int64,0.0,2
+Panel Inflation,retail_lag1,float64,3.03,1121
+Panel Inflation,retail_x_ramadan,float64,0.09,171
+Panel Inflation,retail_x_muslim_ramadan,float64,0.09,171
+Panel Inflation,month_str,object,0.0,34
+Calendar,month,object,0.0,35
+Calendar,ramadan_share,float64,0.0,5
+Calendar,eid_days,int64,0.0,4
+Calendar,pre_days,int64,0.0,7
+Calendar,during_days,int64,0.0,5
+Calendar,post_days,int64,0.0,7

@@ -1,0 +1,7 @@
+model,event_group,initial_n,eligible_n,excluded_n,retention_pct
+A1,Non-Ramadan,6635,6635,0,100.0
+A1,Ramadan exposure,1141,1141,0,100.0
+A2,Non-Ramadan,9762,9762,0,100.0
+A2,Ramadan exposure,1685,1685,0,100.0
+B,Non-Ramadan,986,985,1,99.8986
+B,Ramadan exposure,170,170,0,100.0

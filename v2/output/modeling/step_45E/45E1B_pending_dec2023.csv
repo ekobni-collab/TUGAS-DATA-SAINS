@@ -1,0 +1,9 @@
+model,audited_variable,province,commodity,market_level,month,previous_month,stored_dlog,ramadan_share,current_price,source_dlog,current_coverage,current_valid_days,current_eom_gap,current_match,previous_price,previous_coverage,previous_valid_days,previous_eom_gap,previous_match,recalculated_dlog,actual_change_pct,source_difference,recalculation_difference,validation_status
+A1,y,Gorontalo,Cabai Rawit,wholesale,2024-01-01,2023-12-01,-114.13643533758922,0.0,38097.82608695652,-114.13643533758922,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A1,y,Gorontalo,Cabai Merah,wholesale,2024-01-01,2023-12-01,-109.25630226658822,0.0,23315.217391304348,-109.25630226658822,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,x,Gorontalo,Cabai Rawit,wholesale,2024-01-01,2023-12-01,-114.13643533758922,0.0,38097.82608695652,-114.13643533758922,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,x,Gorontalo,Cabai Merah,wholesale,2024-01-01,2023-12-01,-109.25630226658822,0.0,23315.217391304348,-109.25630226658822,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,y,Gorontalo,Cabai Rawit,traditional,2024-01-01,2023-12-01,-104.45917501685969,0.0,45704.34782608696,-104.45917501685969,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,y,Gorontalo,Cabai Merah,traditional,2024-01-01,2023-12-01,-93.98817575286697,0.0,32195.652173913044,-93.98817575286697,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,y,Sulawesi Utara,Cabai Rawit,traditional,2024-01-01,2023-12-01,-80.64705113597762,0.0,45026.086956521736,-80.64705113597762,0.7419354838709677,23,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER
+A2,y,Sulawesi Tengah,Cabai Rawit,traditional,2024-01-01,2023-12-01,-75.11863209398038,0.0,59650.0,-75.11863209398038,0.7096774193548387,22,0.0,both,,,,,left_only,,,0.0,,PENDING_DEC2023_BUFFER

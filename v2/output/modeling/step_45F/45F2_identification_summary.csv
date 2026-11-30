@@ -1,0 +1,4 @@
+model,observations,checks_passed,checks_total,collinearity_flag,statistical_identification,causal_identification_established
+A1,7776,19,19,ACCEPTABLE,PASS,False
+A2,11447,19,19,ACCEPTABLE,PASS,False
+B,1155,19,19,ACCEPTABLE,PASS,False

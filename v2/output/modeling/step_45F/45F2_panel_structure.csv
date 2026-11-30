@@ -1,0 +1,4 @@
+model,observations,provinces,entities,months,min_obs_per_entity,max_obs_per_entity,mean_obs_per_entity,singleton_entities,panel_coverage,balanced_panel,duplicate_panel_keys
+A1,7776,32,237,34,23,34,32.81012658227848,0,0.9650037230081906,False,0
+A2,11447,34,337,34,33,34,33.967359050445104,0,0.9990399720719149,False,0
+B,1155,34,34,34,33,34,33.970588235294116,0,0.9991349480968859,False,0

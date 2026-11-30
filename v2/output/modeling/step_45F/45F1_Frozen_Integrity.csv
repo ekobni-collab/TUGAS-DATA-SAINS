@@ -1,0 +1,17 @@
+﻿file,hash_match,size_match,status
+Dataset_Freeze_README.txt,True,True,PASS
+Freeze_Validation.csv,True,True,PASS
+Frozen_Descriptive_Statistics.csv,True,True,PASS
+Frozen_Exclusion_Log.csv,True,True,PASS
+Frozen_Model_A1.csv,True,True,PASS
+Frozen_Model_A1.parquet,True,True,PASS
+Frozen_Model_A2.csv,True,True,PASS
+Frozen_Model_A2.parquet,True,True,PASS
+Frozen_Model_B.csv,True,True,PASS
+Frozen_Model_B.parquet,True,True,PASS
+Frozen_Sample_Coverage.csv,True,True,PASS
+Frozen_Sample_Manifest.csv,True,True,PASS
+Lag_Coverage_Verification.csv,True,True,PASS
+Original_39_Quality_Gates.csv,True,True,PASS
+Original_Source_Integrity.csv,True,True,PASS
+Pre_Freeze_Approval.csv,True,True,PASS

@@ -1,0 +1,2 @@
+province,month,inflation_mtm,retail_change_avg,retail_change_fixed_basket,available_commodities,expected_commodities,basket_coverage,complete_basket,x,y,ramadan_share,x_ramadan,recovery_method,recovery_status
+Sumatera Barat,2024-01-01,-1.31,-5.235179461938936,-5.235179461938936,10,10,1.0,True,-5.235179461938936,-1.31,0.0,-0.0,RECONSTRUCTION_FROM_OBSERVED_PRICES,PENDING_ORIGINAL_ELIGIBILITY_VERIFICATION

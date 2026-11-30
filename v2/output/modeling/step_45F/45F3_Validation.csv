@@ -1,0 +1,82 @@
+model,test,status,detail
+A1,Observation count,PASS,7776
+A1,Province count,PASS,32
+A1,Entity count,PASS,237
+A1,Month count,PASS,34
+A1,Missing cluster identifiers,PASS,
+A1,Finite regression variables,PASS,
+A1,Unique entity-month,PASS,
+A1,Ramadan observation count,PASS,1141
+A1,Ramadan share valid range,PASS,
+A1,Interaction consistency,PASS,
+A1,December 2023 excluded,PASS,
+A2,Observation count,PASS,11447
+A2,Province count,PASS,34
+A2,Entity count,PASS,337
+A2,Month count,PASS,34
+A2,Missing cluster identifiers,PASS,
+A2,Finite regression variables,PASS,
+A2,Unique entity-month,PASS,
+A2,Ramadan observation count,PASS,1685
+A2,Ramadan share valid range,PASS,
+A2,Interaction consistency,PASS,
+A2,December 2023 excluded,PASS,
+B,Observation count,PASS,1155
+B,Province count,PASS,34
+B,Entity count,PASS,34
+B,Month count,PASS,34
+B,Missing cluster identifiers,PASS,
+B,Finite regression variables,PASS,
+B,Unique entity-month,PASS,
+B,Ramadan observation count,PASS,170
+B,Ramadan share valid range,PASS,
+B,Interaction consistency,PASS,
+B,December 2023 excluded,PASS,
+A1,entity cluster coverage,PASS,7776
+A1,entity minimum operational count,PASS,237
+A1,province cluster coverage,PASS,7776
+A1,province minimum operational count,PASS,32
+A1,month cluster coverage,PASS,7776
+A1,month minimum operational count,PASS,34
+A2,entity cluster coverage,PASS,11447
+A2,entity minimum operational count,PASS,337
+A2,province cluster coverage,PASS,11447
+A2,province minimum operational count,PASS,34
+A2,month cluster coverage,PASS,11447
+A2,month minimum operational count,PASS,34
+B,entity cluster coverage,PASS,1155
+B,entity minimum operational count,PASS,34
+B,province cluster coverage,PASS,1155
+B,province minimum operational count,PASS,34
+B,month cluster coverage,PASS,1155
+B,month minimum operational count,PASS,34
+A1,entity Ramadan observation reconciliation,PASS,
+A1,entity support in both regimes,PASS,
+A1,province Ramadan observation reconciliation,PASS,
+A1,province support in both regimes,PASS,
+A1,month Ramadan observation reconciliation,PASS,
+A1,Five Ramadan exposure months,PASS,
+A2,entity Ramadan observation reconciliation,PASS,
+A2,entity support in both regimes,PASS,
+A2,province Ramadan observation reconciliation,PASS,
+A2,province support in both regimes,PASS,
+A2,month Ramadan observation reconciliation,PASS,
+A2,Five Ramadan exposure months,PASS,
+B,entity Ramadan observation reconciliation,PASS,
+B,entity support in both regimes,PASS,
+B,province Ramadan observation reconciliation,PASS,
+B,province support in both regimes,PASS,
+B,month Ramadan observation reconciliation,PASS,
+B,Five Ramadan exposure months,PASS,
+A1,Two-way intersection reconciliation,PASS,
+A1,Province-month intersection valid,PASS,
+A2,Two-way intersection reconciliation,PASS,
+A2,Province-month intersection valid,PASS,
+B,Two-way intersection reconciliation,PASS,
+B,Province-month intersection valid,PASS,
+B,Entity and province cluster equivalence,PASS,
+A1,Exactly one baseline covariance strategy,PASS,
+A2,Exactly one baseline covariance strategy,PASS,
+B,Exactly one baseline covariance strategy,PASS,
+GLOBAL,Frozen package integrity,PASS,17 files
+GLOBAL,Total observations,PASS,

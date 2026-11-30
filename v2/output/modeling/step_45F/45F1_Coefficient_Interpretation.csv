@@ -1,0 +1,7 @@
+﻿parameter,interpretation
+beta_1,Conditional price transmission slope when Ramadan share equals zero
+beta_2,Change in transmission slope per unit increase in Ramadan share
+beta_1 + beta_2*R,Conditional transmission slope at Ramadan exposure R
+alpha_i,Time-invariant entity heterogeneity
+lambda_t,Common month-specific effects
+epsilon_it,Unexplained variation

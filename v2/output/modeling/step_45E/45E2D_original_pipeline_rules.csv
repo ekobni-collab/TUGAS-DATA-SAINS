@@ -1,0 +1,487 @@
+cell_number,line_number,matched_keywords,code_context
+8,20,valid_days,"temporal = (
+    daily_audit.groupby(keys)
+    .agg(
+        recorded_days=(""date"", ""nunique""),
+        valid_days=(""price"", ""count""),
+        first_date=(""date"", ""min""),
+        last_date=(""date"", ""max"")
+    )
+    .reset_index()"
+8,40,valid_days,")
+
+temporal[""missing_price_days""] = (
+    temporal[""recorded_days""] -
+    temporal[""valid_days""]
+)
+
+temporal[""effective_coverage_pct""] = (
+    100 * temporal[""valid_days""] /"
+8,44,valid_days,"    temporal[""valid_days""]
+)
+
+temporal[""effective_coverage_pct""] = (
+    100 * temporal[""valid_days""] /
+    temporal[""expected_reporting_days""]
+)
+
+display("
+12,11,shift(1),"grouped = quality.groupby(keys)
+
+quality[""previous_price""] = grouped[
+    ""price_positive""
+].shift(1)
+
+quality[""previous_date""] = grouped[""date""].shift(1)
+
+quality[""next_price""] = grouped["
+12,13,shift(1),"quality[""previous_price""] = grouped[
+    ""price_positive""
+].shift(1)
+
+quality[""previous_date""] = grouped[""date""].shift(1)
+
+quality[""next_price""] = grouped[
+    ""price_positive""
+].shift(-1)"
+25,20,valid_days,"temporal = (
+    daily_audit.groupby(keys)
+    .agg(
+        recorded_days=(""date"", ""nunique""),
+        valid_days=(""price"", ""count""),
+        first_date=(""date"", ""min""),
+        last_date=(""date"", ""max"")
+    )
+    .reset_index()"
+25,40,valid_days,")
+
+temporal[""missing_price_days""] = (
+    temporal[""recorded_days""] -
+    temporal[""valid_days""]
+)
+
+temporal[""effective_coverage_pct""] = (
+    100 * temporal[""valid_days""] /"
+25,44,valid_days,"    temporal[""valid_days""]
+)
+
+temporal[""effective_coverage_pct""] = (
+    100 * temporal[""valid_days""] /
+    temporal[""expected_reporting_days""]
+)
+
+display("
+29,11,shift(1),"grouped = quality.groupby(keys)
+
+quality[""previous_price""] = grouped[
+    ""price_positive""
+].shift(1)
+
+quality[""previous_date""] = grouped[""date""].shift(1)
+
+quality[""next_price""] = grouped["
+29,13,shift(1),"quality[""previous_price""] = grouped[
+    ""price_positive""
+].shift(1)
+
+quality[""previous_date""] = grouped[""date""].shift(1)
+
+quality[""next_price""] = grouped[
+    ""price_positive""
+].shift(-1)"
+35,24,shift(1),"
+assert not daily.duplicated(keys + [""date""]).any()
+
+daily[""prev_price""] = (
+    daily.groupby(keys)[""price_v2""].shift(1)
+)
+
+daily[""prev_date""] = (
+    daily.groupby(keys)[""date""].shift(1)"
+35,28,shift(1),"    daily.groupby(keys)[""price_v2""].shift(1)
+)
+
+daily[""prev_date""] = (
+    daily.groupby(keys)[""date""].shift(1)
+)
+
+daily[""gap_days_v2""] = (
+    daily[""date""] - daily[""prev_date""]"
+38,19,valid_days,"        keys + [""week_start""]
+    )
+    .agg(
+        weekly_price=(""price_v2"", ""median""),
+        valid_days=(""price_v2"", ""count"")
+    )
+    .reset_index()
+)
+"
+38,27,valid_days,"
+# Minimum tiga harga valid dalam satu minggu
+
+weekly.loc[
+    weekly[""valid_days""].lt(3),
+    ""weekly_price""
+] = np.nan
+
+weekly = weekly.sort_values("
+38,36,shift(1),"    keys + [""week_start""]
+)
+
+weekly[""prev_week_price""] = (
+    weekly.groupby(keys)[""weekly_price""].shift(1)
+)
+
+weekly[""prev_week""] = (
+    weekly.groupby(keys)[""week_start""].shift(1)"
+38,40,shift(1),"    weekly.groupby(keys)[""weekly_price""].shift(1)
+)
+
+weekly[""prev_week""] = (
+    weekly.groupby(keys)[""week_start""].shift(1)
+)
+
+weekly[""weekly_gap""] = (
+    weekly[""week_start""] - weekly[""prev_week""]"
+49,36,valid_days,"    monthly_input.groupby(keys + [""month""])
+    .agg(
+        price_mean=(""price_v2"", ""mean""),
+        price_median=(""price_v2"", ""median""),
+        valid_days=(""price_v2"", ""count""),
+        reporting_days=(""date"", ""nunique"")
+    )
+    .reset_index()
+)"
+49,69,valid_days,"    monthly_v2[""month""].dt.days_in_month
+)
+
+monthly_v2[""coverage_ratio""] = (
+    monthly_v2[""valid_days""] /
+    monthly_v2[""days_in_month""]
+)
+
+monthly_v2[""month_end""] = ("
+49,113,shift(1),")
+
+monthly_v2[""previous_month_id""] = (
+    monthly_v2.groupby(keys)[""month_id""]
+    .shift(1)
+)
+
+consecutive = (
+    monthly_v2[""month_id""] -"
+49,127,shift(1),"    price_col = f""price_{method}""
+
+    previous_price = (
+        monthly_v2.groupby(keys)[price_col]
+        .shift(1)
+    )
+
+    monthly_v2[f""dlog_{method}""] = (
+        100 * np.log("
+58,75,complete_basket,"            model_B[""available_commodities""] /
+            model_B[""expected_commodities""]
+        )
+
+        model_B[""complete_basket""] = (
+            model_B[""basket_coverage""].eq(1)
+        )
+
+        model_B[""retail_change_fixed_basket""] = ("
+58,79,retail_change_fixed_basket,"        model_B[""complete_basket""] = (
+            model_B[""basket_coverage""].eq(1)
+        )
+
+        model_B[""retail_change_fixed_basket""] = (
+            model_B[""retail_change_avg""].where(
+                model_B[""complete_basket""]
+            )
+        )"
+58,81,complete_basket,"        )
+
+        model_B[""retail_change_fixed_basket""] = (
+            model_B[""retail_change_avg""].where(
+                model_B[""complete_basket""]
+            )
+        )
+
+        model_B[""y""] = model_B[""inflation_mtm""]"
+58,88,retail_change_fixed_basket,"
+        model_B[""y""] = model_B[""inflation_mtm""]
+
+        model_B[""x""] = (
+            model_B[""retail_change_fixed_basket""]
+        )
+
+        model_B[""x_ramadan""] = (
+            model_B[""x""] *"
+58,96,eligible_model_B,"            model_B[""x""] *
+            model_B[""ramadan_share""]
+        )
+
+        model_B[""eligible_model_B""] = (
+            model_B[[""x"", ""y""]]
+            .notna().all(axis=1)
+        )
+"
+58,124,complete_basket,"            ""province_month_rows"": len(model_B),
+            ""provinces"": model_B[
+                ""province""
+            ].nunique(),
+            ""complete_basket_rows"": model_B[
+                ""complete_basket""
+            ].sum(),
+            ""eligible_model_B"": model_B[
+                ""eligible_model_B"""
+58,125,complete_basket,"            ""provinces"": model_B[
+                ""province""
+            ].nunique(),
+            ""complete_basket_rows"": model_B[
+                ""complete_basket""
+            ].sum(),
+            ""eligible_model_B"": model_B[
+                ""eligible_model_B""
+            ].sum(),"
+58,127,eligible_model_B,"            ].nunique(),
+            ""complete_basket_rows"": model_B[
+                ""complete_basket""
+            ].sum(),
+            ""eligible_model_B"": model_B[
+                ""eligible_model_B""
+            ].sum(),
+            ""mean_basket_coverage"": model_B[
+                ""basket_coverage"""
+58,128,eligible_model_B,"            ""complete_basket_rows"": model_B[
+                ""complete_basket""
+            ].sum(),
+            ""eligible_model_B"": model_B[
+                ""eligible_model_B""
+            ].sum(),
+            ""mean_basket_coverage"": model_B[
+                ""basket_coverage""
+            ].mean(),"
+61,119,eligible_model_B,"
+        unique_keys = [""province"", ""month""]
+
+        eligible_rows = model_check[
+            model_check[""eligible_model_B""]
+        ]
+
+    else:
+"
+67,8,eligible_model_B,"    model_dir / ""model_B_sample_A_mean.parquet""
+)
+
+excluded_b = model_b_main[
+    ~model_b_main[""eligible_model_B""]
+].copy()
+
+display(excluded_b)
+"
+69,12,eligible_model_B,"        model_dir / f""model_{model}_sample_A_mean.parquet""
+    )
+
+    if model == ""B"":
+        df = df[df[""eligible_model_B""]].copy()
+
+    variables = [
+        ""x"",
+        ""y"","
+86,12,eligible_model_B,"    inflation_panel[""month""]
+)
+
+inflation_panel = inflation_panel[
+    inflation_panel[""eligible_model_B""]
+].copy()
+
+assert not inflation_panel.duplicated(
+    [""province"", ""month""]"
+89,16,eligible_model_B,"        )
+
+        df[""month""] = pd.to_datetime(df[""month""])
+
+        df = df[df[""eligible_model_B""]].copy()
+
+        assert not df.duplicated(
+            [""province"", ""month""]
+        ).any()"
+112,19,eligible_model_B,"            model_path
+        )
+
+        excluded_b = model_data.loc[
+            ~model_data[""eligible_model_B""]
+        ]
+
+        for _, row in excluded_b.iterrows():
+"
+113,50,eligible_model_B,"
+        before_b = len(model_b)
+
+        eligible_b = int(
+            model_b[""eligible_model_B""].sum()
+        )
+
+        attrition_records.append({
+            ""sample"": sample,"
+119,44,eligible_model_B,"
+    if model == ""B"":
+
+        df = df.loc[
+            df[""eligible_model_B""]
+        ].copy()
+
+    df[""month""] = pd.to_datetime(df[""month""])
+"
+121,93,retail_change_fixed_basket,"    }
+)
+
+overall_basket[""variable""] = (
+    ""retail_change_fixed_basket""
+)
+
+overall_stats = pd.concat([
+    overall_prices,"
+139,9,valid_days,"        event_keys + [""event_phase""]
+    )
+    .agg(
+        price_index=(""price_index"", ""mean""),
+        valid_days=(""price_index"", ""count"")
+    )
+    .reset_index()
+)
+"
+139,17,valid_days,"
+# Minimum 5 valid observations per phase
+
+phase_by_unit = phase_by_unit.loc[
+    phase_by_unit[""valid_days""].ge(5)
+]
+
+# Retain units with all four phases
+"
+156,40,valid_days,"    ""price_eom"",
+    ""dlog_mean"",
+    ""dlog_eom"",
+    ""coverage_ratio"",
+    ""valid_days"",
+    ""eom_gap_days""
+]
+
+src_45E = src_45E[source_columns].copy()"
+156,148,valid_days,"    keys + [
+        baseline_price,
+        baseline_dlog,
+        ""coverage_ratio"",
+        ""valid_days"",
+        ""eom_gap_days""
+    ]
+].rename(columns={
+    baseline_price: ""current_price"","
+156,155,valid_days,"].rename(columns={
+    baseline_price: ""current_price"",
+    baseline_dlog: ""source_dlog"",
+    ""coverage_ratio"": ""current_coverage"",
+    ""valid_days"": ""current_valid_days"",
+    ""eom_gap_days"": ""current_eom_gap""
+})
+
+audit_45E = audit_45E.merge("
+156,175,valid_days,"previous_source = src_45E[
+    keys + [
+        baseline_price,
+        ""coverage_ratio"",
+        ""valid_days"",
+        ""eom_gap_days""
+    ]
+].rename(columns={
+    ""month"": ""previous_month"","
+156,182,valid_days,"].rename(columns={
+    ""month"": ""previous_month"",
+    baseline_price: ""previous_price"",
+    ""coverage_ratio"": ""previous_coverage"",
+    ""valid_days"": ""previous_valid_days"",
+    ""eom_gap_days"": ""previous_eom_gap""
+})
+
+previous_keys = ["
+158,203,valid_days,"    target_daily_45E
+    .groupby(keys + [""month""], as_index=False)
+    .agg(
+        reporting_days=(""date"", ""nunique""),
+        valid_days=(""audit_price"", ""count""),
+        rebuilt_price_mean=(""audit_price"", ""mean""),
+        price_median=(""audit_price"", ""median""),
+        price_min=(""audit_price"", ""min""),
+        price_max=(""audit_price"", ""max"")"
+158,213,valid_days,")
+
+buffer_monthly_rebuilt_45E[""missing_days""] = (
+    buffer_monthly_rebuilt_45E[""reporting_days""]
+    - buffer_monthly_rebuilt_45E[""valid_days""]
+)
+
+buffer_monthly_rebuilt_45E[""valid_reporting_ratio""] = (
+    buffer_monthly_rebuilt_45E[""valid_days""]"
+158,217,valid_days,"    - buffer_monthly_rebuilt_45E[""valid_days""]
+)
+
+buffer_monthly_rebuilt_45E[""valid_reporting_ratio""] = (
+    buffer_monthly_rebuilt_45E[""valid_days""]
+    / buffer_monthly_rebuilt_45E[""reporting_days""]
+)
+
+assert len(buffer_monthly_rebuilt_45E) == 12"
+158,224,valid_days,"
+assert len(buffer_monthly_rebuilt_45E) == 12
+
+assert (
+    buffer_monthly_rebuilt_45E[""valid_days""] > 0
+).all()
+
+print(""\nDAILY-TO-MONTHLY PRICE RECONSTRUCTION"")
+"
+158,296,valid_days,"display(
+    buffer_crosscheck_45E[
+        keys + [
+            ""month"",
+            ""valid_days"",
+            ""rebuilt_price_mean"",
+            ""v1_price_mean"",
+            ""v1_price_difference"",
+            ""v1_match"""
+158,315,valid_days,"        buffer_crosscheck_45E[""month""]
+        .eq(pd.Timestamp(""2023-12-01"")),
+        keys + [
+            ""rebuilt_price_mean"",
+            ""valid_days"",
+            ""v1_match""
+        ]
+    ]
+    .rename(columns={"
+158,321,valid_days,"        ]
+    ]
+    .rename(columns={
+        ""rebuilt_price_mean"": ""dec2023_source_price"",
+        ""valid_days"": ""dec2023_valid_days"",
+        ""v1_match"": ""dec2023_v1_match""
+    })
+)
+"
+158,332,valid_days,"        buffer_crosscheck_45E[""month""]
+        .eq(pd.Timestamp(""2024-01-01"")),
+        keys + [
+            ""rebuilt_price_mean"",
+            ""valid_days"",
+            ""v1_match""
+        ]
+    ]
+    .rename(columns={"
+158,338,valid_days,"        ]
+    ]
+    .rename(columns={
+        ""rebuilt_price_mean"": ""jan2024_source_price"",
+        ""valid_days"": ""jan2024_valid_days"",
+        ""v1_match"": ""jan2024_v1_match""
+    })
+)
+"

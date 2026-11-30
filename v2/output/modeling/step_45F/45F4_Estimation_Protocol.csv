@@ -1,0 +1,29 @@
+parameter,configuration
+Dataset version,V2_BASELINE_01
+Specification version,V2_SPEC_01
+Baseline sample,A
+Aggregation,Monthly mean
+Estimator,PanelOLS / Two-Way Fixed Effects
+Dependent variable,y
+Independent variable,x
+Moderation variable,x_ramadan
+Moderator,ramadan_share
+Entity fixed effects,Included
+Monthly fixed effects,Included
+Direct Ramadan effect,Absorbed by monthly FE
+Baseline covariance,Province clustered
+Primary robustness,Province and month clustered
+Wild cluster bootstrap,Planned
+Driscoll-Kraay,Optional sensitivity
+Leave-one-cycle-out,Planned sensitivity
+Primary alpha,0.05
+Additional significance levels,0.01 and 0.10
+Confidence interval,95%
+Hypothesis test,Two-sided
+Multiple testing,Holm: three moderation hypotheses
+Sample modification,Prohibited
+Imputation,No
+Winsorization,No
+Recovery,No
+Residual diagnostics,Pending estimation
+Causal identification,Not established

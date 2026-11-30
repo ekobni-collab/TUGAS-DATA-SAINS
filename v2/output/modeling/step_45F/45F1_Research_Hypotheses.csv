@@ -1,0 +1,7 @@
+﻿hypothesis,model,hypothesis_group,coefficient,null_hypothesis,alternative_hypothesis,research_statement,test_type,primary_alpha,primary_research_hypothesis,test_status
+H1a,A1,Price Transmission,beta_1,beta_1 = 0,beta_1 != 0,Producer price change is associated with Wholesale price change outside Ramadan.,Two-tailed,0.05,False,NOT_TESTED
+H1b,A2,Price Transmission,beta_1,beta_1 = 0,beta_1 != 0,Wholesale price change is associated with Traditional market price change outside Ramadan.,Two-tailed,0.05,False,NOT_TESTED
+H1c,B,Price Transmission,beta_1,beta_1 = 0,beta_1 != 0,Traditional fixed basket price change is associated with Monthly food inflation outside Ramadan.,Two-tailed,0.05,False,NOT_TESTED
+H2a,A1,Ramadan Moderation,beta_2,beta_2 = 0,beta_2 != 0,Ramadan moderates price transmission in Producer to Wholesale,Two-tailed,0.05,True,NOT_TESTED
+H2b,A2,Ramadan Moderation,beta_2,beta_2 = 0,beta_2 != 0,Ramadan moderates price transmission in Wholesale to Traditional,Two-tailed,0.05,True,NOT_TESTED
+H2c,B,Ramadan Moderation,beta_2,beta_2 = 0,beta_2 != 0,Ramadan moderates price transmission in Traditional to Food Inflation,Two-tailed,0.05,True,NOT_TESTED

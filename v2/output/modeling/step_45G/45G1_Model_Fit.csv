@@ -1,0 +1,4 @@
+model,description,observations,provinces,entities,months,r_squared,r_squared_within,r_squared_between,r_squared_overall,r_squared_inclusive,df_model,df_resid,residual_variance,covariance,sample,aggregation,estimation_status
+A1,Producer to Wholesale,7776,32,237,34,0.15269332087468557,0.1590958085101991,0.4177484331477902,0.159789714037624,0.24444101845435873,272,7504,190.33444759043792,Province clustered,A,monthly_mean,COMPLETED
+A2,Wholesale to Traditional,11447,34,337,34,0.7992236261043303,0.8081959897039939,0.7667220063630289,0.8081112712114243,0.818487022257864,372,11075,25.634279719045544,Province clustered,A,monthly_mean,COMPLETED
+B,Traditional to Food Inflation,1155,34,34,34,0.23264292708379575,0.43775163030135134,0.33425386731864704,0.4338420529033512,0.5167496688292057,69,1086,1.4007806070532487,Province clustered,A,monthly_mean,COMPLETED

@@ -1,0 +1,59 @@
+model,check,status,detail
+A1,Observation count,PASS,7776
+A1,Province count,PASS,32
+A1,Entity count,PASS,237
+A1,Month count,PASS,34
+A1,Unique panel keys,PASS,0
+A1,Finite model variables,PASS,
+A1,Interaction consistency,PASS,
+A1,Regression period,PASS,
+A1,Ramadan share range,PASS,
+A1,Two-way FE convergence,PASS,7
+A1,Direct Ramadan effect absorbed,PASS,2.7250599144864817e-15
+A1,Within variation: x,PASS,16.193625181591997
+A1,Within variation: x_ramadan,PASS,3.8670303457139625
+A1,Within variation: y,PASS,14.72335114011955
+A1,Full regressor rank,PASS,2
+A1,No perfect multicollinearity,PASS,0.3841347253589641
+A1,Identification support: RAMADAN_EXPOSURE,PASS,1141
+A1,Identification support: ZERO_RAMADAN_SHARE,PASS,6635
+A1,Entities observed in both regimes,PASS,237
+A2,Observation count,PASS,11447
+A2,Province count,PASS,34
+A2,Entity count,PASS,337
+A2,Month count,PASS,34
+A2,Unique panel keys,PASS,0
+A2,Finite model variables,PASS,
+A2,Interaction consistency,PASS,
+A2,Regression period,PASS,
+A2,Ramadan share range,PASS,
+A2,Two-way FE convergence,PASS,6
+A2,Direct Ramadan effect absorbed,PASS,4.191726720246119e-17
+A2,Within variation: x,PASS,13.200394374536142
+A2,Within variation: x_ramadan,PASS,2.9206849820074536
+A2,Within variation: y,PASS,11.114253093831211
+A2,Full regressor rank,PASS,2
+A2,No perfect multicollinearity,PASS,0.353412720021269
+A2,Identification support: RAMADAN_EXPOSURE,PASS,1685
+A2,Identification support: ZERO_RAMADAN_SHARE,PASS,9762
+A2,Entities observed in both regimes,PASS,337
+B,Observation count,PASS,1155
+B,Province count,PASS,34
+B,Entity count,PASS,34
+B,Month count,PASS,34
+B,Unique panel keys,PASS,0
+B,Finite model variables,PASS,
+B,Interaction consistency,PASS,
+B,Regression period,PASS,
+B,Ramadan share range,PASS,
+B,Two-way FE convergence,PASS,5
+B,Direct Ramadan effect absorbed,PASS,1.4521489037009634e-15
+B,Within variation: x,PASS,3.0894245712794826
+B,Within variation: x_ramadan,PASS,0.8286497574352409
+B,Within variation: y,PASS,1.3101174480010707
+B,Full regressor rank,PASS,2
+B,No perfect multicollinearity,PASS,0.40671470495736334
+B,Identification support: RAMADAN_EXPOSURE,PASS,170
+B,Identification support: ZERO_RAMADAN_SHARE,PASS,985
+B,Entities observed in both regimes,PASS,34
+ALL,Frozen package integrity,PASS,17/17

@@ -1,0 +1,811 @@
+model,cluster_dimension,cluster_id,total_obs,ramadan_obs,non_ramadan_obs,both_regimes,ramadan_share_pct
+A1,entity,"('Aceh', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Aceh', 'Gula Pasir')",28,3,25,True,10.714285714285714
+A1,entity,"('Aceh', 'Minyak Goreng')",28,3,25,True,10.714285714285714
+A1,entity,"('Aceh', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Bali', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Banten', 'Bawang Merah')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Beras')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Cabai Merah')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Cabai Rawit')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Daging Ayam')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Daging Sapi')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Gula Pasir')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Minyak Goreng')",28,5,23,True,17.857142857142858
+A1,entity,"('Banten', 'Telur Ayam')",28,5,23,True,17.857142857142858
+A1,entity,"('Bengkulu', 'Beras')",31,4,27,True,12.903225806451612
+A1,entity,"('Bengkulu', 'Cabai Merah')",30,4,26,True,13.333333333333334
+A1,entity,"('Bengkulu', 'Cabai Rawit')",28,4,24,True,14.285714285714286
+A1,entity,"('Bengkulu', 'Daging Ayam')",24,3,21,True,12.5
+A1,entity,"('Bengkulu', 'Daging Sapi')",24,3,21,True,12.5
+A1,entity,"('Bengkulu', 'Telur Ayam')",26,3,23,True,11.538461538461538
+A1,entity,"('DI Yogyakarta', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('DI Yogyakarta', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Gorontalo', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jambi', 'Beras')",32,4,28,True,12.5
+A1,entity,"('Jambi', 'Cabai Merah')",32,4,28,True,12.5
+A1,entity,"('Jambi', 'Daging Ayam')",32,4,28,True,12.5
+A1,entity,"('Jambi', 'Minyak Goreng')",32,4,28,True,12.5
+A1,entity,"('Jambi', 'Telur Ayam')",32,4,28,True,12.5
+A1,entity,"('Jawa Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Tengah', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Jawa Timur', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Barat', 'Cabai Merah')",32,5,27,True,15.625
+A1,entity,"('Kalimantan Barat', 'Cabai Rawit')",32,5,27,True,15.625
+A1,entity,"('Kalimantan Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Tengah', 'Beras')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Cabai Merah')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Cabai Rawit')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Daging Ayam')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Daging Sapi')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Gula Pasir')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Minyak Goreng')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Tengah', 'Telur Ayam')",33,5,28,True,15.151515151515152
+A1,entity,"('Kalimantan Timur', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Timur', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Timur', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Timur', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Timur', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Timur', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Kalimantan Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Bangka Belitung', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Kepulauan Riau', 'Bawang Merah')",23,4,19,True,17.391304347826086
+A1,entity,"('Kepulauan Riau', 'Cabai Merah')",23,4,19,True,17.391304347826086
+A1,entity,"('Kepulauan Riau', 'Cabai Rawit')",23,4,19,True,17.391304347826086
+A1,entity,"('Kepulauan Riau', 'Daging Ayam')",23,4,19,True,17.391304347826086
+A1,entity,"('Kepulauan Riau', 'Telur Ayam')",23,4,19,True,17.391304347826086
+A1,entity,"('Lampung', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Lampung', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Maluku', 'Beras')",28,3,25,True,10.714285714285714
+A1,entity,"('Maluku', 'Cabai Merah')",28,3,25,True,10.714285714285714
+A1,entity,"('Maluku', 'Cabai Rawit')",28,3,25,True,10.714285714285714
+A1,entity,"('Maluku', 'Daging Sapi')",28,3,25,True,10.714285714285714
+A1,entity,"('Maluku', 'Telur Ayam')",28,3,25,True,10.714285714285714
+A1,entity,"('Maluku Utara', 'Bawang Merah')",30,4,26,True,13.333333333333334
+A1,entity,"('Maluku Utara', 'Beras')",30,4,26,True,13.333333333333334
+A1,entity,"('Maluku Utara', 'Cabai Merah')",30,4,26,True,13.333333333333334
+A1,entity,"('Maluku Utara', 'Cabai Rawit')",27,3,24,True,11.11111111111111
+A1,entity,"('Maluku Utara', 'Daging Ayam')",30,4,26,True,13.333333333333334
+A1,entity,"('Maluku Utara', 'Daging Sapi')",28,4,24,True,14.285714285714286
+A1,entity,"('Maluku Utara', 'Telur Ayam')",28,3,25,True,10.714285714285714
+A1,entity,"('Nusa Tenggara Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Nusa Tenggara Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Papua Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Riau', 'Beras')",32,5,27,True,15.625
+A1,entity,"('Riau', 'Cabai Merah')",32,5,27,True,15.625
+A1,entity,"('Riau', 'Cabai Rawit')",32,5,27,True,15.625
+A1,entity,"('Riau', 'Daging Ayam')",32,5,27,True,15.625
+A1,entity,"('Riau', 'Telur Ayam')",32,5,27,True,15.625
+A1,entity,"('Sulawesi Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tengah', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Tenggara', 'Gula Pasir')",32,5,27,True,15.625
+A1,entity,"('Sulawesi Tenggara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Sulawesi Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Bawang Merah')",32,5,27,True,15.625
+A1,entity,"('Sumatera Barat', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Barat', 'Minyak Goreng')",32,5,27,True,15.625
+A1,entity,"('Sumatera Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Bawang Merah')",30,5,25,True,16.666666666666668
+A1,entity,"('Sumatera Utara', 'Beras')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A1,entity,"('Sumatera Utara', 'Minyak Goreng')",25,3,22,True,12.0
+A1,entity,"('Sumatera Utara', 'Telur Ayam')",30,5,25,True,16.666666666666668
+A1,province,Aceh,294,41,253,True,13.945578231292517
+A1,province,Bali,238,35,203,True,14.705882352941176
+A1,province,Banten,252,45,207,True,17.857142857142858
+A1,province,Bengkulu,163,21,142,True,12.883435582822086
+A1,province,DI Yogyakarta,272,40,232,True,14.705882352941176
+A1,province,Gorontalo,306,45,261,True,14.705882352941176
+A1,province,Jambi,160,20,140,True,12.5
+A1,province,Jawa Barat,306,45,261,True,14.705882352941176
+A1,province,Jawa Tengah,306,45,261,True,14.705882352941176
+A1,province,Jawa Timur,306,45,261,True,14.705882352941176
+A1,province,Kalimantan Barat,200,30,170,True,15.0
+A1,province,Kalimantan Selatan,272,40,232,True,14.705882352941176
+A1,province,Kalimantan Tengah,264,40,224,True,15.151515151515152
+A1,province,Kalimantan Timur,204,30,174,True,14.705882352941176
+A1,province,Kalimantan Utara,272,40,232,True,14.705882352941176
+A1,province,Kepulauan Bangka Belitung,238,35,203,True,14.705882352941176
+A1,province,Kepulauan Riau,115,20,95,True,17.391304347826086
+A1,province,Lampung,272,40,232,True,14.705882352941176
+A1,province,Maluku,140,15,125,True,10.714285714285714
+A1,province,Maluku Utara,203,26,177,True,12.807881773399014
+A1,province,Nusa Tenggara Barat,272,40,232,True,14.705882352941176
+A1,province,Papua,238,35,203,True,14.705882352941176
+A1,province,Papua Barat,170,25,145,True,14.705882352941176
+A1,province,Riau,160,25,135,True,15.625
+A1,province,Sulawesi Barat,238,35,203,True,14.705882352941176
+A1,province,Sulawesi Selatan,272,40,232,True,14.705882352941176
+A1,province,Sulawesi Tengah,238,35,203,True,14.705882352941176
+A1,province,Sulawesi Tenggara,270,40,230,True,14.814814814814815
+A1,province,Sulawesi Utara,306,45,261,True,14.705882352941176
+A1,province,Sumatera Barat,268,40,228,True,14.925373134328359
+A1,province,Sumatera Selatan,306,45,261,True,14.705882352941176
+A1,province,Sumatera Utara,255,38,217,True,14.901960784313726
+A1,month,2024-01,217,0,217,False,0.0
+A1,month,2024-02,229,0,229,False,0.0
+A1,month,2024-03,226,226,0,False,100.0
+A1,month,2024-04,227,227,0,False,100.0
+A1,month,2024-05,229,0,229,False,0.0
+A1,month,2024-06,216,0,216,False,0.0
+A1,month,2024-07,214,0,214,False,0.0
+A1,month,2024-08,231,0,231,False,0.0
+A1,month,2024-09,231,0,231,False,0.0
+A1,month,2024-10,232,0,232,False,0.0
+A1,month,2024-11,230,0,230,False,0.0
+A1,month,2024-12,221,0,221,False,0.0
+A1,month,2025-01,212,0,212,False,0.0
+A1,month,2025-02,213,0,213,False,0.0
+A1,month,2025-03,217,217,0,False,100.0
+A1,month,2025-04,227,0,227,False,0.0
+A1,month,2025-05,237,0,237,False,0.0
+A1,month,2025-06,237,0,237,False,0.0
+A1,month,2025-07,237,0,237,False,0.0
+A1,month,2025-08,237,0,237,False,0.0
+A1,month,2025-09,237,0,237,False,0.0
+A1,month,2025-10,237,0,237,False,0.0
+A1,month,2025-11,232,0,232,False,0.0
+A1,month,2025-12,232,0,232,False,0.0
+A1,month,2026-01,236,0,236,False,0.0
+A1,month,2026-02,235,235,0,False,100.0
+A1,month,2026-03,236,236,0,False,100.0
+A1,month,2026-04,236,0,236,False,0.0
+A1,month,2026-05,234,0,234,False,0.0
+A1,month,2026-06,234,0,234,False,0.0
+A1,month,2026-07,236,0,236,False,0.0
+A1,month,2026-08,229,0,229,False,0.0
+A1,month,2026-09,220,0,220,False,0.0
+A1,month,2026-10,222,0,222,False,0.0
+A2,entity,"('Aceh', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Aceh', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Bali', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Banten', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Bengkulu', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('DI Yogyakarta', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('DKI Jakarta', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Gorontalo', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Jambi', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Tengah', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Jawa Timur', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Tengah', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Timur', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kalimantan Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Bangka Belitung', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Kepulauan Riau', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Lampung', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Cabai Rawit')",33,5,28,True,15.151515151515152
+A2,entity,"('Maluku Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Maluku Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Nusa Tenggara Timur', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Papua Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Riau', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Barat', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tengah', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Tenggara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sulawesi Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Barat', 'Bawang Merah')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Bawang Putih')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Beras')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Cabai Merah')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Cabai Rawit')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Daging Ayam')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Daging Sapi')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Gula Pasir')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Minyak Goreng')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Barat', 'Telur Ayam')",33,5,28,True,15.151515151515152
+A2,entity,"('Sumatera Selatan', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Selatan', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Bawang Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Bawang Putih')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Beras')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Cabai Merah')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Cabai Rawit')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Daging Ayam')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Daging Sapi')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Gula Pasir')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Minyak Goreng')",34,5,29,True,14.705882352941176
+A2,entity,"('Sumatera Utara', 'Telur Ayam')",34,5,29,True,14.705882352941176
+A2,province,Aceh,340,50,290,True,14.705882352941176
+A2,province,Bali,340,50,290,True,14.705882352941176
+A2,province,Banten,340,50,290,True,14.705882352941176
+A2,province,Bengkulu,340,50,290,True,14.705882352941176
+A2,province,DI Yogyakarta,340,50,290,True,14.705882352941176
+A2,province,DKI Jakarta,340,50,290,True,14.705882352941176
+A2,province,Gorontalo,340,50,290,True,14.705882352941176
+A2,province,Jambi,306,45,261,True,14.705882352941176
+A2,province,Jawa Barat,340,50,290,True,14.705882352941176
+A2,province,Jawa Tengah,340,50,290,True,14.705882352941176
+A2,province,Jawa Timur,340,50,290,True,14.705882352941176
+A2,province,Kalimantan Barat,340,50,290,True,14.705882352941176
+A2,province,Kalimantan Selatan,340,50,290,True,14.705882352941176
+A2,province,Kalimantan Tengah,340,50,290,True,14.705882352941176
+A2,province,Kalimantan Timur,340,50,290,True,14.705882352941176
+A2,province,Kalimantan Utara,340,50,290,True,14.705882352941176
+A2,province,Kepulauan Bangka Belitung,340,50,290,True,14.705882352941176
+A2,province,Kepulauan Riau,340,50,290,True,14.705882352941176
+A2,province,Lampung,340,50,290,True,14.705882352941176
+A2,province,Maluku,306,45,261,True,14.705882352941176
+A2,province,Maluku Utara,339,50,289,True,14.749262536873156
+A2,province,Nusa Tenggara Barat,340,50,290,True,14.705882352941176
+A2,province,Nusa Tenggara Timur,340,50,290,True,14.705882352941176
+A2,province,Papua,340,50,290,True,14.705882352941176
+A2,province,Papua Barat,306,45,261,True,14.705882352941176
+A2,province,Riau,340,50,290,True,14.705882352941176
+A2,province,Sulawesi Barat,340,50,290,True,14.705882352941176
+A2,province,Sulawesi Selatan,340,50,290,True,14.705882352941176
+A2,province,Sulawesi Tengah,340,50,290,True,14.705882352941176
+A2,province,Sulawesi Tenggara,340,50,290,True,14.705882352941176
+A2,province,Sulawesi Utara,340,50,290,True,14.705882352941176
+A2,province,Sumatera Barat,330,50,280,True,15.151515151515152
+A2,province,Sumatera Selatan,340,50,290,True,14.705882352941176
+A2,province,Sumatera Utara,340,50,290,True,14.705882352941176
+A2,month,2024-01,326,0,326,False,0.0
+A2,month,2024-02,337,0,337,False,0.0
+A2,month,2024-03,337,337,0,False,100.0
+A2,month,2024-04,337,337,0,False,100.0
+A2,month,2024-05,337,0,337,False,0.0
+A2,month,2024-06,337,0,337,False,0.0
+A2,month,2024-07,337,0,337,False,0.0
+A2,month,2024-08,337,0,337,False,0.0
+A2,month,2024-09,337,0,337,False,0.0
+A2,month,2024-10,337,0,337,False,0.0
+A2,month,2024-11,337,0,337,False,0.0
+A2,month,2024-12,337,0,337,False,0.0
+A2,month,2025-01,337,0,337,False,0.0
+A2,month,2025-02,337,0,337,False,0.0
+A2,month,2025-03,337,337,0,False,100.0
+A2,month,2025-04,337,0,337,False,0.0
+A2,month,2025-05,337,0,337,False,0.0
+A2,month,2025-06,337,0,337,False,0.0
+A2,month,2025-07,337,0,337,False,0.0
+A2,month,2025-08,337,0,337,False,0.0
+A2,month,2025-09,337,0,337,False,0.0
+A2,month,2025-10,337,0,337,False,0.0
+A2,month,2025-11,337,0,337,False,0.0
+A2,month,2025-12,337,0,337,False,0.0
+A2,month,2026-01,337,0,337,False,0.0
+A2,month,2026-02,337,337,0,False,100.0
+A2,month,2026-03,337,337,0,False,100.0
+A2,month,2026-04,337,0,337,False,0.0
+A2,month,2026-05,337,0,337,False,0.0
+A2,month,2026-06,337,0,337,False,0.0
+A2,month,2026-07,337,0,337,False,0.0
+A2,month,2026-08,337,0,337,False,0.0
+A2,month,2026-09,337,0,337,False,0.0
+A2,month,2026-10,337,0,337,False,0.0
+B,entity,Aceh,34,5,29,True,14.705882352941176
+B,entity,Bali,34,5,29,True,14.705882352941176
+B,entity,Banten,34,5,29,True,14.705882352941176
+B,entity,Bengkulu,34,5,29,True,14.705882352941176
+B,entity,DI Yogyakarta,34,5,29,True,14.705882352941176
+B,entity,DKI Jakarta,34,5,29,True,14.705882352941176
+B,entity,Gorontalo,34,5,29,True,14.705882352941176
+B,entity,Jambi,34,5,29,True,14.705882352941176
+B,entity,Jawa Barat,34,5,29,True,14.705882352941176
+B,entity,Jawa Tengah,34,5,29,True,14.705882352941176
+B,entity,Jawa Timur,34,5,29,True,14.705882352941176
+B,entity,Kalimantan Barat,34,5,29,True,14.705882352941176
+B,entity,Kalimantan Selatan,34,5,29,True,14.705882352941176
+B,entity,Kalimantan Tengah,34,5,29,True,14.705882352941176
+B,entity,Kalimantan Timur,34,5,29,True,14.705882352941176
+B,entity,Kalimantan Utara,34,5,29,True,14.705882352941176
+B,entity,Kepulauan Bangka Belitung,34,5,29,True,14.705882352941176
+B,entity,Kepulauan Riau,34,5,29,True,14.705882352941176
+B,entity,Lampung,34,5,29,True,14.705882352941176
+B,entity,Maluku,34,5,29,True,14.705882352941176
+B,entity,Maluku Utara,34,5,29,True,14.705882352941176
+B,entity,Nusa Tenggara Barat,34,5,29,True,14.705882352941176
+B,entity,Nusa Tenggara Timur,34,5,29,True,14.705882352941176
+B,entity,Papua,34,5,29,True,14.705882352941176
+B,entity,Papua Barat,34,5,29,True,14.705882352941176
+B,entity,Riau,34,5,29,True,14.705882352941176
+B,entity,Sulawesi Barat,34,5,29,True,14.705882352941176
+B,entity,Sulawesi Selatan,34,5,29,True,14.705882352941176
+B,entity,Sulawesi Tengah,34,5,29,True,14.705882352941176
+B,entity,Sulawesi Tenggara,34,5,29,True,14.705882352941176
+B,entity,Sulawesi Utara,34,5,29,True,14.705882352941176
+B,entity,Sumatera Barat,33,5,28,True,15.151515151515152
+B,entity,Sumatera Selatan,34,5,29,True,14.705882352941176
+B,entity,Sumatera Utara,34,5,29,True,14.705882352941176
+B,province,Aceh,34,5,29,True,14.705882352941176
+B,province,Bali,34,5,29,True,14.705882352941176
+B,province,Banten,34,5,29,True,14.705882352941176
+B,province,Bengkulu,34,5,29,True,14.705882352941176
+B,province,DI Yogyakarta,34,5,29,True,14.705882352941176
+B,province,DKI Jakarta,34,5,29,True,14.705882352941176
+B,province,Gorontalo,34,5,29,True,14.705882352941176
+B,province,Jambi,34,5,29,True,14.705882352941176
+B,province,Jawa Barat,34,5,29,True,14.705882352941176
+B,province,Jawa Tengah,34,5,29,True,14.705882352941176
+B,province,Jawa Timur,34,5,29,True,14.705882352941176
+B,province,Kalimantan Barat,34,5,29,True,14.705882352941176
+B,province,Kalimantan Selatan,34,5,29,True,14.705882352941176
+B,province,Kalimantan Tengah,34,5,29,True,14.705882352941176
+B,province,Kalimantan Timur,34,5,29,True,14.705882352941176
+B,province,Kalimantan Utara,34,5,29,True,14.705882352941176
+B,province,Kepulauan Bangka Belitung,34,5,29,True,14.705882352941176
+B,province,Kepulauan Riau,34,5,29,True,14.705882352941176
+B,province,Lampung,34,5,29,True,14.705882352941176
+B,province,Maluku,34,5,29,True,14.705882352941176
+B,province,Maluku Utara,34,5,29,True,14.705882352941176
+B,province,Nusa Tenggara Barat,34,5,29,True,14.705882352941176
+B,province,Nusa Tenggara Timur,34,5,29,True,14.705882352941176
+B,province,Papua,34,5,29,True,14.705882352941176
+B,province,Papua Barat,34,5,29,True,14.705882352941176
+B,province,Riau,34,5,29,True,14.705882352941176
+B,province,Sulawesi Barat,34,5,29,True,14.705882352941176
+B,province,Sulawesi Selatan,34,5,29,True,14.705882352941176
+B,province,Sulawesi Tengah,34,5,29,True,14.705882352941176
+B,province,Sulawesi Tenggara,34,5,29,True,14.705882352941176
+B,province,Sulawesi Utara,34,5,29,True,14.705882352941176
+B,province,Sumatera Barat,33,5,28,True,15.151515151515152
+B,province,Sumatera Selatan,34,5,29,True,14.705882352941176
+B,province,Sumatera Utara,34,5,29,True,14.705882352941176
+B,month,2024-01,33,0,33,False,0.0
+B,month,2024-02,34,0,34,False,0.0
+B,month,2024-03,34,34,0,False,100.0
+B,month,2024-04,34,34,0,False,100.0
+B,month,2024-05,34,0,34,False,0.0
+B,month,2024-06,34,0,34,False,0.0
+B,month,2024-07,34,0,34,False,0.0
+B,month,2024-08,34,0,34,False,0.0
+B,month,2024-09,34,0,34,False,0.0
+B,month,2024-10,34,0,34,False,0.0
+B,month,2024-11,34,0,34,False,0.0
+B,month,2024-12,34,0,34,False,0.0
+B,month,2025-01,34,0,34,False,0.0
+B,month,2025-02,34,0,34,False,0.0
+B,month,2025-03,34,34,0,False,100.0
+B,month,2025-04,34,0,34,False,0.0
+B,month,2025-05,34,0,34,False,0.0
+B,month,2025-06,34,0,34,False,0.0
+B,month,2025-07,34,0,34,False,0.0
+B,month,2025-08,34,0,34,False,0.0
+B,month,2025-09,34,0,34,False,0.0
+B,month,2025-10,34,0,34,False,0.0
+B,month,2025-11,34,0,34,False,0.0
+B,month,2025-12,34,0,34,False,0.0
+B,month,2026-01,34,0,34,False,0.0
+B,month,2026-02,34,34,0,False,100.0
+B,month,2026-03,34,34,0,False,100.0
+B,month,2026-04,34,0,34,False,0.0
+B,month,2026-05,34,0,34,False,0.0
+B,month,2026-06,34,0,34,False,0.0
+B,month,2026-07,34,0,34,False,0.0
+B,month,2026-08,34,0,34,False,0.0
+B,month,2026-09,34,0,34,False,0.0
+B,month,2026-10,34,0,34,False,0.0

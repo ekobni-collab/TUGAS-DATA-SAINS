@@ -1,0 +1,4 @@
+model,observations,matching_interactions,mismatching_interactions,max_absolute_difference,non_ramadan_zero_interaction
+A1,7776,7776,0,0.0,True
+A2,11447,11447,0,0.0,True
+B,1155,1155,0,0.0,True

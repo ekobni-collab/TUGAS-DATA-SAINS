@@ -1,0 +1,271 @@
+commodity,market_level,relative_week,median_price_index,series_count
+Beras,producer,-5,100.0,58
+Beras,producer,-4,99.87691014743635,90
+Beras,producer,-3,99.92979450792254,90
+Beras,producer,-2,100.0,90
+Beras,producer,-1,100.14712712927579,90
+Beras,producer,0,100.16435154685328,90
+Beras,producer,1,100.3058596387663,90
+Beras,producer,2,100.27937068078224,91
+Beras,producer,3,100.33234859675036,91
+Beras,producer,4,100.36101083032491,91
+Beras,producer,5,100.69444444444444,91
+Beras,producer,6,100.3659849300323,91
+Beras,producer,7,100.12820512820512,91
+Beras,producer,8,100.0,91
+Beras,producer,9,100.0,89
+Beras,traditional,-5,99.92280011956495,58
+Beras,traditional,-4,99.77327673005722,90
+Beras,traditional,-3,100.0,90
+Beras,traditional,-2,100.10905592297345,90
+Beras,traditional,-1,100.2065475504955,90
+Beras,traditional,0,100.33094885443218,90
+Beras,traditional,1,100.31335106940672,90
+Beras,traditional,2,100.33709511944892,91
+Beras,traditional,3,100.34100596760443,91
+Beras,traditional,4,100.37037037037037,91
+Beras,traditional,5,100.34066479245908,91
+Beras,traditional,6,100.37037037037037,91
+Beras,traditional,7,100.38669760247487,91
+Beras,traditional,8,100.37037037037037,91
+Beras,traditional,9,100.40728318160039,89
+Beras,wholesale,-5,100.0,58
+Beras,wholesale,-4,99.90448544973376,90
+Beras,wholesale,-3,100.0,90
+Beras,wholesale,-2,100.06184412625817,90
+Beras,wholesale,-1,100.07011507974082,90
+Beras,wholesale,0,100.35804005237254,90
+Beras,wholesale,1,100.5755031990968,90
+Beras,wholesale,2,100.55860510171132,91
+Beras,wholesale,3,100.52631578947368,91
+Beras,wholesale,4,100.53587377195593,91
+Beras,wholesale,5,100.54330457015021,91
+Beras,wholesale,6,100.55555555555556,91
+Beras,wholesale,7,100.63091482649843,91
+Beras,wholesale,8,100.77734591893393,91
+Beras,wholesale,9,100.89485458612975,89
+Cabai Merah,producer,-5,108.99562375060782,59
+Cabai Merah,producer,-4,101.09110925065389,92
+Cabai Merah,producer,-3,95.36853996046314,93
+Cabai Merah,producer,-2,100.26225539640913,92
+Cabai Merah,producer,-1,95.8843393837062,92
+Cabai Merah,producer,0,101.59518553558289,92
+Cabai Merah,producer,1,106.05604136130421,92
+Cabai Merah,producer,2,98.62385321100918,93
+Cabai Merah,producer,3,99.36005389019871,92
+Cabai Merah,producer,4,103.17949429296132,92
+Cabai Merah,producer,5,100.89318022625072,92
+Cabai Merah,producer,6,99.47368421052632,93
+Cabai Merah,producer,7,100.0,93
+Cabai Merah,producer,8,102.01412896437697,93
+Cabai Merah,producer,9,103.47825213505973,90
+Cabai Merah,traditional,-5,96.06441266871576,59
+Cabai Merah,traditional,-4,94.29369861804693,92
+Cabai Merah,traditional,-3,97.8907403501371,93
+Cabai Merah,traditional,-2,102.61000181621827,92
+Cabai Merah,traditional,-1,105.88337773446992,92
+Cabai Merah,traditional,0,110.88961962515924,92
+Cabai Merah,traditional,1,93.23827398146358,92
+Cabai Merah,traditional,2,90.66100621904442,93
+Cabai Merah,traditional,3,102.70601162894408,92
+Cabai Merah,traditional,4,109.32408044166374,92
+Cabai Merah,traditional,5,101.60070751203781,92
+Cabai Merah,traditional,6,98.592246745897,93
+Cabai Merah,traditional,7,95.41271989174561,93
+Cabai Merah,traditional,8,90.72726196816379,93
+Cabai Merah,traditional,9,93.7725389056374,90
+Cabai Merah,wholesale,-5,103.20319704887797,59
+Cabai Merah,wholesale,-4,94.43913366949255,92
+Cabai Merah,wholesale,-3,98.76089467604746,93
+Cabai Merah,wholesale,-2,102.21651724001738,92
+Cabai Merah,wholesale,-1,103.67423391206049,92
+Cabai Merah,wholesale,0,111.29249953616824,92
+Cabai Merah,wholesale,1,102.78629949110334,92
+Cabai Merah,wholesale,2,89.28908957261366,93
+Cabai Merah,wholesale,3,92.39388895261308,92
+Cabai Merah,wholesale,4,101.16472239817529,92
+Cabai Merah,wholesale,5,102.403222563888,92
+Cabai Merah,wholesale,6,97.456530529721,93
+Cabai Merah,wholesale,7,102.45964143749492,93
+Cabai Merah,wholesale,8,95.39295392953929,93
+Cabai Merah,wholesale,9,95.92411008754414,90
+Cabai Rawit,producer,-5,103.13473704088378,57
+Cabai Rawit,producer,-4,100.0,90
+Cabai Rawit,producer,-3,97.661824121035,91
+Cabai Rawit,producer,-2,100.0,90
+Cabai Rawit,producer,-1,100.0,90
+Cabai Rawit,producer,0,104.47289773494435,90
+Cabai Rawit,producer,1,107.82336342840318,90
+Cabai Rawit,producer,2,102.4704065877509,91
+Cabai Rawit,producer,3,106.00455675227838,90
+Cabai Rawit,producer,4,108.61977869359781,90
+Cabai Rawit,producer,5,110.33617403884489,90
+Cabai Rawit,producer,6,108.45070422535211,91
+Cabai Rawit,producer,7,110.11516510395434,91
+Cabai Rawit,producer,8,103.99673735725939,91
+Cabai Rawit,producer,9,103.04265253134562,88
+Cabai Rawit,traditional,-5,93.91462306993643,57
+Cabai Rawit,traditional,-4,91.49982820185818,90
+Cabai Rawit,traditional,-3,98.81653176355164,91
+Cabai Rawit,traditional,-2,102.67067860490509,90
+Cabai Rawit,traditional,-1,107.90393275563198,90
+Cabai Rawit,traditional,0,113.04578911296738,90
+Cabai Rawit,traditional,1,100.66556931890042,90
+Cabai Rawit,traditional,2,103.55774493705528,91
+Cabai Rawit,traditional,3,111.27083493423865,90
+Cabai Rawit,traditional,4,115.69831119892436,90
+Cabai Rawit,traditional,5,107.98760858831722,90
+Cabai Rawit,traditional,6,101.3000070806486,91
+Cabai Rawit,traditional,7,96.6579338667422,91
+Cabai Rawit,traditional,8,91.83559374676469,91
+Cabai Rawit,traditional,9,86.36149204643557,88
+Cabai Rawit,wholesale,-5,99.47435570298545,57
+Cabai Rawit,wholesale,-4,90.53514978172512,90
+Cabai Rawit,wholesale,-3,98.42205652852437,91
+Cabai Rawit,wholesale,-2,103.31260799488884,90
+Cabai Rawit,wholesale,-1,109.33661213398261,90
+Cabai Rawit,wholesale,0,116.16711830352386,90
+Cabai Rawit,wholesale,1,109.69398907437565,90
+Cabai Rawit,wholesale,2,101.95565458008409,91
+Cabai Rawit,wholesale,3,108.68242753611045,90
+Cabai Rawit,wholesale,4,113.67959823003412,90
+Cabai Rawit,wholesale,5,109.02640004509169,90
+Cabai Rawit,wholesale,6,101.98675496688742,91
+Cabai Rawit,wholesale,7,98.71858407079647,91
+Cabai Rawit,wholesale,8,91.14541023558083,91
+Cabai Rawit,wholesale,9,85.34700491937411,88
+Daging Ayam,producer,-5,100.87312528270873,56
+Daging Ayam,producer,-4,100.0,88
+Daging Ayam,producer,-3,100.0,88
+Daging Ayam,producer,-2,100.0,89
+Daging Ayam,producer,-1,100.0,89
+Daging Ayam,producer,0,100.0,89
+Daging Ayam,producer,1,101.18978525827046,89
+Daging Ayam,producer,2,101.21740894795576,89
+Daging Ayam,producer,3,101.4004376367615,89
+Daging Ayam,producer,4,101.32900476818504,89
+Daging Ayam,producer,5,100.92131474103586,89
+Daging Ayam,producer,6,101.73124300111982,89
+Daging Ayam,producer,7,102.03285978917509,88
+Daging Ayam,producer,8,100.98821985195596,88
+Daging Ayam,producer,9,101.33333333333334,85
+Daging Ayam,traditional,-5,99.98718792870906,56
+Daging Ayam,traditional,-4,99.3677829691753,88
+Daging Ayam,traditional,-3,98.55956933837747,88
+Daging Ayam,traditional,-2,99.89870718379315,89
+Daging Ayam,traditional,-1,102.15636177823198,89
+Daging Ayam,traditional,0,103.51806383725007,89
+Daging Ayam,traditional,1,101.7655172413793,89
+Daging Ayam,traditional,2,100.54586321310072,89
+Daging Ayam,traditional,3,102.80019154794687,89
+Daging Ayam,traditional,4,103.65878992469489,89
+Daging Ayam,traditional,5,103.9878963626048,89
+Daging Ayam,traditional,6,100.77382498052454,89
+Daging Ayam,traditional,7,97.80835313335272,88
+Daging Ayam,traditional,8,97.77985419731533,88
+Daging Ayam,traditional,9,97.33765679665501,85
+Daging Ayam,wholesale,-5,100.57859508498217,56
+Daging Ayam,wholesale,-4,99.59999627160306,88
+Daging Ayam,wholesale,-3,99.43037394945505,88
+Daging Ayam,wholesale,-2,99.76454293628808,89
+Daging Ayam,wholesale,-1,101.12107623318386,89
+Daging Ayam,wholesale,0,104.42396313364054,89
+Daging Ayam,wholesale,1,103.26906957250628,89
+Daging Ayam,wholesale,2,102.31425091352011,89
+Daging Ayam,wholesale,3,101.55148819705782,89
+Daging Ayam,wholesale,4,103.47826086956522,89
+Daging Ayam,wholesale,5,105.18901330270839,89
+Daging Ayam,wholesale,6,103.10240963855422,89
+Daging Ayam,wholesale,7,101.44407456890164,88
+Daging Ayam,wholesale,8,100.39415231845766,88
+Daging Ayam,wholesale,9,98.65771812080537,85
+Daging Sapi,producer,-5,100.0,52
+Daging Sapi,producer,-4,100.0,81
+Daging Sapi,producer,-3,100.0,81
+Daging Sapi,producer,-2,100.0,81
+Daging Sapi,producer,-1,100.0,81
+Daging Sapi,producer,0,100.0,81
+Daging Sapi,producer,1,100.0,81
+Daging Sapi,producer,2,100.0,82
+Daging Sapi,producer,3,100.35116553820002,82
+Daging Sapi,producer,4,100.78167938931298,82
+Daging Sapi,producer,5,100.87707182320442,82
+Daging Sapi,producer,6,100.88351735464232,82
+Daging Sapi,producer,7,100.83333333333333,81
+Daging Sapi,producer,8,100.91711531238262,81
+Daging Sapi,producer,9,100.83333333333333,77
+Daging Sapi,traditional,-5,99.94400456694126,52
+Daging Sapi,traditional,-4,99.97982216142272,81
+Daging Sapi,traditional,-3,100.0,81
+Daging Sapi,traditional,-2,100.0,81
+Daging Sapi,traditional,-1,100.06388143605469,81
+Daging Sapi,traditional,0,100.46320439277278,81
+Daging Sapi,traditional,1,100.3639120545868,81
+Daging Sapi,traditional,2,100.62513459796436,82
+Daging Sapi,traditional,3,101.90899195661726,82
+Daging Sapi,traditional,4,103.0329516655597,82
+Daging Sapi,traditional,5,101.49849765750858,82
+Daging Sapi,traditional,6,100.8365756074856,82
+Daging Sapi,traditional,7,100.76827918484275,81
+Daging Sapi,traditional,8,100.74892572130142,81
+Daging Sapi,traditional,9,100.70861069357956,77
+Daging Sapi,wholesale,-5,100.0,52
+Daging Sapi,wholesale,-4,100.0,81
+Daging Sapi,wholesale,-3,100.0,81
+Daging Sapi,wholesale,-2,100.0,81
+Daging Sapi,wholesale,-1,100.0,81
+Daging Sapi,wholesale,0,100.0,81
+Daging Sapi,wholesale,1,100.0,81
+Daging Sapi,wholesale,2,100.0,82
+Daging Sapi,wholesale,3,100.48131502432904,82
+Daging Sapi,wholesale,4,101.00816276803118,82
+Daging Sapi,wholesale,5,101.10357168226608,82
+Daging Sapi,wholesale,6,100.37173525155598,82
+Daging Sapi,wholesale,7,100.5137614678899,81
+Daging Sapi,wholesale,8,100.22102161100196,81
+Daging Sapi,wholesale,9,100.22461814914645,77
+Telur Ayam,producer,-5,100.16637332383058,58
+Telur Ayam,producer,-4,100.0,91
+Telur Ayam,producer,-3,99.86976744186047,91
+Telur Ayam,producer,-2,100.0,91
+Telur Ayam,producer,-1,100.0,91
+Telur Ayam,producer,0,100.51988240755068,91
+Telur Ayam,producer,1,102.42743385563831,91
+Telur Ayam,producer,2,102.70780937040652,92
+Telur Ayam,producer,3,103.5641665068099,91
+Telur Ayam,producer,4,104.09407395946155,91
+Telur Ayam,producer,5,106.05820629578302,91
+Telur Ayam,producer,6,104.21579884342971,92
+Telur Ayam,producer,7,102.69576379974326,91
+Telur Ayam,producer,8,101.96629213483146,91
+Telur Ayam,producer,9,101.54426904598489,87
+Telur Ayam,traditional,-5,100.3541490723274,58
+Telur Ayam,traditional,-4,99.19547657512116,91
+Telur Ayam,traditional,-3,99.1347588264545,91
+Telur Ayam,traditional,-2,100.39479704555853,91
+Telur Ayam,traditional,-1,101.76052487698196,91
+Telur Ayam,traditional,0,102.88336933045355,91
+Telur Ayam,traditional,1,103.3721678221714,91
+Telur Ayam,traditional,2,102.11186320068141,92
+Telur Ayam,traditional,3,102.71174326352657,91
+Telur Ayam,traditional,4,103.10999160369438,91
+Telur Ayam,traditional,5,102.2400114359231,91
+Telur Ayam,traditional,6,101.23547323599463,92
+Telur Ayam,traditional,7,100.994938034561,91
+Telur Ayam,traditional,8,100.59697146185206,91
+Telur Ayam,traditional,9,100.68872704243192,87
+Telur Ayam,wholesale,-5,100.15517979926517,58
+Telur Ayam,wholesale,-4,99.16666666666667,91
+Telur Ayam,wholesale,-3,98.95587434174686,91
+Telur Ayam,wholesale,-2,100.0,91
+Telur Ayam,wholesale,-1,102.47063588497367,91
+Telur Ayam,wholesale,0,104.55855855855854,91
+Telur Ayam,wholesale,1,104.3903903903904,91
+Telur Ayam,wholesale,2,103.728762399055,92
+Telur Ayam,wholesale,3,103.96975425330814,91
+Telur Ayam,wholesale,4,103.87506809515162,91
+Telur Ayam,wholesale,5,104.04399323181049,91
+Telur Ayam,wholesale,6,102.66462971046121,92
+Telur Ayam,wholesale,7,101.74174174174173,91
+Telur Ayam,wholesale,8,101.24804992199688,91
+Telur Ayam,wholesale,9,100.90353670080027,87

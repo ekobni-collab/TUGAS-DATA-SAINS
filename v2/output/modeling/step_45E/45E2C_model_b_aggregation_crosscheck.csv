@@ -1,0 +1,4 @@
+month,available_commodities,candidate_x,expected_commodities,basket_coverage,complete_basket,stored_model_b_x,inflation_mtm,ramadan_share,candidate_x_ramadan,difference_vs_stored,validation_status
+2024-01-01,10,-5.235179461938936,10,1.0,True,,-1.31,0.0,-0.0,,RECOVERY_CANDIDATE
+2024-02-01,10,7.480085115065537,10,1.0,True,7.480085,4.02,0.0,0.0,1.150655375425913e-07,PASS
+2024-03-01,10,4.081117260660821,10,1.0,True,4.081117,2.09,0.6451612903225806,2.632978877845691,2.6066082092768283e-07,PASS

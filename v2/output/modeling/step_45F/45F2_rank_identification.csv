@@ -1,0 +1,4 @@
+model,expected_rank,actual_rank,scaled_rank,minimum_scaled_singular_value,beta_1_beta_2_identifiable
+A1,2,2,2,0.7847708421195552,True
+A2,2,2,2,0.8041065103447002,True
+B,2,2,2,0.7702501509526866,True

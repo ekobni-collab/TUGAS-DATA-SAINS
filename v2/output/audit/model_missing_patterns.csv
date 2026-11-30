@@ -1,0 +1,7 @@
+missing_pattern,observations,percentage
+Complete,7768,67.19723183391004
+dlog_producer,3679,31.825259515570934
+dlog_wholesale,61,0.527681660899654
+"dlog_producer, dlog_wholesale",42,0.3633217993079585
+dlog_traditional,8,0.06920415224913495
+"dlog_producer, dlog_traditional",2,0.01730103806228374

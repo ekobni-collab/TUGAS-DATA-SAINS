@@ -1,0 +1,9 @@
+id,limitation,detail,mitigation
+L01,Limited Ramadan cycles,Three cycles and five exposure months,Leave-one-cycle-out sensitivity
+L02,Cross-sectional dependence,Potential dependence across provinces,Two-way clustering and residual diagnostics
+L03,Finite cluster inference,32-34 province clusters,Wild cluster bootstrap sensitivity
+L04,Endogeneity,Contemporaneous price changes may be endogenous,Avoid unsupported causal claims
+L05,Direct Ramadan effect,Absorbed by monthly fixed effects,Focus on interaction coefficient
+L06,Unequal model coverage,A1 covers 32 provinces; A2 and B cover 34,Report model-specific coverage
+L07,Approved exclusion,"Model B: Sumatera Barat, January 2024",Retain original methodological rule
+L08,Limited temporal resolution,Contemporaneous monthly transmission,Do not infer transmission speed without lag models

@@ -1,0 +1,2 @@
+model,province,month,source_row,inflation_mtm,available_commodities,expected_commodities,basket_coverage,lag_month,minimum_monthly_coverage,minimum_actual_coverage,maximum_actual_coverage,root_cause,exclusion_type,recovery_approved,recovery_applied,imputation_applied,winsorization_applied,threshold_adjusted,decision
+B,Sumatera Barat,2024-01-01,1054,-1.31,0,10,0.0,2023-12,0.5,0.3870967741935484,0.3870967741935484,INSUFFICIENT_MONTHLY_COVERAGE_IN_LAG_PERIOD,JUSTIFIED_METHODOLOGICAL_EXCLUSION,False,False,False,False,False,RETAIN_EXCLUSION

@@ -1,0 +1,9 @@
+dataset,rows,columns,missing_cells,duplicate_rows
+PIHPS Daily,700881,23,1083766,0
+BPS Inflation,1156,6,0,0
+Demography,114,8,0,0
+PIHPS Monthly,32235,16,2933,0
+Panel Master,11560,23,7406,0
+Panel Complete Cases,7768,23,0,0
+Panel Inflation,1156,14,38,0
+Calendar,35,6,0,0

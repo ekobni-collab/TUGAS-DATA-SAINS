@@ -1,0 +1,4 @@
+model,expected_observations,constructed_observations,entity_effects,time_effects,regressors,construction_status,estimation_executed,detail
+A1,7776,7776,True,True,"x, x_ramadan",PASS,False,Model constructed without estimation
+A2,11447,11447,True,True,"x, x_ramadan",PASS,False,Model constructed without estimation
+B,1155,1155,True,True,"x, x_ramadan",PASS,False,Model constructed without estimation

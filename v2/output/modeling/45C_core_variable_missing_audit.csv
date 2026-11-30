@@ -1,0 +1,13 @@
+model,variable,observations,missing_n,non_numeric_n,infinite_n,valid_n,invalid_pct
+A1,x,7776,0,0,0,7776,0.0
+A1,y,7776,0,0,0,7776,0.0
+A1,ramadan_share,7776,0,0,0,7776,0.0
+A1,x_ramadan,7776,0,0,0,7776,0.0
+A2,x,11447,0,0,0,11447,0.0
+A2,y,11447,0,0,0,11447,0.0
+A2,ramadan_share,11447,0,0,0,11447,0.0
+A2,x_ramadan,11447,0,0,0,11447,0.0
+B,x,1156,1,0,0,1155,0.0865
+B,y,1156,0,0,0,1156,0.0
+B,ramadan_share,1156,0,0,0,1156,0.0
+B,x_ramadan,1156,1,0,0,1155,0.0865

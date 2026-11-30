@@ -1,0 +1,2 @@
+model,observations,variables,provinces,entities,months,missing_entity_id,duplicate_panel_keys,missing_x,missing_y,missing_x_ramadan
+B,1156,25,34,34,34,0,0,1,0,1

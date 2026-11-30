@@ -1,0 +1,22 @@
+model,check,status
+A1,Required columns,PASS
+A1,No missing panel keys,PASS
+A1,Unique entity-month key,PASS
+A1,Unique natural panel key,PASS
+A1,Consistent entity mapping,PASS
+A1,All 34 months represented,PASS
+A1,No out-of-period observations,PASS
+A2,Required columns,PASS
+A2,No missing panel keys,PASS
+A2,Unique entity-month key,PASS
+A2,Unique natural panel key,PASS
+A2,Consistent entity mapping,PASS
+A2,All 34 months represented,PASS
+A2,No out-of-period observations,PASS
+B,Required columns,PASS
+B,No missing panel keys,PASS
+B,Unique entity-month key,PASS
+B,Unique natural panel key,PASS
+B,Consistent entity mapping,PASS
+B,All 34 months represented,PASS
+B,No out-of-period observations,PASS

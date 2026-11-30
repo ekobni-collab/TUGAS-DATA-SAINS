@@ -1,0 +1,2 @@
+validation_pass,validation_total,total_observations,total_exclusions,justified_exclusions,unresolved_exclusions,original_sources_modified,recovery_applied,imputation_applied,winsorization_applied,regression_samples_exported,ready_for_freeze,status
+39,39,20378,1,1,0,False,False,False,False,False,True,READY FOR DATASET FREEZING

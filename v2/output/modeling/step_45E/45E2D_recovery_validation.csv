@@ -1,0 +1,11 @@
+check,status
+monthly_v1_match_40_of_40,PASS
+aggregation_controls_2_of_2,PASS
+dec_jan_coverage_20_rows,PASS
+positive_monthly_prices,PASS
+complete_commodity_basket,PASS
+full_basket_coverage,PASS
+finite_candidate_variables,PASS
+valid_ramadan_share,PASS
+valid_interaction,PASS
+candidate_matches_step_45E2B,PASS

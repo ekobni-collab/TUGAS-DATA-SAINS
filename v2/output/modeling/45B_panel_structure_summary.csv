@@ -1,0 +1,4 @@
+model,observations,provinces,commodities,entities,months,first_month,last_month,expected_observations,missing_panel_slots,panel_completeness_pct,complete_entities,incomplete_entities,duplicate_panel_keys,duplicate_natural_keys,panel_type
+A1,7776,32,10.0,237,34,2024-01,2026-10,8058,282,96.5,177,60,0,0,Unbalanced
+A2,11447,34,10.0,337,34,2024-01,2026-10,11458,11,99.9,326,11,0,0,Unbalanced
+B,1156,34,,34,34,2024-01,2026-10,1156,0,100.0,34,0,0,0,Balanced

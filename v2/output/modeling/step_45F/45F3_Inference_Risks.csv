@@ -1,0 +1,9 @@
+risk,status,mitigation,limitation
+Heteroskedasticity,POTENTIAL_NOT_TESTED,Cluster-robust covariance,Residual diagnostics pending estimation
+Serial correlation,POTENTIAL_NOT_TESTED,Province clustering,Residual serial dependence not yet measured
+Within-province dependence,PLAUSIBLE,Province clustering,Assumes sufficient independence across provinces
+Cross-province dependence,POTENTIAL_NOT_TESTED,Two-way clustering and optional Driscoll-Kraay,Two-way clustering does not capture all forms of cross-province serial dependence
+Limited number of clusters,STRUCTURAL_LIMITATION,Finite-sample correction and wild cluster bootstrap,32-34 province clusters; reliability depends on leverage and score concentration
+Limited Ramadan exposure periods,STRUCTURAL_LIMITATION,Cautious inference and leave-one-Ramadan-cycle-out sensitivity analysis,Only five exposure months and three Ramadan cycles; clustering cannot create independent event variation
+Endogeneity,UNRESOLVED,Identification discussion and robustness analysis,Robust standard errors do not eliminate endogeneity or establish causality
+Multiple hypothesis testing,PRE_SPECIFIED,Report raw and Holm-adjusted p-values for primary moderation hypotheses,Adjusted inference complements individual hypothesis tests

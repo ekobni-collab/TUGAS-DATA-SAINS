@@ -1,0 +1,5 @@
+model,variable,market_level,observations,source_matched_n,mean_match_n,mean_match_pct,eom_match_n,eom_match_pct
+A1,x,producer,7776,7776,7776,100.0,1041,13.387345679012347
+A1,y,wholesale,7776,7776,7776,100.0,623,8.011831275720164
+A2,x,wholesale,11447,11447,11447,100.0,1006,8.788328819778107
+A2,y,traditional,11447,11447,11447,100.0,489,4.271861623132699

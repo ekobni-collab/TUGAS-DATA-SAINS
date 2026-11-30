@@ -1,0 +1,22 @@
+model,check,status
+A1,Non-empty regression sample,PASS
+A1,No missing core variables,PASS
+A1,No infinite core variables,PASS
+A1,Valid Ramadan exposure range,PASS
+A1,Observation reconciliation,PASS
+A1,All exclusions documented,PASS
+A1,All 34 months retained,PASS
+A2,Non-empty regression sample,PASS
+A2,No missing core variables,PASS
+A2,No infinite core variables,PASS
+A2,Valid Ramadan exposure range,PASS
+A2,Observation reconciliation,PASS
+A2,All exclusions documented,PASS
+A2,All 34 months retained,PASS
+B,Non-empty regression sample,PASS
+B,No missing core variables,PASS
+B,No infinite core variables,PASS
+B,Valid Ramadan exposure range,PASS
+B,Observation reconciliation,PASS
+B,All exclusions documented,PASS
+B,All 34 months retained,PASS

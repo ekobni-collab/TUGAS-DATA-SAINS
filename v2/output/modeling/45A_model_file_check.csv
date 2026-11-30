@@ -1,0 +1,4 @@
+model,file_name,available,file_size_kb
+A1,model_A1_sample_A_mean.parquet,True,743.92
+A2,model_A2_sample_A_mean.parquet,True,986.3
+B,model_B_sample_A_mean.parquet,True,57.76

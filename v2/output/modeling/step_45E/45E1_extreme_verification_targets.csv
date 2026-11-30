@@ -1,0 +1,41 @@
+model,audited_variable,province,commodity,market_level,month,previous_month,stored_dlog,ramadan_share
+A1,x,Gorontalo,Cabai Merah,producer,2024-02-01,2024-01-01,-147.96870413379187,0.0
+A1,x,Gorontalo,Cabai Rawit,producer,2024-02-01,2024-01-01,-144.94732627414223,0.0
+A1,x,Sulawesi Utara,Cabai Merah,producer,2026-09-01,2026-08-01,115.91469416229194,0.0
+A1,x,Sulawesi Utara,Cabai Merah,producer,2024-02-01,2024-01-01,-111.67528444877888,0.0
+A1,x,Sulawesi Utara,Cabai Merah,producer,2026-03-01,2026-02-01,110.27999778192165,0.6451612903225806
+A1,x,Sulawesi Utara,Cabai Rawit,producer,2024-02-01,2024-01-01,-108.58562569074077,0.0
+A1,x,Sulawesi Selatan,Cabai Merah,producer,2026-02-01,2026-01-01,-106.2770355297791,0.35714285714285715
+A1,x,Sulawesi Tengah,Cabai Rawit,producer,2024-02-01,2024-01-01,-103.56165609568589,0.0
+A1,x,Sulawesi Utara,Cabai Merah,producer,2024-07-01,2024-06-01,99.73011106150638,0.0
+A1,x,Nusa Tenggara Barat,Cabai Merah,producer,2025-01-01,2024-12-01,97.22837447252249,0.0
+A1,y,Gorontalo,Cabai Rawit,wholesale,2024-01-01,2023-12-01,-114.13643533758922,0.0
+A1,y,Gorontalo,Cabai Merah,wholesale,2024-01-01,2023-12-01,-109.25630226658822,0.0
+A1,y,Maluku Utara,Cabai Merah,wholesale,2026-09-01,2026-08-01,97.4184037888313,0.0
+A1,y,Nusa Tenggara Barat,Cabai Merah,wholesale,2025-01-01,2024-12-01,95.76527734687794,0.0
+A1,y,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-01-01,2024-12-01,95.76343294663076,0.0
+A1,y,Bali,Cabai Merah,wholesale,2025-01-01,2024-12-01,92.09416823110531,0.0
+A1,y,Sumatera Utara,Cabai Rawit,wholesale,2025-12-01,2025-11-01,90.29674665235652,0.0
+A1,y,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-12-01,2025-11-01,89.85964184728705,0.0
+A1,y,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-05-01,2025-04-01,-89.85415503698728,0.0
+A1,y,DI Yogyakarta,Cabai Rawit,wholesale,2025-12-01,2025-11-01,88.62342824365793,0.0
+A2,x,Gorontalo,Cabai Rawit,wholesale,2024-01-01,2023-12-01,-114.13643533758922,0.0
+A2,x,Gorontalo,Cabai Merah,wholesale,2024-01-01,2023-12-01,-109.25630226658822,0.0
+A2,x,Maluku Utara,Cabai Merah,wholesale,2026-09-01,2026-08-01,97.4184037888313,0.0
+A2,x,Nusa Tenggara Barat,Cabai Merah,wholesale,2025-01-01,2024-12-01,95.76527734687794,0.0
+A2,x,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-01-01,2024-12-01,95.76343294663076,0.0
+A2,x,Bali,Cabai Merah,wholesale,2025-01-01,2024-12-01,92.09416823110531,0.0
+A2,x,Sumatera Utara,Cabai Rawit,wholesale,2025-12-01,2025-11-01,90.29674665235652,0.0
+A2,x,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-12-01,2025-11-01,89.85964184728705,0.0
+A2,x,Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-05-01,2025-04-01,-89.85415503698728,0.0
+A2,x,DI Yogyakarta,Cabai Rawit,wholesale,2025-12-01,2025-11-01,88.62342824365793,0.0
+A2,y,Gorontalo,Cabai Rawit,traditional,2024-01-01,2023-12-01,-104.45917501685969,0.0
+A2,y,Gorontalo,Cabai Merah,traditional,2024-01-01,2023-12-01,-93.98817575286697,0.0
+A2,y,Sumatera Utara,Cabai Rawit,traditional,2025-12-01,2025-11-01,84.2582045159181,0.0
+A2,y,Nusa Tenggara Barat,Cabai Rawit,traditional,2025-12-01,2025-11-01,83.82900821107796,0.0
+A2,y,Sulawesi Utara,Cabai Rawit,traditional,2024-01-01,2023-12-01,-80.64705113597762,0.0
+A2,y,Nusa Tenggara Barat,Cabai Rawit,traditional,2025-05-01,2025-04-01,-76.4815705213879,0.0
+A2,y,Sumatera Utara,Cabai Merah,traditional,2026-01-01,2025-12-01,-75.74773617584496,0.0
+A2,y,Sulawesi Tengah,Cabai Rawit,traditional,2024-01-01,2023-12-01,-75.11863209398038,0.0
+A2,y,Sumatera Utara,Cabai Merah,traditional,2025-09-01,2025-08-01,74.74068205339127,0.0
+A2,y,DI Yogyakarta,Cabai Rawit,traditional,2025-05-01,2025-04-01,-73.10825293541838,0.0

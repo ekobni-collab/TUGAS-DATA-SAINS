@@ -1,0 +1,23 @@
+﻿aspect,decision
+Baseline sample,Sample A
+Price aggregation,Monthly mean
+Research period,2024-01 to 2026-10
+December 2023,Lag buffer only
+Minimum monthly coverage,50%
+Estimator,Two-Way Fixed Effects
+Entity fixed effects,Included
+Monthly time fixed effects,Included
+Ramadan moderator,Continuous share
+Ramadan interaction,Included
+Direct Ramadan effect,Excluded from baseline
+Primary significance level,5%
+Additional significance levels,1% and 10%
+Hypothesis direction,Two-tailed
+Imputation,Not applied
+Winsorization,Not applied
+Outlier-based exclusions,Not applied
+Standard errors,Pending Step 45F.3
+Identification checks,Pending Step 45F.2
+Causal interpretation,Not yet established
+Transmission speed,Not identified by static baseline
+Regression estimation,Not executed

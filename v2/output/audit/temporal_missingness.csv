@@ -1,0 +1,922 @@
+province,commodity,market_level,recorded_days,valid_days,first_date,last_date,expected_reporting_days,absent_days,missing_price_days,effective_coverage_pct
+Aceh,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Bawang Merah,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Bawang Putih,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Beras,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Cabai Merah,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Cabai Rawit,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Daging Ayam,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Daging Sapi,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Gula Pasir,producer,761,635,2023-12-01,2026-10-30,761,0,126,83.44283837056504
+Aceh,Gula Pasir,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Minyak Goreng,producer,761,635,2023-12-01,2026-10-30,761,0,126,83.44283837056504
+Aceh,Minyak Goreng,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Aceh,Telur Ayam,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Aceh,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Bali,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Bawang Merah,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Bawang Putih,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Beras,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Beras,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Cabai Merah,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Cabai Rawit,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Daging Ayam,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Daging Sapi,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Gula Pasir,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Minyak Goreng,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Bali,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bali,Telur Ayam,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Banten,Bawang Merah,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Beras,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Beras,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Cabai Merah,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Cabai Rawit,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Daging Ayam,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Daging Sapi,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Gula Pasir,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Minyak Goreng,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Banten,Telur Ayam,producer,761,693,2023-12-01,2026-10-30,761,0,68,91.06438896189225
+Banten,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Banten,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Bengkulu,Bawang Merah,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Bawang Merah,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Bawang Putih,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Bawang Putih,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Beras,producer,761,719,2023-12-01,2026-10-30,761,0,42,94.48094612352168
+Bengkulu,Beras,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Beras,wholesale,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Bengkulu,Cabai Merah,producer,761,716,2023-12-01,2026-10-30,761,0,45,94.08672798948751
+Bengkulu,Cabai Merah,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Cabai Merah,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Cabai Rawit,producer,761,695,2023-12-01,2026-10-30,761,0,66,91.32720105124835
+Bengkulu,Cabai Rawit,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Cabai Rawit,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Daging Ayam,producer,761,641,2023-12-01,2026-10-30,761,0,120,84.23127463863338
+Bengkulu,Daging Ayam,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Daging Ayam,wholesale,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Bengkulu,Daging Sapi,producer,761,641,2023-12-01,2026-10-30,761,0,120,84.23127463863338
+Bengkulu,Daging Sapi,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Daging Sapi,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Gula Pasir,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Gula Pasir,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Minyak Goreng,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Minyak Goreng,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Bengkulu,Telur Ayam,producer,761,659,2023-12-01,2026-10-30,761,0,102,86.59658344283837
+Bengkulu,Telur Ayam,traditional,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Bengkulu,Telur Ayam,wholesale,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+DI Yogyakarta,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DI Yogyakarta,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+DI Yogyakarta,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Beras,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+DKI Jakarta,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+DKI Jakarta,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Gorontalo,Bawang Merah,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Beras,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Cabai Rawit,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Daging Sapi,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Gula Pasir,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Minyak Goreng,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Gorontalo,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Gorontalo,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Gorontalo,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Beras,producer,761,733,2023-12-01,2026-10-30,761,0,28,96.32063074901446
+Jambi,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Cabai Merah,producer,761,733,2023-12-01,2026-10-30,761,0,28,96.32063074901446
+Jambi,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Daging Ayam,producer,761,732,2023-12-01,2026-10-30,761,0,29,96.1892247043364
+Jambi,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Daging Sapi,producer,761,733,2023-12-01,2026-10-30,761,0,28,96.32063074901446
+Jambi,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Minyak Goreng,producer,761,733,2023-12-01,2026-10-30,761,0,28,96.32063074901446
+Jambi,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jambi,Telur Ayam,producer,761,733,2023-12-01,2026-10-30,761,0,28,96.32063074901446
+Jambi,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jambi,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Jawa Barat,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Minyak Goreng,producer,761,756,2023-12-01,2026-10-30,761,0,5,99.34296977660972
+Jawa Barat,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Barat,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Jawa Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Bawang Merah,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Bawang Putih,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Beras,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Merah,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Rawit,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Ayam,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Sapi,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Jawa Tengah,Gula Pasir,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Minyak Goreng,producer,761,748,2023-12-01,2026-10-30,761,0,13,98.29172141918528
+Jawa Tengah,Minyak Goreng,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Telur Ayam,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Tengah,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Bawang Merah,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Bawang Putih,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Beras,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Merah,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Rawit,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Ayam,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Sapi,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Gula Pasir,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Minyak Goreng,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Minyak Goreng,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Telur Ayam,traditional,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Jawa Timur,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Barat,Bawang Merah,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Bawang Merah,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Bawang Putih,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Bawang Putih,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Beras,producer,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Kalimantan Barat,Beras,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Beras,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Cabai Merah,producer,761,730,2023-12-01,2026-10-30,761,0,31,95.9264126149803
+Kalimantan Barat,Cabai Merah,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Cabai Merah,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Cabai Rawit,producer,761,734,2023-12-01,2026-10-30,761,0,27,96.45203679369251
+Kalimantan Barat,Cabai Rawit,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Cabai Rawit,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Daging Ayam,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Barat,Daging Ayam,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Daging Ayam,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Daging Sapi,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Barat,Daging Sapi,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Daging Sapi,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Gula Pasir,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Gula Pasir,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Minyak Goreng,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Minyak Goreng,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Barat,Telur Ayam,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Barat,Telur Ayam,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Barat,Telur Ayam,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Kalimantan Selatan,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Bawang Merah,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Bawang Putih,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Beras,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Cabai Merah,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Cabai Rawit,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Daging Ayam,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Daging Sapi,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Selatan,Gula Pasir,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Minyak Goreng,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Minyak Goreng,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Selatan,Telur Ayam,traditional,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Kalimantan Selatan,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Tengah,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Beras,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Beras,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Cabai Merah,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Cabai Rawit,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Daging Ayam,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Daging Sapi,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Gula Pasir,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Minyak Goreng,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Tengah,Telur Ayam,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Kalimantan Tengah,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Kalimantan Tengah,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Timur,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Beras,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kalimantan Timur,Beras,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Cabai Merah,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Timur,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Cabai Rawit,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Timur,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kalimantan Timur,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Daging Sapi,producer,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Kalimantan Timur,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kalimantan Timur,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Timur,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kalimantan Utara,Bawang Merah,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Bawang Merah,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Bawang Putih,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Bawang Putih,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Beras,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Beras,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Cabai Merah,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Cabai Merah,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Cabai Rawit,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Cabai Rawit,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Daging Ayam,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Daging Ayam,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Daging Sapi,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Daging Sapi,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Gula Pasir,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Minyak Goreng,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kalimantan Utara,Telur Ayam,producer,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Kalimantan Utara,Telur Ayam,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Kalimantan Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Bangka Belitung,Bawang Merah,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Bawang Merah,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Bawang Putih,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Beras,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Beras,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Cabai Merah,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Cabai Rawit,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Cabai Rawit,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Daging Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Daging Ayam,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Daging Sapi,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Daging Sapi,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Gula Pasir,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Minyak Goreng,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Bangka Belitung,Telur Ayam,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Kepulauan Bangka Belitung,Telur Ayam,traditional,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Kepulauan Bangka Belitung,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Kepulauan Riau,Bawang Merah,producer,761,657,2023-12-01,2026-10-30,761,0,104,86.33377135348226
+Kepulauan Riau,Bawang Merah,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Bawang Putih,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Beras,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Cabai Merah,producer,761,661,2023-12-01,2026-10-30,761,0,100,86.85939553219448
+Kepulauan Riau,Cabai Merah,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Cabai Rawit,producer,761,661,2023-12-01,2026-10-30,761,0,100,86.85939553219448
+Kepulauan Riau,Cabai Rawit,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Daging Ayam,producer,761,661,2023-12-01,2026-10-30,761,0,100,86.85939553219448
+Kepulauan Riau,Daging Ayam,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Daging Sapi,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Gula Pasir,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Minyak Goreng,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Kepulauan Riau,Telur Ayam,producer,761,661,2023-12-01,2026-10-30,761,0,100,86.85939553219448
+Kepulauan Riau,Telur Ayam,traditional,761,746,2023-12-01,2026-10-30,761,0,15,98.02890932982918
+Kepulauan Riau,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Lampung,Bawang Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Bawang Merah,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Bawang Putih,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Bawang Putih,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Beras,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Beras,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Beras,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Cabai Merah,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Cabai Merah,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Cabai Rawit,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Cabai Rawit,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Daging Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Daging Ayam,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Daging Sapi,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Daging Sapi,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Gula Pasir,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Gula Pasir,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Minyak Goreng,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Minyak Goreng,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Minyak Goreng,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Lampung,Telur Ayam,traditional,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Lampung,Telur Ayam,wholesale,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Maluku,Bawang Merah,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Bawang Putih,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Beras,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Beras,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Cabai Merah,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Cabai Merah,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Cabai Rawit,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Cabai Rawit,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Daging Ayam,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Daging Ayam,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Daging Sapi,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Daging Sapi,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Gula Pasir,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Minyak Goreng,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku,Telur Ayam,producer,761,696,2023-12-01,2026-10-30,761,0,65,91.45860709592641
+Maluku,Telur Ayam,traditional,761,745,2023-12-01,2026-10-30,761,0,16,97.89750328515112
+Maluku,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Maluku Utara,Bawang Merah,producer,761,711,2023-12-01,2026-10-30,761,0,50,93.42969776609723
+Maluku Utara,Bawang Merah,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Bawang Merah,wholesale,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Maluku Utara,Bawang Putih,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Bawang Putih,wholesale,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Maluku Utara,Beras,producer,761,711,2023-12-01,2026-10-30,761,0,50,93.42969776609723
+Maluku Utara,Beras,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Beras,wholesale,761,747,2023-12-01,2026-10-30,761,0,14,98.16031537450722
+Maluku Utara,Cabai Merah,producer,761,711,2023-12-01,2026-10-30,761,0,50,93.42969776609723
+Maluku Utara,Cabai Merah,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Cabai Merah,wholesale,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Maluku Utara,Cabai Rawit,producer,761,691,2023-12-01,2026-10-30,761,0,70,90.80157687253613
+Maluku Utara,Cabai Rawit,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Cabai Rawit,wholesale,761,727,2023-12-01,2026-10-30,761,0,34,95.53219448094612
+Maluku Utara,Daging Ayam,producer,761,707,2023-12-01,2026-10-30,761,0,54,92.90407358738501
+Maluku Utara,Daging Ayam,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Daging Ayam,wholesale,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Maluku Utara,Daging Sapi,producer,761,691,2023-12-01,2026-10-30,761,0,70,90.80157687253613
+Maluku Utara,Daging Sapi,traditional,761,742,2023-12-01,2026-10-30,761,0,19,97.50328515111696
+Maluku Utara,Daging Sapi,wholesale,761,735,2023-12-01,2026-10-30,761,0,26,96.58344283837056
+Maluku Utara,Gula Pasir,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Gula Pasir,wholesale,761,747,2023-12-01,2026-10-30,761,0,14,98.16031537450722
+Maluku Utara,Minyak Goreng,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Minyak Goreng,wholesale,761,747,2023-12-01,2026-10-30,761,0,14,98.16031537450722
+Maluku Utara,Telur Ayam,producer,761,688,2023-12-01,2026-10-30,761,0,73,90.40735873850197
+Maluku Utara,Telur Ayam,traditional,761,743,2023-12-01,2026-10-30,761,0,18,97.634691195795
+Maluku Utara,Telur Ayam,wholesale,761,751,2023-12-01,2026-10-30,761,0,10,98.68593955321944
+Nusa Tenggara Barat,Bawang Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Bawang Putih,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Beras,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Barat,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Nusa Tenggara Barat,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Nusa Tenggara Barat,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Nusa Tenggara Timur,Bawang Merah,producer,761,17,2023-12-01,2026-10-30,761,0,744,2.2339027595269383
+Nusa Tenggara Timur,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Beras,producer,761,17,2023-12-01,2026-10-30,761,0,744,2.2339027595269383
+Nusa Tenggara Timur,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Cabai Merah,producer,761,17,2023-12-01,2026-10-30,761,0,744,2.2339027595269383
+Nusa Tenggara Timur,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Cabai Rawit,producer,761,17,2023-12-01,2026-10-30,761,0,744,2.2339027595269383
+Nusa Tenggara Timur,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Nusa Tenggara Timur,Telur Ayam,producer,761,17,2023-12-01,2026-10-30,761,0,744,2.2339027595269383
+Nusa Tenggara Timur,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Nusa Tenggara Timur,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Bawang Merah,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Bawang Merah,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Bawang Putih,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Bawang Putih,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Beras,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Beras,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Papua,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Cabai Merah,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Cabai Merah,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Cabai Rawit,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Cabai Rawit,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Daging Ayam,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Daging Ayam,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Daging Sapi,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Daging Sapi,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Gula Pasir,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Gula Pasir,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Papua,Minyak Goreng,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Minyak Goreng,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua,Telur Ayam,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Papua,Telur Ayam,wholesale,761,750,2023-12-01,2026-10-30,761,0,11,98.5545335085414
+Papua Barat,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Beras,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Papua Barat,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Papua Barat,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Papua Barat,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Papua Barat,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Papua Barat,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Papua Barat,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Papua Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Bawang Merah,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Bawang Putih,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Beras,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Riau,Beras,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Cabai Merah,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Riau,Cabai Merah,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Cabai Rawit,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Riau,Cabai Rawit,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Daging Ayam,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Riau,Daging Ayam,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Daging Sapi,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Gula Pasir,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Minyak Goreng,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Riau,Telur Ayam,producer,761,739,2023-12-01,2026-10-30,761,0,22,97.10906701708278
+Riau,Telur Ayam,traditional,761,755,2023-12-01,2026-10-30,761,0,6,99.21156373193166
+Riau,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Beras,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Barat,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Barat,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Barat,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Barat,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Barat,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Barat,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Bawang Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Bawang Putih,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Beras,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Cabai Merah,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Cabai Rawit,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Daging Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Daging Sapi,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Gula Pasir,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Gula Pasir,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Minyak Goreng,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Selatan,Telur Ayam,traditional,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sulawesi Selatan,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Bawang Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Bawang Putih,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Beras,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Beras,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Cabai Merah,producer,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Tengah,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Cabai Merah,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Cabai Rawit,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Daging Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Daging Sapi,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Gula Pasir,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Minyak Goreng,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tengah,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tengah,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sulawesi Tengah,Telur Ayam,wholesale,761,757,2023-12-01,2026-10-30,761,0,4,99.47437582128778
+Sulawesi Tenggara,Bawang Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Bawang Merah,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Bawang Putih,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Beras,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Cabai Merah,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Cabai Rawit,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Daging Ayam,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Daging Sapi,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Gula Pasir,producer,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sulawesi Tenggara,Gula Pasir,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Minyak Goreng,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Tenggara,Telur Ayam,traditional,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Tenggara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Bawang Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Beras,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Gula Pasir,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Minyak Goreng,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sulawesi Utara,Telur Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sulawesi Utara,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sulawesi Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Bawang Merah,producer,761,740,2023-12-01,2026-10-30,761,0,21,97.24047306176084
+Sumatera Barat,Bawang Merah,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Bawang Merah,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Bawang Putih,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Bawang Putih,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Beras,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Beras,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Beras,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Cabai Merah,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Cabai Merah,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Cabai Merah,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Cabai Rawit,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Cabai Rawit,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Cabai Rawit,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Daging Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Daging Ayam,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Daging Ayam,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Daging Sapi,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Daging Sapi,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Daging Sapi,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Gula Pasir,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Gula Pasir,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Minyak Goreng,producer,761,740,2023-12-01,2026-10-30,761,0,21,97.24047306176084
+Sumatera Barat,Minyak Goreng,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Minyak Goreng,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Barat,Telur Ayam,producer,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Barat,Telur Ayam,traditional,761,741,2023-12-01,2026-10-30,761,0,20,97.3718791064389
+Sumatera Barat,Telur Ayam,wholesale,761,753,2023-12-01,2026-10-30,761,0,8,98.94875164257556
+Sumatera Selatan,Bawang Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Bawang Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Bawang Putih,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Beras,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Beras,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Beras,wholesale,761,752,2023-12-01,2026-10-30,761,0,9,98.8173455978975
+Sumatera Selatan,Cabai Merah,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Cabai Merah,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Cabai Rawit,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Cabai Rawit,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Daging Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Daging Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Daging Sapi,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Daging Sapi,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Selatan,Gula Pasir,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Gula Pasir,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Gula Pasir,wholesale,761,752,2023-12-01,2026-10-30,761,0,9,98.8173455978975
+Sumatera Selatan,Minyak Goreng,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Minyak Goreng,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Minyak Goreng,wholesale,761,752,2023-12-01,2026-10-30,761,0,9,98.8173455978975
+Sumatera Selatan,Telur Ayam,producer,761,758,2023-12-01,2026-10-30,761,0,3,99.60578186596584
+Sumatera Selatan,Telur Ayam,traditional,761,754,2023-12-01,2026-10-30,761,0,7,99.08015768725362
+Sumatera Selatan,Telur Ayam,wholesale,761,752,2023-12-01,2026-10-30,761,0,9,98.8173455978975
+Sumatera Utara,Bawang Merah,producer,761,715,2023-12-01,2026-10-30,761,0,46,93.95532194480946
+Sumatera Utara,Bawang Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Bawang Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Bawang Putih,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Bawang Putih,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Beras,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sumatera Utara,Beras,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Beras,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Cabai Merah,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sumatera Utara,Cabai Merah,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Cabai Merah,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Cabai Rawit,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sumatera Utara,Cabai Rawit,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Cabai Rawit,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Daging Ayam,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sumatera Utara,Daging Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Daging Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Daging Sapi,producer,761,760,2023-12-01,2026-10-30,761,0,1,99.86859395532194
+Sumatera Utara,Daging Sapi,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Daging Sapi,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Gula Pasir,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Gula Pasir,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Minyak Goreng,producer,761,562,2023-12-01,2026-10-30,761,0,199,73.85019710906701
+Sumatera Utara,Minyak Goreng,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Minyak Goreng,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0
+Sumatera Utara,Telur Ayam,producer,761,715,2023-12-01,2026-10-30,761,0,46,93.95532194480946
+Sumatera Utara,Telur Ayam,traditional,761,759,2023-12-01,2026-10-30,761,0,2,99.73718791064388
+Sumatera Utara,Telur Ayam,wholesale,761,761,2023-12-01,2026-10-30,761,0,0,100.0

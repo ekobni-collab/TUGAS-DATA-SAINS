@@ -1,0 +1,593 @@
+province,commodity,market_level,date,previous_price,price,next_price,price_change_pct,price_reversal,phase,source_file
+Aceh,Bawang Merah,producer,2024-01-25,25000.0,38000.0,38000.0,52.0,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Aceh,Bawang Merah,traditional,2026-01-19,42100.0,68850.0,38400.0,63.53919239904988,True,other,Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Aceh,Cabai Merah,producer,2024-02-26,21500.0,38350.0,38350.0,78.3720930232558,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Aceh,Cabai Merah,producer,2025-09-25,29000.0,47150.0,47150.0,62.58620689655172,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Aceh,Cabai Merah,producer,2026-02-25,15100.0,31050.0,31050.0,105.62913907284769,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Aceh,Cabai Merah,producer,2026-09-25,24650.0,42950.0,42950.0,74.23935091277892,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Aceh,Cabai Merah,traditional,2025-11-28,73300.0,133900.0,109600.0,82.67394270122783,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Aceh,Cabai Merah,wholesale,2025-09-04,32750.0,50400.0,50400.0,53.89312977099237,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Aceh,Cabai Rawit,producer,2025-08-25,16150.0,31150.0,31150.0,92.87925696594428,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Aceh,Cabai Rawit,producer,2025-12-24,23750.0,40000.0,41050.0,68.42105263157893,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Aceh,Cabai Rawit,producer,2026-07-24,25550.0,40550.0,45650.0,58.70841487279843,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Aceh,Cabai Rawit,traditional,2025-11-28,56900.0,110850.0,91650.0,94.81546572934974,False,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Aceh,Gula Pasir,traditional,2025-01-13,18750.0,32250.0,18750.0,72.0,True,other,Tabel Harga Gula Pasir Pasar Tradisional 2023 2026.xlsx
+Bali,Bawang Merah,producer,2023-12-27,15200.0,23400.0,23400.0,53.94736842105263,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Bali,Bawang Merah,producer,2024-04-25,21400.0,33400.0,33400.0,56.07476635514019,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Bali,Bawang Merah,producer,2024-11-25,15200.0,27400.0,27400.0,80.26315789473684,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Bali,Bawang Merah,producer,2025-03-25,17400.0,29200.0,29200.0,67.81609195402298,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Bali,Bawang Merah,traditional,2023-12-12,28900.0,63150.0,29400.0,118.51211072664358,True,other,Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Bali,Bawang Merah,traditional,2023-12-13,63150.0,29400.0,29400.0,-53.44418052256532,False,other,Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Bali,Cabai Merah,producer,2024-12-24,10000.0,22500.0,22500.0,125.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Bali,Cabai Merah,producer,2025-10-24,25000.0,45000.0,45000.0,80.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Bali,Cabai Merah,producer,2026-01-23,29250.0,10000.0,10000.0,-65.8119658119658,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Bali,Cabai Merah,producer,2026-10-23,25000.0,40000.0,40000.0,60.00000000000001,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Bali,Cabai Merah,wholesale,2025-01-02,37500.0,72500.0,72500.0,93.33333333333333,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Bali,Cabai Merah,wholesale,2025-09-18,27000.0,42000.0,42000.0,55.55555555555556,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2024-01-25,44350.0,20000.0,20000.0,-54.90417136414882,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2024-02-23,20000.0,31650.0,31650.0,58.25,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2024-07-25,22350.0,46000.0,46000.0,105.8165548098434,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2025-01-24,25000.0,52000.0,52000.0,108.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2025-05-23,51650.0,20000.0,20000.0,-61.27783155856727,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2025-11-25,16650.0,28650.0,28650.0,72.07207207207207,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Cabai Rawit,producer,2025-12-24,28650.0,46650.0,46650.0,62.82722513089005,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bali,Telur Ayam,producer,2023-12-27,23000.0,43750.0,43750.0,90.21739130434783,False,other,Tabel Harga Telur Ayam Produsen 2023 2026.xlsx
+Banten,Bawang Merah,producer,2024-04-25,27250.0,43750.0,43750.0,60.55045871559632,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Banten,Bawang Merah,producer,2025-03-25,23250.0,38150.0,38150.0,64.08602150537635,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Banten,Bawang Merah,wholesale,2024-04-18,38500.0,60500.0,60500.0,57.14285714285714,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Banten,Cabai Merah,producer,2025-01-24,34250.0,52500.0,52500.0,53.28467153284671,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Banten,Cabai Merah,producer,2025-10-24,32500.0,49500.0,49500.0,52.3076923076923,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Banten,Cabai Merah,traditional,2025-06-20,43050.0,68100.0,45400.0,58.18815331010454,True,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Banten,Cabai Merah,wholesale,2024-05-02,32250.0,55250.0,55250.0,71.31782945736434,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Banten,Cabai Rawit,producer,2025-01-24,28750.0,73750.0,73750.0,156.52173913043475,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Banten,Cabai Rawit,producer,2025-03-25,55000.0,85500.0,85500.0,55.454545454545446,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Banten,Cabai Rawit,producer,2025-05-23,53750.0,25000.0,25000.0,-53.48837209302326,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Banten,Cabai Rawit,producer,2025-12-24,27500.0,51250.0,51250.0,86.36363636363636,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Banten,Cabai Rawit,wholesale,2025-12-04,37000.0,62500.0,62500.0,68.91891891891892,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Bengkulu,Cabai Merah,producer,2024-02-26,31350.0,50200.0,50200.0,60.12759170653907,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Bengkulu,Cabai Merah,wholesale,2026-03-26,31250.0,48000.0,48000.0,53.6,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Bengkulu,Cabai Rawit,producer,2024-02-26,10350.0,30000.0,30000.0,189.85507246376812,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bengkulu,Cabai Rawit,producer,2024-07-25,20000.0,40000.0,45000.0,100.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bengkulu,Cabai Rawit,producer,2025-07-25,12500.0,27400.0,27400.0,119.20000000000002,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bengkulu,Cabai Rawit,producer,2025-12-29,24200.0,37000.0,37000.0,52.892561983471076,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Bengkulu,Cabai Rawit,producer,2026-10-26,40500.0,61000.0,64100.0,50.617283950617285,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Bawang Merah,producer,2024-04-25,22650.0,36650.0,36650.0,61.81015452538632,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Bawang Merah,producer,2024-07-25,34350.0,15350.0,15350.0,-55.31295487627366,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Bawang Merah,producer,2024-11-25,18550.0,28350.0,28350.0,52.830188679245296,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Bawang Merah,producer,2025-12-25,29650.0,44850.0,44850.0,51.26475548060707,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Bawang Merah,wholesale,2024-04-18,30000.0,50000.0,50000.0,66.66666666666667,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2024-02-26,36700.0,70350.0,70350.0,91.68937329700273,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2024-03-25,70350.0,26350.0,26350.0,-62.54442075337599,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2024-12-25,16850.0,33500.0,33500.0,98.81305637982196,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2025-09-25,22350.0,36500.0,36500.0,63.31096196868009,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2026-01-26,42850.0,21350.0,21350.0,-50.175029171528585,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2026-02-25,21350.0,32350.0,32350.0,51.52224824355971,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,producer,2026-10-26,29350.0,52350.0,52350.0,78.36456558773423,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Merah,wholesale,2024-12-12,18750.0,30000.0,30000.0,60.00000000000001,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2024-02-26,28850.0,48350.0,48350.0,67.59098786828423,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2024-03-25,48350.0,23250.0,23250.0,-51.91313340227508,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2024-07-25,25650.0,48500.0,48500.0,89.08382066276803,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2024-12-25,21500.0,37850.0,37850.0,76.046511627907,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2025-05-26,48500.0,22850.0,22850.0,-52.886597938144334,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2025-06-25,22850.0,36000.0,36000.0,57.54923413566739,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2025-12-25,28350.0,48650.0,48650.0,71.60493827160495,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,producer,2026-02-25,35600.0,56350.0,56350.0,58.28651685393258,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+DI Yogyakarta,Cabai Rawit,wholesale,2025-12-04,37500.0,62500.0,62500.0,66.66666666666667,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+DKI Jakarta,Bawang Merah,wholesale,2024-04-18,35500.0,59000.0,59000.0,66.19718309859155,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+DKI Jakarta,Cabai Merah,traditional,2024-04-29,50000.0,77100.0,78750.0,54.2,False,post,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+DKI Jakarta,Cabai Rawit,wholesale,2025-01-02,51000.0,80000.0,80000.0,56.86274509803921,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+DKI Jakarta,Cabai Rawit,wholesale,2025-12-04,38750.0,67500.0,67500.0,74.19354838709677,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Bawang Merah,producer,2024-01-22,20000.0,32500.0,32500.0,62.5,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Gorontalo,Bawang Merah,producer,2025-12-23,25000.0,42500.0,42500.0,70.0,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Gorontalo,Bawang Merah,traditional,2024-04-16,43350.0,71250.0,71250.0,64.3598615916955,False,post,Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Gorontalo,Bawang Merah,wholesale,2024-04-18,33500.0,59000.0,59000.0,76.11940298507463,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Bawang Merah,wholesale,2026-06-04,45000.0,70000.0,70000.0,55.55555555555556,False,other,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-01-22,60000.0,10000.0,10000.0,-83.33333333333334,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-03-22,8750.0,13750.0,13750.0,57.14285714285714,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-05-20,10000.0,22500.0,22500.0,125.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-06-20,22500.0,35000.0,35000.0,55.55555555555556,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-07-22,35000.0,12500.0,12500.0,-64.28571428571428,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-08-23,12500.0,32500.0,32500.0,160.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-11-21,35000.0,10000.0,10000.0,-71.42857142857143,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2024-12-19,10000.0,20000.0,20000.0,100.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2025-04-21,20000.0,43000.0,43000.0,114.99999999999999,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2025-07-22,30000.0,50000.0,50000.0,66.66666666666667,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2025-08-22,50000.0,17000.0,17000.0,-65.99999999999999,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2026-02-24,10000.0,20000.0,20000.0,100.0,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2026-04-22,12500.0,30000.0,30000.0,140.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2026-08-24,15000.0,30000.0,30000.0,100.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,producer,2026-09-22,30000.0,50000.0,50000.0,66.66666666666667,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Gorontalo,Cabai Merah,traditional,2026-03-16,38150.0,57500.0,60000.0,50.72083879423328,False,during,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2024-01-04,60000.0,20000.0,20000.0,-66.66666666666667,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2024-02-15,10000.0,22500.0,22500.0,125.0,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2024-02-22,22500.0,40650.0,40650.0,80.66666666666666,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2024-06-13,30000.0,46000.0,46000.0,53.33333333333334,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2025-07-10,41900.0,63750.0,63750.0,52.14797136038185,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2026-02-05,15000.0,26250.0,26250.0,75.0,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2026-02-19,25000.0,42500.0,42500.0,70.0,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Merah,wholesale,2026-08-13,33750.0,50650.0,50650.0,50.07407407407407,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2023-12-25,68000.0,114000.0,114000.0,67.64705882352942,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2024-01-22,114000.0,19000.0,19000.0,-83.33333333333334,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2024-08-23,30000.0,51600.0,51600.0,72.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2025-08-22,58750.0,28750.0,28750.0,-51.06382978723405,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2026-02-24,20000.0,43750.0,43750.0,118.75,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2026-08-24,40000.0,79500.0,79500.0,98.75,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,producer,2026-09-22,76900.0,123750.0,123750.0,60.92327698309492,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Gorontalo,Cabai Rawit,traditional,2024-02-15,26100.0,61250.0,62500.0,134.6743295019157,False,pre,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2024-02-15,14500.0,48750.0,48750.0,236.20689655172416,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2024-04-25,37500.0,58750.0,58750.0,56.666666666666664,False,post,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2025-01-02,31000.0,56750.0,56750.0,83.06451612903226,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2026-02-05,32750.0,52500.0,52500.0,60.30534351145038,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2026-04-02,62000.0,100000.0,100000.0,61.29032258064515,False,post,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Gorontalo,Cabai Rawit,wholesale,2026-08-20,55000.0,90000.0,90000.0,63.63636363636365,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Merah,producer,2024-12-25,12000.0,22650.0,22650.0,88.75,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jambi,Cabai Merah,producer,2025-09-25,22000.0,40000.0,40000.0,81.81818181818181,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jambi,Cabai Merah,producer,2026-05-25,20000.0,32000.0,32000.0,60.00000000000001,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jambi,Cabai Merah,producer,2026-09-25,16500.0,40500.0,40500.0,145.45454545454547,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jambi,Cabai Merah,traditional,2024-01-02,39950.0,91250.0,72000.0,128.41051314142678,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Jambi,Cabai Merah,traditional,2025-01-20,43550.0,68900.0,63050.0,58.20895522388059,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Jambi,Cabai Merah,traditional,2025-03-03,36950.0,65450.0,42850.0,77.13125845737483,False,during,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Jambi,Cabai Merah,wholesale,2024-01-04,33250.0,51900.0,51900.0,56.09022556390977,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Merah,wholesale,2024-02-22,44500.0,70900.0,70900.0,59.325842696629216,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Merah,wholesale,2024-06-27,62650.0,30650.0,30650.0,-51.077414205905825,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Merah,wholesale,2025-03-27,27000.0,41250.0,41250.0,52.77777777777777,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Merah,wholesale,2026-04-23,19900.0,31900.0,31900.0,60.30150753768844,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Rawit,wholesale,2024-02-22,33500.0,52500.0,52500.0,56.71641791044777,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jambi,Cabai Rawit,wholesale,2025-12-04,30000.0,50250.0,50250.0,67.5,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jawa Barat,Bawang Merah,producer,2024-04-25,24250.0,41750.0,41750.0,72.16494845360826,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Barat,Bawang Merah,producer,2024-07-25,29600.0,14600.0,14600.0,-50.67567567567568,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Barat,Bawang Merah,producer,2024-11-25,15750.0,26500.0,26500.0,68.25396825396825,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Barat,Bawang Merah,producer,2025-04-25,23250.0,39500.0,39500.0,69.89247311827957,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Barat,Bawang Merah,producer,2025-06-25,21650.0,34150.0,34150.0,57.73672055427252,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Barat,Bawang Merah,wholesale,2024-04-18,34400.0,53150.0,53150.0,54.50581395348837,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Jawa Barat,Cabai Merah,producer,2025-06-25,17600.0,29400.0,29400.0,67.04545454545455,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Barat,Cabai Rawit,producer,2024-07-25,27150.0,43750.0,43750.0,61.141804788213626,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Barat,Cabai Rawit,producer,2025-01-24,39000.0,59000.0,59000.0,51.28205128205128,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Barat,Cabai Rawit,producer,2026-02-24,36450.0,54750.0,60850.0,50.20576131687242,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Barat,Cabai Rawit,wholesale,2025-12-04,40350.0,61700.0,61700.0,52.91201982651796,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jawa Tengah,Bawang Merah,producer,2024-04-25,17400.0,30050.0,30050.0,72.70114942528735,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Bawang Merah,producer,2026-02-25,17400.0,26800.0,26800.0,54.022988505747115,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Merah,producer,2024-02-26,38000.0,63400.0,63400.0,66.8421052631579,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Merah,producer,2024-03-25,63400.0,25300.0,25300.0,-60.094637223974765,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Merah,producer,2024-12-25,12000.0,20000.0,20000.0,66.66666666666667,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Merah,producer,2025-09-25,18300.0,31650.0,31650.0,72.95081967213115,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,producer,2024-01-25,46350.0,21050.0,21050.0,-54.58468176914779,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,producer,2024-02-26,21050.0,45100.0,45100.0,114.25178147268409,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,producer,2024-07-25,16900.0,39450.0,39450.0,133.4319526627219,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,producer,2025-11-25,14850.0,24850.0,24850.0,67.34006734006735,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,producer,2026-02-25,23600.0,52250.0,52250.0,121.39830508474576,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Tengah,Cabai Rawit,wholesale,2025-12-04,33700.0,52350.0,52350.0,55.341246290801195,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jawa Timur,Bawang Merah,producer,2024-04-25,15350.0,38550.0,38550.0,151.1400651465798,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Timur,Bawang Merah,producer,2025-03-25,17450.0,29000.0,29000.0,66.189111747851,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Merah,producer,2024-12-25,15450.0,28550.0,29950.0,84.78964401294498,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,producer,2024-07-25,19050.0,51200.0,51200.0,168.76640419947506,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,producer,2024-12-25,18000.0,29750.0,30850.0,65.27777777777777,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,producer,2025-06-25,18550.0,31200.0,31500.0,68.19407008086253,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,producer,2025-11-25,15550.0,25900.0,25900.0,66.55948553054662,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,producer,2026-02-25,31350.0,64650.0,64650.0,106.22009569377991,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,wholesale,2025-11-20,17500.0,26550.0,26550.0,51.714285714285715,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Jawa Timur,Cabai Rawit,wholesale,2025-12-04,29500.0,51650.0,51650.0,75.08474576271186,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Bawang Merah,wholesale,2026-02-12,30250.0,55500.0,55500.0,83.4710743801653,False,pre,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2024-02-26,26250.0,41000.0,41000.0,56.19047619047619,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2024-05-27,28750.0,45750.0,45750.0,59.13043478260869,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2024-11-25,6250.0,31250.0,31250.0,400.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2025-02-25,21000.0,44500.0,44500.0,111.90476190476191,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2025-09-25,19650.0,36750.0,36750.0,87.02290076335876,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2025-10-27,36750.0,12750.0,12750.0,-65.3061224489796,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2025-11-25,12750.0,25000.0,25000.0,96.078431372549,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2026-04-27,53750.0,24500.0,24500.0,-54.418604651162795,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2026-05-25,24500.0,37500.0,37500.0,53.06122448979591,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,producer,2026-09-25,41250.0,62500.0,62500.0,51.515151515151516,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-02-08,28000.0,42500.0,42500.0,51.78571428571428,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-04-04,36250.0,62500.0,62500.0,72.41379310344827,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-05-16,42500.0,65000.0,65000.0,52.941176470588225,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-08-08,25500.0,42750.0,42750.0,67.64705882352942,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-10-17,25000.0,10250.0,10250.0,-59.00000000000001,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2024-12-19,21500.0,42500.0,42500.0,97.67441860465115,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2025-02-06,27500.0,45000.0,45000.0,63.63636363636365,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2025-10-02,52500.0,22500.0,22500.0,-57.14285714285714,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2025-10-23,20000.0,33000.0,33000.0,64.99999999999999,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2025-11-20,27500.0,42500.0,42500.0,54.54545454545454,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2025-12-04,39500.0,70000.0,70000.0,77.21518987341771,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-02-12,38000.0,75000.0,75000.0,97.36842105263158,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-03-12,32500.0,50000.0,50000.0,53.846153846153854,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-03-19,50000.0,92500.0,92500.0,85.00000000000001,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-05-21,40000.0,65000.0,65000.0,62.5,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-06-11,35500.0,55000.0,55000.0,54.92957746478873,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-07-23,37500.0,60000.0,60000.0,60.00000000000001,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Merah,wholesale,2026-09-17,62500.0,95000.0,95000.0,52.0,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2023-12-27,58500.0,29000.0,29000.0,-50.427350427350426,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2024-02-26,25000.0,70000.0,70000.0,179.99999999999997,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2024-07-26,37500.0,65000.0,65000.0,73.33333333333334,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2024-11-25,20000.0,35000.0,35000.0,75.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2025-05-26,70000.0,30000.0,30000.0,-57.14285714285714,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2025-11-25,13500.0,29500.0,29500.0,118.5185185185185,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2025-12-29,29500.0,55000.0,55000.0,86.44067796610169,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,producer,2026-03-25,45000.0,80000.0,80000.0,77.77777777777777,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,wholesale,2024-12-26,32500.0,50000.0,50000.0,53.846153846153854,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Cabai Rawit,wholesale,2026-03-19,60000.0,97500.0,97500.0,62.5,False,during,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Barat,Daging Ayam,traditional,2025-01-17,32600.0,70150.0,35900.0,115.18404907975462,False,other,Tabel Harga Daging Ayam Pasar Tradisional 2023 2026.xlsx
+Kalimantan Selatan,Bawang Merah,wholesale,2024-04-18,20500.0,42500.0,42500.0,107.31707317073172,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Bawang Merah,wholesale,2024-09-05,13000.0,20000.0,20000.0,53.846153846153854,False,other,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Bawang Merah,wholesale,2026-06-04,28000.0,45000.0,45000.0,60.71428571428572,False,other,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Bawang Putih,wholesale,2026-06-11,21000.0,32000.0,32000.0,52.38095238095237,False,other,Tabel Harga Bawang Putih Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2023-12-27,46850.0,22100.0,22100.0,-52.82817502668089,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2024-02-26,25000.0,46200.0,46200.0,84.80000000000001,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2024-12-25,9950.0,23850.0,23850.0,139.69849246231155,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2025-01-27,23850.0,53350.0,53350.0,123.68972746331237,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2025-09-25,21000.0,33350.0,33350.0,58.8095238095238,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2025-10-27,33350.0,15200.0,15200.0,-54.42278860569716,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,producer,2025-11-25,15200.0,45000.0,45000.0,196.0526315789474,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,traditional,2025-02-25,42500.0,65000.0,53750.0,52.941176470588225,False,pre,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2023-12-21,55250.0,21250.0,21250.0,-61.53846153846154,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2024-01-11,23250.0,42500.0,42500.0,82.79569892473117,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2024-11-21,7750.0,20000.0,20000.0,158.06451612903226,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2024-12-26,22250.0,38750.0,38750.0,74.15730337078652,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2026-02-12,12250.0,22250.0,22250.0,81.63265306122449,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Merah,wholesale,2026-03-26,18000.0,50000.0,50000.0,177.77777777777777,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2024-01-25,40350.0,10650.0,10650.0,-73.60594795539032,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2024-02-26,10650.0,31700.0,31700.0,197.6525821596244,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2024-07-25,17650.0,40750.0,40750.0,130.87818696883852,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2024-11-26,14350.0,23500.0,23500.0,63.7630662020906,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-01-27,20000.0,47000.0,47000.0,135.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-05-26,54000.0,19750.0,19750.0,-63.42592592592593,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-06-25,19750.0,36500.0,36500.0,84.81012658227849,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-08-25,50000.0,17100.0,17100.0,-65.8,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-10-27,23850.0,9500.0,9500.0,-60.16771488469601,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2025-11-25,9500.0,26250.0,26250.0,176.3157894736842,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,producer,2026-09-25,45750.0,68750.0,68750.0,50.273224043715835,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,wholesale,2024-02-22,20000.0,52750.0,52750.0,163.75000000000003,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,wholesale,2025-11-20,13000.0,20250.0,20250.0,55.769230769230774,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Cabai Rawit,wholesale,2026-03-26,43750.0,65750.0,65750.0,50.28571428571429,False,post,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Selatan,Daging Ayam,producer,2026-07-27,21500.0,33500.0,33500.0,55.81395348837211,False,other,Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,producer,2024-12-24,17250.0,35500.0,35500.0,105.79710144927535,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,producer,2025-01-24,35500.0,57500.0,57500.0,61.9718309859155,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,producer,2025-12-24,29200.0,46650.0,46650.0,59.76027397260273,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,producer,2026-10-23,32500.0,55000.0,55000.0,69.23076923076923,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,wholesale,2025-11-20,35250.0,54500.0,54500.0,54.60992907801418,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Merah,wholesale,2026-03-26,34500.0,69150.0,69150.0,100.43478260869567,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2024-02-23,17500.0,26450.0,26450.0,51.14285714285713,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2024-07-25,25000.0,43350.0,43350.0,73.4,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2025-01-24,30850.0,56700.0,56700.0,83.79254457050243,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2025-05-23,53350.0,21700.0,21700.0,-59.32521087160263,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2025-12-24,24200.0,38350.0,38350.0,58.4710743801653,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,producer,2026-10-23,37500.0,70850.0,70850.0,88.93333333333334,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,wholesale,2024-02-22,22900.0,46900.0,46900.0,104.80349344978164,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,wholesale,2024-11-14,21900.0,36250.0,36250.0,65.52511415525115,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,wholesale,2025-01-09,38750.0,62500.0,62500.0,61.29032258064515,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,wholesale,2025-11-20,21150.0,33650.0,33650.0,59.10165484633569,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Cabai Rawit,wholesale,2026-02-05,43150.0,75250.0,75250.0,74.39165701042873,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Tengah,Daging Ayam,producer,2026-07-23,16400.0,25400.0,25400.0,54.87804878048781,False,other,Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Kalimantan Tengah,Daging Ayam,producer,2026-09-25,18000.0,29000.0,29000.0,61.111111111111114,False,other,Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Merah,producer,2024-01-25,55850.0,25200.0,25200.0,-54.87914055505819,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Merah,producer,2026-09-25,36600.0,61700.0,61700.0,68.5792349726776,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2024-01-25,68350.0,26650.0,26650.0,-61.00950987564009,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2024-07-25,25650.0,46650.0,46650.0,81.87134502923976,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2024-12-27,24650.0,45500.0,45500.0,84.5841784989858,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2025-07-25,26350.0,60000.0,60000.0,127.70398481973433,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2025-12-25,25650.0,46650.0,46650.0,81.87134502923976,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Timur,Cabai Rawit,producer,2026-04-27,106650.0,51650.0,51650.0,-51.57055789967182,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Utara,Bawang Merah,producer,2024-01-25,28000.0,45000.0,45000.0,60.71428571428572,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Merah,producer,2024-02-26,42500.0,65000.0,65000.0,52.941176470588225,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Merah,producer,2025-03-25,47500.0,75000.0,75000.0,57.89473684210527,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Merah,producer,2026-06-25,45000.0,70000.0,70000.0,55.55555555555556,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Merah,traditional,2026-05-25,67100.0,105450.0,111700.0,57.153502235469446,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Kalimantan Utara,Cabai Merah,wholesale,2024-02-15,52500.0,80000.0,80000.0,52.38095238095237,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,producer,2024-02-26,62500.0,102500.0,102500.0,63.99999999999999,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,producer,2025-03-25,57500.0,120000.0,120000.0,108.69565217391303,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,producer,2026-06-25,45000.0,80000.0,80000.0,77.77777777777777,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,traditional,2024-02-19,83450.0,133150.0,137500.0,59.556620730976626,False,pre,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,wholesale,2024-02-22,66250.0,114400.0,114400.0,72.67924528301887,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Utara,Cabai Rawit,wholesale,2025-02-27,83150.0,128150.0,128150.0,54.11906193625977,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kalimantan Utara,Daging Ayam,producer,2026-08-25,20000.0,31500.0,31500.0,57.49999999999999,False,other,Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Bawang Merah,producer,2025-03-25,24500.0,42500.0,42500.0,73.46938775510203,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Bawang Merah,wholesale,2024-04-18,38000.0,65000.0,65000.0,71.05263157894737,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Merah,producer,2023-12-27,68350.0,33350.0,33350.0,-51.20702267739576,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Merah,producer,2024-06-25,31650.0,61650.0,61650.0,94.7867298578199,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Merah,producer,2025-09-25,30000.0,55000.0,55000.0,83.33333333333333,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Merah,producer,2026-01-26,65000.0,31650.0,31650.0,-51.30769230769231,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Merah,producer,2026-05-25,25000.0,39350.0,39350.0,57.400000000000006,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Rawit,producer,2024-06-25,25000.0,40000.0,40000.0,60.00000000000001,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Rawit,producer,2025-04-25,35000.0,55850.0,55850.0,59.57142857142856,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Rawit,producer,2025-12-29,26650.0,44200.0,44200.0,65.85365853658536,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Rawit,wholesale,2024-07-11,31250.0,49250.0,49250.0,57.60000000000001,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kepulauan Bangka Belitung,Cabai Rawit,wholesale,2024-12-26,37500.0,61250.0,61250.0,63.33333333333333,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Bawang Merah,wholesale,2025-07-10,30500.0,48000.0,48000.0,57.377049180327866,False,other,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-01-04,58000.0,90000.0,90000.0,55.172413793103445,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-01-11,90000.0,40000.0,40000.0,-55.55555555555556,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-02-22,51000.0,77500.0,77500.0,51.96078431372548,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-03-14,65000.0,107500.0,107500.0,65.38461538461537,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-03-21,107500.0,52500.0,52500.0,-51.162790697674424,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Merah,wholesale,2024-05-02,42500.0,65000.0,65000.0,52.941176470588225,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Kepulauan Riau,Cabai Rawit,producer,2025-12-18,36250.0,67500.0,67500.0,86.20689655172413,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Kepulauan Riau,Cabai Rawit,traditional,2025-07-21,52200.0,116400.0,55500.0,122.98850574712645,True,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Kepulauan Riau,Cabai Rawit,traditional,2025-07-22,116400.0,55500.0,54250.0,-52.319587628865975,False,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Lampung,Bawang Merah,wholesale,2024-04-17,33000.0,52500.0,52500.0,59.09090909090908,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Lampung,Cabai Merah,producer,2024-12-23,23400.0,41650.0,41650.0,77.99145299145297,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Lampung,Cabai Merah,producer,2025-06-23,38650.0,76650.0,76650.0,98.31824062095731,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Lampung,Cabai Merah,producer,2025-07-24,76650.0,29500.0,29500.0,-61.513372472276586,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Lampung,Cabai Merah,producer,2026-02-23,27250.0,45900.0,45900.0,68.44036697247707,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Lampung,Cabai Merah,producer,2026-09-24,26650.0,44250.0,61900.0,66.04127579737336,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Lampung,Cabai Rawit,producer,2024-06-24,17500.0,31500.0,31500.0,80.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Lampung,Cabai Rawit,producer,2024-07-22,31500.0,50250.0,50250.0,59.52380952380953,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Lampung,Cabai Rawit,producer,2025-01-21,29500.0,72100.0,72100.0,144.40677966101694,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Lampung,Cabai Rawit,producer,2025-06-23,31350.0,62350.0,62350.0,98.88357256778309,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Lampung,Cabai Rawit,producer,2026-02-23,34750.0,58100.0,58100.0,67.19424460431655,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,producer,2024-12-25,21650.0,9350.0,9350.0,-56.812933025404156,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,producer,2025-01-24,9350.0,43350.0,43350.0,363.6363636363637,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,producer,2025-10-27,23350.0,10000.0,10000.0,-57.17344753747323,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,producer,2025-11-25,10000.0,20000.0,20000.0,100.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,producer,2026-10-26,41650.0,123350.0,123350.0,196.15846338535414,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Maluku,Cabai Merah,traditional,2025-01-17,55650.0,92850.0,88750.0,66.84636118598384,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Maluku,Cabai Merah,wholesale,2024-03-14,40000.0,62500.0,62500.0,56.25,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Merah,wholesale,2024-11-28,33750.0,56250.0,56250.0,66.66666666666667,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2024-04-25,24000.0,40000.0,40000.0,66.66666666666667,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2025-01-24,30000.0,60000.0,60000.0,100.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2025-02-25,60000.0,18350.0,18350.0,-69.41666666666666,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2025-03-25,18350.0,28350.0,28350.0,54.495912806539515,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2025-04-25,28350.0,75000.0,75000.0,164.55026455026456,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2026-05-25,76650.0,21650.0,21650.0,-71.75472928897587,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2026-06-25,21650.0,53350.0,53350.0,146.4203233256351,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,producer,2026-10-26,75000.0,153350.0,153350.0,104.46666666666667,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2024-03-14,35000.0,56250.0,56250.0,60.71428571428572,False,during,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2024-11-07,38750.0,60000.0,60000.0,54.83870967741935,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2024-11-21,35000.0,53750.0,52500.0,53.571428571428584,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2025-01-02,63750.0,100000.0,100000.0,56.86274509803921,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2025-01-16,77500.0,117500.0,157500.0,51.61290322580645,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2025-01-23,157500.0,62500.0,62500.0,-60.31746031746032,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2025-03-27,63150.0,101250.0,100000.0,60.33254156769596,False,during,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2026-05-28,43750.0,72500.0,72500.0,65.71428571428572,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku,Cabai Rawit,wholesale,2026-10-01,85000.0,140000.0,140000.0,64.70588235294117,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Maluku Utara,Cabai Merah,wholesale,2023-12-07,55000.0,90000.0,90000.0,63.63636363636365,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Maluku Utara,Cabai Merah,wholesale,2026-06-04,40000.0,65000.0,65000.0,62.5,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2023-12-22,12350.0,20000.0,20000.0,61.943319838056674,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2024-04-22,17000.0,36000.0,36000.0,111.76470588235294,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2024-07-22,22650.0,9350.0,9350.0,-58.719646799117,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2024-11-25,17350.0,28000.0,28000.0,61.38328530259367,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2025-03-21,17000.0,33350.0,33350.0,96.17647058823529,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2025-06-23,17650.0,27650.0,27650.0,56.657223796033996,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,producer,2025-12-22,26350.0,40350.0,40350.0,53.13092979127134,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Merah,wholesale,2024-04-18,27500.0,41500.0,41500.0,50.90909090909091,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Bawang Putih,producer,2026-05-22,8350.0,13350.0,13350.0,59.88023952095809,False,other,Tabel Harga Bawang Putih Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2024-03-22,42350.0,16700.0,16700.0,-60.56670602125147,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2024-05-22,18650.0,29700.0,29700.0,59.24932975871313,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2024-12-23,8100.0,19350.0,19350.0,138.88888888888889,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2025-01-22,19350.0,52500.0,52500.0,171.31782945736433,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2025-05-22,27950.0,12200.0,12200.0,-56.35062611806798,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2025-06-23,12200.0,19000.0,19000.0,55.73770491803278,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2025-09-22,16250.0,30000.0,30000.0,84.61538461538463,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2026-03-24,20650.0,33200.0,33200.0,60.77481840193704,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,producer,2026-10-22,18500.0,35000.0,35000.0,89.1891891891892,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,wholesale,2024-03-21,40750.0,20000.0,20000.0,-50.920245398773,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,wholesale,2025-01-02,27000.0,55000.0,55000.0,103.70370370370372,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Merah,wholesale,2026-10-08,29750.0,46250.0,46250.0,55.46218487394958,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2024-01-22,37850.0,16250.0,16250.0,-57.067371202113605,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2024-02-22,16250.0,28350.0,28350.0,74.46153846153847,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2024-05-22,15350.0,23500.0,23500.0,53.09446254071661,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-01-22,15000.0,29500.0,29500.0,96.66666666666666,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-02-21,29500.0,45000.0,45000.0,52.542372881355924,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-03-21,45000.0,70000.0,70000.0,55.55555555555556,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-05-22,40750.0,14750.0,14750.0,-63.80368098159509,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-06-23,14750.0,35850.0,35850.0,143.05084745762713,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-11-21,10150.0,16200.0,16200.0,59.60591133004927,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2025-12-22,16200.0,35000.0,35000.0,116.04938271604937,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,producer,2026-02-23,21250.0,60850.0,60850.0,186.3529411764706,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,traditional,2025-12-01,27100.0,45300.0,45650.0,67.15867158671587,False,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-01-02,19000.0,33000.0,33000.0,73.6842105263158,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-11-20,12250.0,18750.0,18750.0,53.06122448979591,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,wholesale,2025-12-04,20250.0,34000.0,34000.0,67.90123456790123,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Cabai Rawit,wholesale,2026-01-29,25000.0,40000.0,40000.0,60.00000000000001,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Nusa Tenggara Barat,Daging Ayam,producer,2025-05-22,14050.0,22250.0,22250.0,58.36298932384341,False,other,Tabel Harga Daging Ayam Produsen 2023 2026.xlsx
+Papua,Bawang Merah,producer,2024-11-25,22000.0,36350.0,36350.0,65.22727272727273,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Papua,Bawang Merah,producer,2025-12-25,23350.0,58350.0,58350.0,149.8929336188437,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Papua,Bawang Merah,producer,2026-06-25,31650.0,50000.0,50000.0,57.97788309636651,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Papua,Bawang Putih,traditional,2025-02-03,53750.0,87100.0,53750.0,62.04651162790697,True,pre,Tabel Harga Bawang Putih Pasar Tradisional 2023 2026.xlsx
+Papua,Cabai Merah,producer,2023-12-27,35850.0,77500.0,77500.0,116.17852161785218,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2024-10-25,56350.0,27500.0,27500.0,-51.19787045252884,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2025-01-24,22200.0,36000.0,36000.0,62.16216216216217,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2025-02-25,36000.0,71700.0,71700.0,99.16666666666667,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2025-07-25,40000.0,72150.0,72150.0,80.375,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2025-10-27,32500.0,49700.0,49700.0,52.92307692307692,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2026-01-26,55000.0,23700.0,23700.0,-56.90909090909091,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,producer,2026-02-25,23700.0,66700.0,66700.0,181.43459915611814,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2023-12-21,50000.0,77500.0,77500.0,55.00000000000001,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2025-04-24,42500.0,78750.0,78750.0,85.29411764705883,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2025-08-14,55000.0,92500.0,92500.0,68.18181818181819,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2025-12-25,35000.0,62500.0,62500.0,78.57142857142858,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2026-02-12,32500.0,67500.0,67500.0,107.69230769230771,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Merah,wholesale,2026-03-26,52500.0,82500.0,82500.0,57.14285714285714,False,post,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2023-12-27,55000.0,90850.0,90850.0,65.18181818181819,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2024-02-26,59200.0,24200.0,24200.0,-59.12162162162162,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2024-04-25,17850.0,42500.0,42500.0,138.0952380952381,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2024-08-26,46350.0,77500.0,77500.0,67.20604099244876,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2024-11-25,28000.0,44150.0,44150.0,57.67857142857142,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2025-01-24,33350.0,58850.0,58850.0,76.46176911544227,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2025-07-25,31700.0,61650.0,61650.0,94.47949526813879,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2026-02-25,43700.0,71700.0,71700.0,64.07322654462241,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,producer,2026-06-25,34700.0,69200.0,69200.0,99.4236311239193,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua,Cabai Rawit,wholesale,2024-08-01,50000.0,101250.0,101250.0,102.49999999999999,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Papua,Cabai Rawit,wholesale,2025-04-24,35000.0,55000.0,55000.0,57.14285714285714,False,post,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Papua Barat,Cabai Merah,producer,2023-12-27,19550.0,30650.0,30650.0,56.77749360613811,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua Barat,Cabai Merah,producer,2024-04-25,24700.0,38100.0,38100.0,54.25101214574899,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua Barat,Cabai Merah,producer,2025-12-25,31600.0,48350.0,48350.0,53.006329113924046,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua Barat,Cabai Merah,producer,2026-03-25,33150.0,64550.0,64550.0,94.7209653092006,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua Barat,Cabai Merah,producer,2026-06-25,25350.0,41000.0,41000.0,61.735700197238664,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Papua Barat,Cabai Merah,traditional,2024-03-25,45000.0,71900.0,71900.0,59.77777777777777,False,during,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Papua Barat,Cabai Merah,wholesale,2024-06-20,50650.0,76250.0,76250.0,50.54294175715697,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua Barat,Cabai Merah,wholesale,2026-03-19,33750.0,56250.0,56250.0,66.66666666666667,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2024-04-25,27600.0,51450.0,51450.0,86.41304347826086,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2025-01-27,35800.0,59100.0,59100.0,65.08379888268156,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2025-02-25,59100.0,24800.0,24800.0,-58.03722504230117,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2025-04-25,31450.0,48150.0,48150.0,53.10015898251193,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2025-07-25,47700.0,83400.0,83400.0,74.8427672955975,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2025-12-25,51250.0,94750.0,94750.0,84.87804878048782,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2026-03-25,52650.0,82500.0,82500.0,56.6951566951567,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2026-06-25,26900.0,67900.0,67900.0,152.4163568773234,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,producer,2026-10-26,74000.0,128900.0,128900.0,74.1891891891892,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Papua Barat,Cabai Rawit,traditional,2024-12-24,70000.0,111250.0,111250.0,58.928571428571416,False,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Papua Barat,Cabai Rawit,wholesale,2026-06-18,41000.0,75000.0,75000.0,82.92682926829269,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Riau,Cabai Merah,producer,2024-09-25,39100.0,18650.0,18650.0,-52.30179028132993,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Riau,Cabai Merah,producer,2025-01-27,28900.0,47200.0,47200.0,63.32179930795847,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Riau,Cabai Merah,producer,2025-04-25,26650.0,50550.0,50550.0,89.6810506566604,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Riau,Cabai Merah,producer,2025-09-25,31650.0,72800.0,72800.0,130.01579778830964,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Riau,Cabai Merah,producer,2026-10-27,37100.0,64450.0,64450.0,73.71967654986523,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Riau,Cabai Merah,traditional,2024-03-13,78300.0,122000.0,120850.0,55.810983397190284,False,during,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Riau,Cabai Merah,wholesale,2024-03-14,68250.0,113900.0,113900.0,66.88644688644689,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Riau,Cabai Merah,wholesale,2024-03-21,113900.0,55100.0,55100.0,-51.62423178226514,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Riau,Cabai Merah,wholesale,2025-03-27,38100.0,59350.0,59350.0,55.77427821522309,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Riau,Cabai Merah,wholesale,2025-09-04,37350.0,58000.0,58000.0,55.287817938420346,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Riau,Cabai Rawit,producer,2025-12-25,27500.0,57500.0,57500.0,109.09090909090908,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Riau,Cabai Rawit,wholesale,2025-12-04,34000.0,63750.0,63750.0,87.5,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,producer,2024-06-25,22500.0,39250.0,39250.0,74.44444444444444,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,producer,2024-09-25,30750.0,15000.0,15000.0,-51.21951219512195,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,producer,2026-02-25,13750.0,22500.0,22500.0,63.63636363636365,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,producer,2026-05-25,32750.0,62500.0,62500.0,90.83969465648856,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,producer,2026-10-26,46250.0,72750.0,72750.0,57.29729729729729,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,traditional,2026-05-25,45650.0,75850.0,75850.0,66.15553121577219,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Sulawesi Barat,Cabai Merah,wholesale,2026-05-28,40000.0,68750.0,68750.0,71.875,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Barat,Cabai Rawit,producer,2024-04-25,23250.0,47750.0,47750.0,105.3763440860215,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Rawit,producer,2026-08-25,30750.0,46500.0,46500.0,51.21951219512195,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Barat,Cabai Rawit,producer,2026-09-25,46500.0,73000.0,73000.0,56.98924731182795,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Bawang Merah,producer,2024-01-25,19750.0,30250.0,30250.0,53.16455696202531,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Bawang Merah,producer,2024-04-25,19000.0,34000.0,34000.0,78.94736842105263,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Bawang Merah,producer,2025-08-25,21500.0,38000.0,38000.0,76.74418604651163,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Merah,producer,2024-03-25,29750.0,13500.0,13500.0,-54.6218487394958,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Merah,producer,2024-06-25,16950.0,28250.0,28250.0,66.66666666666667,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Merah,producer,2026-01-26,17350.0,4750.0,4750.0,-72.62247838616716,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Merah,producer,2026-03-25,6450.0,11750.0,11750.0,82.1705426356589,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Merah,wholesale,2024-03-21,43750.0,17000.0,17000.0,-61.142857142857146,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2024-01-25,58000.0,25650.0,25650.0,-55.77586206896552,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2025-01-24,16500.0,26350.0,26350.0,59.696969696969695,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2025-03-25,27150.0,60650.0,60650.0,123.38858195211787,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2025-12-24,7500.0,24000.0,24000.0,220.00000000000003,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2026-02-25,15350.0,30650.0,30650.0,99.6742671009772,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2026-03-25,30650.0,51000.0,51000.0,66.394779771615,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,producer,2026-09-25,28150.0,54350.0,54350.0,93.07282415630551,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2024-02-22,23000.0,41250.0,41250.0,79.34782608695652,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2025-01-09,26250.0,52500.0,52500.0,100.0,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2025-04-17,43750.0,68750.0,68750.0,57.14285714285714,False,post,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2025-12-04,22250.0,35750.0,35750.0,60.67415730337078,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2026-02-05,25000.0,38750.0,38750.0,55.00000000000001,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Selatan,Cabai Rawit,wholesale,2026-08-06,21500.0,35500.0,35500.0,65.11627906976744,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Tengah,Bawang Merah,producer,2023-12-27,15650.0,24450.0,24450.0,56.23003194888179,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Bawang Merah,producer,2024-04-25,20500.0,33700.0,33700.0,64.39024390243901,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Bawang Merah,producer,2024-09-25,10650.0,18150.0,18150.0,70.4225352112676,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Bawang Merah,wholesale,2024-04-18,25500.0,41500.0,41500.0,62.745098039215684,False,post,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2024-06-25,22850.0,42500.0,42500.0,85.9956236323851,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2025-07-25,25100.0,38000.0,38000.0,51.39442231075697,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2026-02-25,12000.0,23150.0,23150.0,92.91666666666667,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2026-05-25,16350.0,27700.0,27700.0,69.4189602446483,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2026-08-26,15000.0,35850.0,35850.0,139.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,producer,2026-10-26,46500.0,80000.0,80000.0,72.04301075268818,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,traditional,2026-05-25,37350.0,57350.0,60150.0,53.5475234270415,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,wholesale,2023-12-14,45450.0,68350.0,68350.0,50.38503850385039,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Tengah,Cabai Merah,wholesale,2025-07-10,23950.0,41550.0,41550.0,73.48643006263048,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2023-12-27,57500.0,99200.0,99200.0,72.52173913043478,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2024-01-25,99200.0,30000.0,30000.0,-69.75806451612902,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2024-04-25,18750.0,33350.0,33350.0,77.86666666666666,False,post,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2026-02-25,18600.0,35450.0,35450.0,90.59139784946237,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2026-06-25,35250.0,56000.0,56000.0,58.865248226950364,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2026-07-27,56000.0,23800.0,23800.0,-57.49999999999999,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,producer,2026-08-26,23800.0,50600.0,50600.0,112.60504201680672,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Tengah,Cabai Rawit,wholesale,2026-08-20,42650.0,70650.0,70650.0,65.6506447831184,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sulawesi Tenggara,Bawang Merah,producer,2024-01-25,23350.0,38350.0,38350.0,64.23982869379014,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Tenggara,Bawang Merah,producer,2024-04-25,23350.0,40000.0,40000.0,71.30620985010707,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Tenggara,Cabai Merah,producer,2026-03-25,19450.0,30900.0,30900.0,58.86889460154241,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tenggara,Cabai Merah,producer,2026-10-26,33700.0,69850.0,69850.0,107.2700296735905,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Tenggara,Cabai Rawit,producer,2026-10-26,31800.0,87350.0,87350.0,174.685534591195,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Bawang Merah,producer,2024-04-25,20000.0,32500.0,32500.0,62.5,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Bawang Merah,producer,2025-03-25,17500.0,33000.0,33000.0,88.57142857142857,False,during,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Bawang Merah,producer,2025-06-25,18000.0,31650.0,31650.0,75.83333333333333,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Bawang Merah,producer,2026-06-25,21000.0,38650.0,38650.0,84.04761904761904,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Bawang Merah,traditional,2024-04-16,40500.0,63150.0,63150.0,55.92592592592594,False,post,Tabel Harga Bawang Merah Pasar Tradisional 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2023-12-27,37650.0,73350.0,73350.0,94.82071713147411,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2024-01-25,73350.0,19000.0,19000.0,-74.09679618268575,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2024-06-25,10000.0,34000.0,34000.0,240.0,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2024-09-25,35000.0,16000.0,16000.0,-54.28571428571429,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2024-10-25,16000.0,33350.0,33350.0,108.43750000000001,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2025-01-24,13350.0,22650.0,22650.0,69.6629213483146,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2025-03-25,22000.0,37000.0,37000.0,68.18181818181819,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2025-08-25,46350.0,21000.0,21000.0,-54.69255663430421,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2026-01-23,20650.0,5350.0,5350.0,-74.09200968523002,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2026-07-27,38350.0,9650.0,9650.0,-74.83702737940025,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,producer,2026-08-26,9650.0,53350.0,53350.0,452.8497409326425,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,traditional,2023-12-04,53250.0,80650.0,80650.0,51.45539906103287,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,wholesale,2025-02-27,22500.0,35750.0,35750.0,58.88888888888888,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,wholesale,2026-02-19,13000.0,21000.0,21000.0,61.53846153846154,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,wholesale,2026-06-04,36500.0,55750.0,55750.0,52.73972602739727,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,wholesale,2026-08-13,21750.0,38750.0,38750.0,78.16091954022988,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Utara,Cabai Merah,wholesale,2026-08-27,50500.0,78750.0,78750.0,55.940594059405946,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2023-12-27,65000.0,122500.0,122500.0,88.46153846153845,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2024-01-25,122500.0,37500.0,37500.0,-69.38775510204081,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2024-03-25,25000.0,50000.0,50000.0,100.0,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2024-06-25,35000.0,70000.0,70000.0,100.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2024-08-26,36500.0,57500.0,57500.0,57.53424657534247,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2025-02-25,35000.0,60000.0,60000.0,71.42857142857142,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2025-08-25,76650.0,36650.0,36650.0,-52.18525766470972,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2025-12-24,21650.0,43350.0,43350.0,100.23094688221707,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2026-01-23,43350.0,20000.0,20000.0,-53.8638985005767,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2026-06-25,46650.0,86000.0,86000.0,84.35155412647374,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2026-08-26,43350.0,66650.0,66650.0,53.74855824682814,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,producer,2026-09-25,66650.0,125000.0,125000.0,87.54688672168042,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sulawesi Utara,Cabai Rawit,traditional,2024-03-13,45100.0,70250.0,63400.0,55.7649667405765,False,during,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Sumatera Barat,Bawang Merah,producer,2024-04-25,25000.0,38350.0,38350.0,53.400000000000006,False,post,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Bawang Merah,producer,2024-09-25,13350.0,21650.0,21650.0,62.172284644194754,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,producer,2024-02-26,35000.0,62650.0,62650.0,79.0,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,producer,2025-01-24,34000.0,57650.0,55650.0,69.55882352941177,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,producer,2025-04-25,30150.0,48200.0,48200.0,59.86733001658375,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,producer,2025-09-25,30000.0,80150.0,80150.0,167.16666666666669,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,producer,2026-09-25,32150.0,62700.0,62700.0,95.02332814930014,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,traditional,2025-11-28,83750.0,132500.0,93150.0,58.20895522388059,False,other,Tabel Harga Cabai Merah Pasar Tradisional 2023 2026.xlsx
+Sumatera Barat,Cabai Merah,wholesale,2025-09-04,31150.0,48650.0,48650.0,56.17977528089888,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Barat,Cabai Rawit,producer,2024-12-27,15350.0,37000.0,37000.0,141.042345276873,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Rawit,producer,2025-07-25,16650.0,30000.0,30000.0,80.18018018018019,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Rawit,producer,2025-12-29,20000.0,61000.0,61000.0,204.99999999999997,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Rawit,producer,2026-02-25,63350.0,28350.0,28350.0,-55.24861878453038,False,during,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Barat,Cabai Rawit,producer,2026-07-27,23650.0,48350.0,48350.0,104.4397463002114,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Bawang Merah,wholesale,2024-03-28,18000.0,28000.0,28000.0,55.55555555555556,False,during,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Bawang Merah,wholesale,2024-10-31,18000.0,28500.0,28500.0,58.33333333333333,False,other,Tabel Harga Bawang Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2024-02-21,36700.0,56700.0,56700.0,54.495912806539515,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2024-05-21,23000.0,42500.0,42500.0,84.78260869565217,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2024-12-23,15700.0,25700.0,25700.0,63.69426751592358,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2025-01-21,25700.0,45850.0,45850.0,78.4046692607004,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2025-04-21,26700.0,45850.0,45850.0,71.72284644194758,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2025-09-22,27700.0,48350.0,48350.0,74.54873646209386,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2025-12-22,41500.0,66700.0,66700.0,60.72289156626507,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,producer,2026-01-21,66700.0,22500.0,22500.0,-66.26686656671664,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2024-02-22,45000.0,70000.0,70000.0,55.55555555555556,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2024-06-27,57000.0,25500.0,25500.0,-55.263157894736835,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2024-11-07,9500.0,15000.0,15000.0,57.89473684210527,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2024-12-05,11000.0,21750.0,21750.0,97.72727272727273,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2025-03-27,32000.0,50000.0,50000.0,56.25,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Merah,wholesale,2026-10-29,38250.0,72750.0,72750.0,90.19607843137254,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2024-02-21,24150.0,45850.0,45850.0,89.85507246376811,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2024-12-23,14500.0,29000.0,29000.0,100.0,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2025-01-21,29000.0,55850.0,55850.0,92.58620689655173,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2025-10-21,30700.0,14500.0,14500.0,-52.76872964169381,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2025-11-21,14500.0,27500.0,27500.0,89.65517241379311,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,producer,2025-12-22,27500.0,65000.0,65000.0,136.36363636363637,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,wholesale,2024-02-22,34250.0,57500.0,57500.0,67.88321167883211,False,pre,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,wholesale,2025-01-02,33000.0,58750.0,58750.0,78.03030303030303,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Cabai Rawit,wholesale,2025-12-11,27500.0,47500.0,47500.0,72.72727272727273,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx
+Sumatera Selatan,Gula Pasir,traditional,2023-12-08,16600.0,25000.0,16600.0,50.60240963855422,True,other,Tabel Harga Gula Pasir Pasar Tradisional 2023 2026.xlsx
+Sumatera Utara,Bawang Merah,producer,2023-12-27,10650.0,21250.0,21250.0,99.53051643192488,False,other,Tabel Harga Bawang Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2024-02-26,25900.0,51600.0,51600.0,99.22779922779922,False,pre,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2024-05-22,20950.0,32450.0,32450.0,54.892601431980914,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2024-10-25,15250.0,25450.0,25450.0,66.88524590163934,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2024-12-25,16500.0,25000.0,25000.0,51.515151515151516,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2025-04-25,25500.0,41000.0,41000.0,60.7843137254902,False,post,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2025-09-25,23700.0,69050.0,69050.0,191.3502109704641,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2026-02-25,17750.0,29750.0,29850.0,67.6056338028169,False,during,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,producer,2026-09-25,29850.0,46350.0,46350.0,55.27638190954774,False,other,Tabel Harga Cabai Merah Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,wholesale,2024-02-22,38200.0,58700.0,58700.0,53.6649214659686,False,pre,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,wholesale,2024-03-14,47800.0,76500.0,76500.0,60.04184100418411,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,wholesale,2024-03-21,76500.0,37200.0,37200.0,-51.37254901960784,False,during,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,wholesale,2025-09-04,32800.0,53300.0,53300.0,62.5,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Utara,Cabai Merah,wholesale,2026-04-23,15100.0,23500.0,23500.0,55.62913907284768,False,other,Tabel Harga Cabai Merah Pedagang Besar 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,producer,2024-02-26,32650.0,50000.0,50000.0,53.13935681470139,False,pre,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,producer,2024-12-25,18800.0,35350.0,35350.0,88.03191489361701,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,producer,2025-08-25,20100.0,34450.0,34450.0,71.39303482587064,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,producer,2025-12-25,23550.0,63000.0,63000.0,167.51592356687897,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,producer,2026-07-24,26800.0,41800.0,52500.0,55.970149253731336,False,other,Tabel Harga Cabai Rawit Produsen 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,traditional,2025-11-27,38700.0,64900.0,83400.0,67.70025839793281,False,other,Tabel Harga Cabai Rawit Pasar Tradisional 2023 2026.xlsx
+Sumatera Utara,Cabai Rawit,wholesale,2025-12-04,28900.0,56300.0,56300.0,94.80968858131489,False,other,Tabel Harga Cabai Rawit Pedagang Besar 2023 2026.xlsx

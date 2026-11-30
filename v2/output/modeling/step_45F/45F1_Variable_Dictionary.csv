@@ -1,0 +1,19 @@
+﻿model,variable,role,definition,unit,included_in_baseline
+A1,y,Dependent variable,Wholesale price change,100 x log difference,True
+A1,x,Independent variable,Producer price change,100 x log difference,True
+A1,ramadan_share,Moderating variable,Ramadan days divided by total calendar days in the month,Proportion 0-1,False
+A1,x_ramadan,Interaction term,x multiplied by ramadan_share,100 x log difference,True
+A1,entity_id,Entity fixed effects,Province-Commodity,Categorical identifier,True
+A1,month,Time fixed effects,Calendar month,Monthly period,True
+A2,y,Dependent variable,Traditional market price change,100 x log difference,True
+A2,x,Independent variable,Wholesale price change,100 x log difference,True
+A2,ramadan_share,Moderating variable,Ramadan days divided by total calendar days in the month,Proportion 0-1,False
+A2,x_ramadan,Interaction term,x multiplied by ramadan_share,100 x log difference,True
+A2,entity_id,Entity fixed effects,Province-Commodity,Categorical identifier,True
+A2,month,Time fixed effects,Calendar month,Monthly period,True
+B,y,Dependent variable,Monthly food inflation,Percent month-to-month,True
+B,x,Independent variable,Traditional fixed basket price change,Mean of commodity log changes x 100,True
+B,ramadan_share,Moderating variable,Ramadan days divided by total calendar days in the month,Proportion 0-1,False
+B,x_ramadan,Interaction term,x multiplied by ramadan_share,Mean of commodity log changes x 100,True
+B,entity_id,Entity fixed effects,Province,Categorical identifier,True
+B,month,Time fixed effects,Calendar month,Monthly period,True

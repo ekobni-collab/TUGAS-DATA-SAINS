@@ -1,0 +1,5 @@
+model,audited_variable,final_validation_status,audit_entries
+A1,x,PASS,10
+A1,y,PASS,10
+A2,x,PASS,10
+A2,y,PASS,10

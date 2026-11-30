@@ -1,0 +1,4 @@
+model,initial_observations,eligible_observations,excluded_observations,retention_pct,exclusion_pct,provinces_before,provinces_after,entities_before,entities_after,months_before,months_after
+A1,7776,7776,0,100.0,0.0,32,32,237,237,34,34
+A2,11447,11447,0,100.0,0.0,34,34,337,337,34,34
+B,1156,1155,1,99.9135,0.0865,34,34,34,34,34,34

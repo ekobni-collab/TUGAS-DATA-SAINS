@@ -1,0 +1,96 @@
+category,check,status,detail
+Integrity,Frozen package file count,PASS,17
+Integrity,Original checksum entries,PASS,16
+Integrity,Checksum: Dataset_Freeze_README.txt,PASS,
+Integrity,Checksum: Freeze_Validation.csv,PASS,
+Integrity,Checksum: Frozen_Descriptive_Statistics.csv,PASS,
+Integrity,Checksum: Frozen_Exclusion_Log.csv,PASS,
+Integrity,Checksum: Frozen_Model_A1.csv,PASS,
+Integrity,Checksum: Frozen_Model_A1.parquet,PASS,
+Integrity,Checksum: Frozen_Model_A2.csv,PASS,
+Integrity,Checksum: Frozen_Model_A2.parquet,PASS,
+Integrity,Checksum: Frozen_Model_B.csv,PASS,
+Integrity,Checksum: Frozen_Model_B.parquet,PASS,
+Integrity,Checksum: Frozen_Sample_Coverage.csv,PASS,
+Integrity,Checksum: Frozen_Sample_Manifest.csv,PASS,
+Integrity,Checksum: Lag_Coverage_Verification.csv,PASS,
+Integrity,Checksum: Original_39_Quality_Gates.csv,PASS,
+Integrity,Checksum: Original_Source_Integrity.csv,PASS,
+Integrity,Checksum: Pre_Freeze_Approval.csv,PASS,
+Integrity,Checksum coverage of frozen package,PASS,
+Model A1,Observation count,PASS,7776
+Model A1,Province count,PASS,32
+Model A1,Entity count,PASS,237
+Model A1,Month count,PASS,34
+Model A1,Unique panel keys,PASS,
+Model A1,Required variables complete,PASS,
+Model A1,Finite regression variables,PASS,
+Model A1,Ramadan share range,PASS,
+Model A1,Interaction consistency,PASS,
+Model A1,Research period,PASS,
+Model A1,December 2023 excluded,PASS,
+Model A1,Ramadan observation count,PASS,1141
+Model A1,Ramadan exposure months,PASS,5
+Model A1,Ramadan share constant within month,PASS,
+Model A1,Province cluster membership,PASS,
+Model A1,No singleton entities,PASS,
+Model A1,No singleton province clusters,PASS,
+Model A1,No singleton month clusters,PASS,
+Model A1,All entities in both regimes,PASS,
+Model A2,Observation count,PASS,11447
+Model A2,Province count,PASS,34
+Model A2,Entity count,PASS,337
+Model A2,Month count,PASS,34
+Model A2,Unique panel keys,PASS,
+Model A2,Required variables complete,PASS,
+Model A2,Finite regression variables,PASS,
+Model A2,Ramadan share range,PASS,
+Model A2,Interaction consistency,PASS,
+Model A2,Research period,PASS,
+Model A2,December 2023 excluded,PASS,
+Model A2,Ramadan observation count,PASS,1685
+Model A2,Ramadan exposure months,PASS,5
+Model A2,Ramadan share constant within month,PASS,
+Model A2,Province cluster membership,PASS,
+Model A2,No singleton entities,PASS,
+Model A2,No singleton province clusters,PASS,
+Model A2,No singleton month clusters,PASS,
+Model A2,All entities in both regimes,PASS,
+Model B,Observation count,PASS,1155
+Model B,Province count,PASS,34
+Model B,Entity count,PASS,34
+Model B,Month count,PASS,34
+Model B,Unique panel keys,PASS,
+Model B,Required variables complete,PASS,
+Model B,Finite regression variables,PASS,
+Model B,Ramadan share range,PASS,
+Model B,Interaction consistency,PASS,
+Model B,Research period,PASS,
+Model B,December 2023 excluded,PASS,
+Model B,Ramadan observation count,PASS,170
+Model B,Ramadan exposure months,PASS,5
+Model B,Ramadan share constant within month,PASS,
+Model B,Province cluster membership,PASS,
+Model B,No singleton entities,PASS,
+Model B,No singleton province clusters,PASS,
+Model B,No singleton month clusters,PASS,
+Model B,All entities in both regimes,PASS,
+Sample,Total observations across models,PASS,20378
+Exclusion,Approved Model B exclusion retained,PASS,
+Exclusion,Model B expected panel minus one,PASS,
+Exclusion,Model B entity-province equivalence,PASS,
+Prior configuration,45F1 configuration exists,PASS,45F1_Model_Config.json
+Prior configuration,45F1 configuration readable,PASS,
+Prior configuration,45F3 configuration exists,PASS,45F3_Inference_Config.json
+Prior configuration,45F3 configuration readable,PASS,
+Environment,pandas available,PASS,2.2.3
+Environment,numpy available,PASS,2.4.6
+Environment,scipy available,PASS,1.16.3
+Environment,statsmodels available,PASS,0.15.0
+Environment,linearmodels available,PASS,7.1
+Environment,pyarrow available,PASS,23.0.1
+Environment,openpyxl available,PASS,3.1.5
+Model A1,PanelOLS construction,PASS,Model constructed without estimation
+Model A2,PanelOLS construction,PASS,Model constructed without estimation
+Model B,PanelOLS construction,PASS,Model constructed without estimation
+Integrity,Frozen package unchanged,PASS,

@@ -1,0 +1,11 @@
+commodity,valid_days,reporting_days,days_in_month,coverage_ratio,minimum_coverage,eligible_monthly_mean
+Bawang Merah,12,21,31,0.3870967741935484,0.5,False
+Bawang Putih,12,21,31,0.3870967741935484,0.5,False
+Beras,12,21,31,0.3870967741935484,0.5,False
+Cabai Merah,12,21,31,0.3870967741935484,0.5,False
+Cabai Rawit,12,21,31,0.3870967741935484,0.5,False
+Daging Ayam,12,21,31,0.3870967741935484,0.5,False
+Daging Sapi,12,21,31,0.3870967741935484,0.5,False
+Gula Pasir,12,21,31,0.3870967741935484,0.5,False
+Minyak Goreng,12,21,31,0.3870967741935484,0.5,False
+Telur Ayam,12,21,31,0.3870967741935484,0.5,False

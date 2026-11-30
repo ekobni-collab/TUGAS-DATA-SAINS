@@ -1,0 +1,47 @@
+{
+    "specification_version": "V2_SPEC_01",
+    "freeze_version": "V2_BASELINE_01",
+    "created_utc": "2026-11-30T11:56:36.861347+00:00",
+    "research_question": "Apakah Ramadan memoderasi transmisi perubahan harga pangan dari tingkat produsen, pedagang besar, pasar tradisional hingga inflasi pangan di Indonesia selama periode 2024–2026?",
+    "estimator": "Two-Way Fixed Effects",
+    "dependent_variable": "y",
+    "regressors": [
+        "x",
+        "x_ramadan"
+    ],
+    "moderating_variable": "ramadan_share",
+    "entity_effects": true,
+    "time_effects": true,
+    "entity_column": "entity_id",
+    "time_column": "month",
+    "primary_alpha": 0.05,
+    "significance_levels": [
+        0.01,
+        0.05,
+        0.1
+    ],
+    "hypothesis_test": "two-sided",
+    "covariance_strategy": null,
+    "identification_validated": false,
+    "estimation_executed": false,
+    "models": {
+        "A1": {
+            "file": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_A1.parquet",
+            "expected_observations": 7776,
+            "expected_entities": 237,
+            "expected_provinces": 32
+        },
+        "A2": {
+            "file": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_A2.parquet",
+            "expected_observations": 11447,
+            "expected_entities": 337,
+            "expected_provinces": 34
+        },
+        "B": {
+            "file": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_B.parquet",
+            "expected_observations": 1155,
+            "expected_entities": 34,
+            "expected_provinces": 34
+        }
+    }
+}

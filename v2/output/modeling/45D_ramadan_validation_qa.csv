@@ -1,0 +1,29 @@
+model,check,status
+A1,Valid Ramadan exposure range,PASS
+A1,Consistent exposure within each month,PASS
+A1,Ramadan calendar matches reference,PASS
+A1,Interaction formula is correct,PASS
+A1,Zero interaction outside Ramadan,PASS
+A1,All five Ramadan months represented,PASS
+A1,All three Ramadan years represented,PASS
+A1,All core variables have variation,PASS
+A1,All core variables have within-entity variation,PASS
+A2,Valid Ramadan exposure range,PASS
+A2,Consistent exposure within each month,PASS
+A2,Ramadan calendar matches reference,PASS
+A2,Interaction formula is correct,PASS
+A2,Zero interaction outside Ramadan,PASS
+A2,All five Ramadan months represented,PASS
+A2,All three Ramadan years represented,PASS
+A2,All core variables have variation,PASS
+A2,All core variables have within-entity variation,PASS
+B,Valid Ramadan exposure range,PASS
+B,Consistent exposure within each month,PASS
+B,Ramadan calendar matches reference,PASS
+B,Interaction formula is correct,PASS
+B,Zero interaction outside Ramadan,PASS
+B,All five Ramadan months represented,PASS
+B,All three Ramadan years represented,PASS
+B,All core variables have variation,PASS
+B,All core variables have within-entity variation,PASS
+ALL,Ramadan exposure consistent across models,PASS

@@ -1,0 +1,609 @@
+entity_id,observations,observed_months,first_month,last_month,observed_expected_months,expected_months,missing_months,completeness_pct,model
+Aceh | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Aceh | Gula Pasir,28,28,2024-07,2026-10,28,34,6,82.35,A1
+Aceh | Minyak Goreng,28,28,2024-07,2026-10,28,34,6,82.35,A1
+Aceh | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Bali | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Banten | Bawang Merah,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Beras,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Cabai Merah,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Cabai Rawit,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Daging Ayam,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Daging Sapi,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Gula Pasir,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Minyak Goreng,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Banten | Telur Ayam,28,28,2024-01,2026-08,28,34,6,82.35,A1
+Bengkulu | Beras,31,31,2024-04,2026-10,31,34,3,91.18,A1
+Bengkulu | Cabai Merah,30,30,2024-03,2026-10,30,34,4,88.24,A1
+Bengkulu | Cabai Rawit,28,28,2024-03,2026-10,28,34,6,82.35,A1
+Bengkulu | Daging Ayam,24,24,2024-01,2026-10,24,34,10,70.59,A1
+Bengkulu | Daging Sapi,24,24,2024-01,2026-10,24,34,10,70.59,A1
+Bengkulu | Telur Ayam,26,26,2024-04,2026-10,26,34,8,76.47,A1
+DI Yogyakarta | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+DI Yogyakarta | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Gorontalo | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jambi | Beras,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Jambi | Cabai Merah,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Jambi | Daging Ayam,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Jambi | Minyak Goreng,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Jambi | Telur Ayam,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Jawa Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Tengah | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Jawa Timur | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Barat | Cabai Merah,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Kalimantan Barat | Cabai Rawit,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Kalimantan Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Tengah | Beras,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Cabai Merah,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Cabai Rawit,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Daging Ayam,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Daging Sapi,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Gula Pasir,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Minyak Goreng,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Tengah | Telur Ayam,33,33,2024-02,2026-10,33,34,1,97.06,A1
+Kalimantan Timur | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Timur | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Timur | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Timur | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Timur | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Timur | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kalimantan Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Bangka Belitung | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Kepulauan Riau | Bawang Merah,23,23,2024-02,2026-09,23,34,11,67.65,A1
+Kepulauan Riau | Cabai Merah,23,23,2024-02,2026-09,23,34,11,67.65,A1
+Kepulauan Riau | Cabai Rawit,23,23,2024-02,2026-09,23,34,11,67.65,A1
+Kepulauan Riau | Daging Ayam,23,23,2024-02,2026-09,23,34,11,67.65,A1
+Kepulauan Riau | Telur Ayam,23,23,2024-02,2026-09,23,34,11,67.65,A1
+Lampung | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Lampung | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Maluku Utara | Bawang Merah,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Maluku Utara | Beras,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Maluku Utara | Cabai Merah,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Maluku Utara | Cabai Rawit,27,27,2024-02,2026-10,27,34,7,79.41,A1
+Maluku Utara | Daging Ayam,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Maluku Utara | Daging Sapi,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku Utara | Telur Ayam,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku | Beras,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku | Cabai Merah,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku | Cabai Rawit,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku | Daging Sapi,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Maluku | Telur Ayam,28,28,2024-01,2026-10,28,34,6,82.35,A1
+Nusa Tenggara Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Nusa Tenggara Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Papua | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Riau | Beras,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Riau | Cabai Merah,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Riau | Cabai Rawit,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Riau | Daging Ayam,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Riau | Telur Ayam,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Sulawesi Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tengah | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Tenggara | Gula Pasir,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Sulawesi Tenggara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sulawesi Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Bawang Merah,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Sumatera Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Barat | Minyak Goreng,32,32,2024-01,2026-10,32,34,2,94.12,A1
+Sumatera Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Bawang Merah,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Sumatera Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A1
+Sumatera Utara | Minyak Goreng,25,25,2024-01,2026-01,25,34,9,73.53,A1
+Sumatera Utara | Telur Ayam,30,30,2024-01,2026-10,30,34,4,88.24,A1
+Aceh | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bali | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Banten | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Bengkulu | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DI Yogyakarta | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+DKI Jakarta | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Gorontalo | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jambi | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Tengah | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Jawa Timur | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Tengah | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Timur | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kalimantan Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Bangka Belitung | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Kepulauan Riau | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Lampung | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Cabai Rawit,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Maluku Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Maluku | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Nusa Tenggara Timur | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Papua | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Riau | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Barat | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tengah | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Tenggara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sulawesi Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Barat | Bawang Merah,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Bawang Putih,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Beras,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Cabai Merah,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Cabai Rawit,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Daging Ayam,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Daging Sapi,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Gula Pasir,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Minyak Goreng,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Barat | Telur Ayam,33,33,2024-02,2026-10,33,34,1,97.06,A2
+Sumatera Selatan | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Selatan | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Bawang Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Bawang Putih,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Beras,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Cabai Merah,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Cabai Rawit,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Daging Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Daging Sapi,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Gula Pasir,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Minyak Goreng,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Sumatera Utara | Telur Ayam,34,34,2024-01,2026-10,34,34,0,100.0,A2
+Aceh,34,34,2024-01,2026-10,34,34,0,100.0,B
+Bali,34,34,2024-01,2026-10,34,34,0,100.0,B
+Banten,34,34,2024-01,2026-10,34,34,0,100.0,B
+Bengkulu,34,34,2024-01,2026-10,34,34,0,100.0,B
+DI Yogyakarta,34,34,2024-01,2026-10,34,34,0,100.0,B
+DKI Jakarta,34,34,2024-01,2026-10,34,34,0,100.0,B
+Gorontalo,34,34,2024-01,2026-10,34,34,0,100.0,B
+Jambi,34,34,2024-01,2026-10,34,34,0,100.0,B
+Jawa Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Jawa Tengah,34,34,2024-01,2026-10,34,34,0,100.0,B
+Jawa Timur,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kalimantan Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kalimantan Selatan,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kalimantan Tengah,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kalimantan Timur,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kalimantan Utara,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kepulauan Bangka Belitung,34,34,2024-01,2026-10,34,34,0,100.0,B
+Kepulauan Riau,34,34,2024-01,2026-10,34,34,0,100.0,B
+Lampung,34,34,2024-01,2026-10,34,34,0,100.0,B
+Maluku,34,34,2024-01,2026-10,34,34,0,100.0,B
+Maluku Utara,34,34,2024-01,2026-10,34,34,0,100.0,B
+Nusa Tenggara Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Nusa Tenggara Timur,34,34,2024-01,2026-10,34,34,0,100.0,B
+Papua,34,34,2024-01,2026-10,34,34,0,100.0,B
+Papua Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Riau,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sulawesi Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sulawesi Selatan,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sulawesi Tengah,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sulawesi Tenggara,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sulawesi Utara,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sumatera Barat,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sumatera Selatan,34,34,2024-01,2026-10,34,34,0,100.0,B
+Sumatera Utara,34,34,2024-01,2026-10,34,34,0,100.0,B

@@ -1,0 +1,13 @@
+model,variable,event_group,observations,percentile_flag_n,percentile_flag_pct,iqr_flag_n,abs_above_50_n
+A1,x,Non-Ramadan,6635,123,1.8538,1576,166
+A1,x,Ramadan exposure,1141,33,2.8922,283,41
+A1,y,Non-Ramadan,6635,139,2.095,1570,146
+A1,y,Ramadan exposure,1141,17,1.4899,297,19
+A2,x,Non-Ramadan,9762,197,2.018,2271,158
+A2,x,Ramadan exposure,1685,33,1.9585,422,20
+A2,y,Non-Ramadan,9762,206,2.1102,2288,91
+A2,y,Ramadan exposure,1685,24,1.4243,430,5
+B,x,Non-Ramadan,985,24,2.4365,16,0
+B,x,Ramadan exposure,170,0,0.0,0,0
+B,y,Non-Ramadan,985,23,2.335,24,0
+B,y,Ramadan exposure,170,1,0.5882,2,0

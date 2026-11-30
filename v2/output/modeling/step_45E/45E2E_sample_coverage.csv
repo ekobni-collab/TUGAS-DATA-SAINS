@@ -1,0 +1,4 @@
+model,description,original_n,expected_n,final_n,excluded_n,difference_vs_expected,retention_pct,provinces,commodities,entities,months,first_month,last_month,ramadan_exposed_n,non_ramadan_n,dec2023_n
+A1,Producer to Wholesale,7776,7776,7776,0,0,100.0,32,10.0,237,34,2024-01-01,2026-10-01,1141,6635,0
+A2,Wholesale to Traditional,11447,11447,11447,0,0,100.0,34,10.0,337,34,2024-01-01,2026-10-01,1685,9762,0
+B,Traditional to Food Inflation,1156,1155,1155,1,0,99.91349480968859,34,,34,34,2024-01-01,2026-10-01,170,985,0

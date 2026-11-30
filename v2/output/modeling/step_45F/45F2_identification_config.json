@@ -1,0 +1,23 @@
+{
+    "step": "45F.2",
+    "specification_version": "V2_SPEC_01",
+    "frozen_version": "V2_BASELINE_01",
+    "residualization_method": "Iterative alternating projections",
+    "entity_fixed_effects": true,
+    "monthly_fixed_effects": true,
+    "tolerance": 1e-10,
+    "maximum_iterations": 10000,
+    "source_files": {
+        "A1": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_A1.parquet",
+        "A2": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_A2.parquet",
+        "B": "/content/ramadan_research/v2/output/modeling/step_45E/frozen_datasets/Frozen_Model_B.parquet"
+    },
+    "validation_pass": 58,
+    "validation_fail": 0,
+    "collinearity_review_models": 0,
+    "frozen_integrity": true,
+    "regression_estimation_executed": false,
+    "causal_identification_established": false,
+    "status": "IDENTIFICATION DIAGNOSTICS PASS",
+    "next_step": "STEP 45F.3 \u2014 STANDARD ERRORS & CLUSTERING"
+}

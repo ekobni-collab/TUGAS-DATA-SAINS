@@ -1,0 +1,4 @@
+model,original_entity_id_available,identifier_method,unique_entities,original_source_modified
+A1,True,EXISTING_IDENTIFIER_RETAINED,237,False
+A2,True,EXISTING_IDENTIFIER_RETAINED,337,False
+B,False,CONSTRUCTED_FROM_PROVINCE,34,False

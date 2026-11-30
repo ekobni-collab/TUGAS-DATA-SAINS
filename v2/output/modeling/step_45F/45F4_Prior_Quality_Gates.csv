@@ -1,0 +1,6 @@
+stage,description,passed,total,evidence
+45E.2E,Regression sample quality,39,39,Reviewed notebook output
+45E.3,Dataset freeze validation,62,62,Reviewed notebook output
+45E.3,Original checksums,16,16,Reviewed notebook output
+45F.2,Identification diagnostics,58,58,Reviewed notebook output
+45F.3,Clustering readiness,81,81,Reviewed notebook output

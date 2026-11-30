@@ -1,0 +1,7 @@
+﻿issue,limitation,follow_up
+Causal identification,Fixed effects alone do not establish causality or eliminate simultaneity.,Identification and robustness review
+Transmission speed,"Static contemporaneous specification estimates transmission magnitude, not adjustment speed.",Dynamic or distributed lag specification
+Direct Ramadan effect,Common monthly Ramadan share is absorbed by full monthly fixed effects.,Step 45F.2 identification checks
+Standard errors,Panel dependence and clustering strategy require separate assessment.,Step 45F.3
+Different model samples,"Model A1, A2 and B have different panel units and sample coverage. Coefficients cannot automatically be combined into a causal chain effect.",Common sample robustness analysis
+Model B price basket,Fixed basket retail price change is not necessarily equivalent to the official BPS food CPI weighting.,Interpretation and robustness review
