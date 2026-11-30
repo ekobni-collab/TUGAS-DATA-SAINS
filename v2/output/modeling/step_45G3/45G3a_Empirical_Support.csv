@@ -1,0 +1,16 @@
+model,scenario_exposure,actual_min,actual_max,empirical_support
+A1,0.0,0.0,0.9677419355,Directly observed
+A1,0.25,0.0,0.9677419355,Interpolation
+A1,0.5,0.0,0.9677419355,Interpolation
+A1,0.75,0.0,0.9677419355,Interpolation
+A1,1.0,0.0,0.9677419355,Extrapolation
+A2,0.0,0.0,0.9677419355,Directly observed
+A2,0.25,0.0,0.9677419355,Interpolation
+A2,0.5,0.0,0.9677419355,Interpolation
+A2,0.75,0.0,0.9677419355,Interpolation
+A2,1.0,0.0,0.9677419355,Extrapolation
+B,0.0,0.0,0.9677419355,Directly observed
+B,0.25,0.0,0.9677419355,Interpolation
+B,0.5,0.0,0.9677419355,Interpolation
+B,0.75,0.0,0.9677419355,Interpolation
+B,1.0,0.0,0.9677419355,Extrapolation

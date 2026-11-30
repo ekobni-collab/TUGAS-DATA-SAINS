@@ -1,0 +1,69 @@
+model,check,status
+A1,Dependent variable index aligned,PASS
+A1,Ramadan exposure available,PASS
+A1,Original interaction reconstructed,PASS
+A1,Ramadan dummy binary,PASS
+A1,Alternative sample unchanged,PASS
+A1,No missing alternative regressors,PASS
+A1,Baseline regressor unchanged,PASS
+A1,Five Ramadan months retained,PASS
+A1,Province cluster aligned,PASS
+A1,Two-way cluster aligned,PASS
+A1,Province estimation sample unchanged,PASS
+A1,Two-way estimation sample unchanged,PASS
+A1,Alternative coefficients consistent across clustering,PASS
+A1,Ramadan share Province: finite covariance,PASS
+A1,Ramadan share Province: covariance positive semidefinite,PASS
+A1,Ramadan share Two-way: finite covariance,PASS
+A1,Ramadan share Two-way: covariance positive semidefinite,PASS
+A1,Ramadan dummy Province: finite covariance,PASS
+A1,Ramadan dummy Province: covariance positive semidefinite,PASS
+A1,Ramadan dummy Two-way: finite covariance,PASS
+A1,Ramadan dummy Two-way: covariance positive semidefinite,PASS
+A2,Dependent variable index aligned,PASS
+A2,Ramadan exposure available,PASS
+A2,Original interaction reconstructed,PASS
+A2,Ramadan dummy binary,PASS
+A2,Alternative sample unchanged,PASS
+A2,No missing alternative regressors,PASS
+A2,Baseline regressor unchanged,PASS
+A2,Five Ramadan months retained,PASS
+A2,Province cluster aligned,PASS
+A2,Two-way cluster aligned,PASS
+A2,Province estimation sample unchanged,PASS
+A2,Two-way estimation sample unchanged,PASS
+A2,Alternative coefficients consistent across clustering,PASS
+A2,Ramadan share Province: finite covariance,PASS
+A2,Ramadan share Province: covariance positive semidefinite,PASS
+A2,Ramadan share Two-way: finite covariance,PASS
+A2,Ramadan share Two-way: covariance positive semidefinite,PASS
+A2,Ramadan dummy Province: finite covariance,PASS
+A2,Ramadan dummy Province: covariance positive semidefinite,PASS
+A2,Ramadan dummy Two-way: finite covariance,PASS
+A2,Ramadan dummy Two-way: covariance positive semidefinite,PASS
+B,Dependent variable index aligned,PASS
+B,Ramadan exposure available,PASS
+B,Original interaction reconstructed,PASS
+B,Ramadan dummy binary,PASS
+B,Alternative sample unchanged,PASS
+B,No missing alternative regressors,PASS
+B,Baseline regressor unchanged,PASS
+B,Five Ramadan months retained,PASS
+B,Province cluster aligned,PASS
+B,Two-way cluster aligned,PASS
+B,Province estimation sample unchanged,PASS
+B,Two-way estimation sample unchanged,PASS
+B,Alternative coefficients consistent across clustering,PASS
+B,Ramadan share Province: finite covariance,PASS
+B,Ramadan share Province: covariance positive semidefinite,PASS
+B,Ramadan share Two-way: finite covariance,PASS
+B,Ramadan share Two-way: covariance positive semidefinite,PASS
+B,Ramadan dummy Province: finite covariance,PASS
+B,Ramadan dummy Province: covariance positive semidefinite,PASS
+B,Ramadan dummy Two-way: finite covariance,PASS
+B,Ramadan dummy Two-way: covariance positive semidefinite,PASS
+ALL,Frozen dataset unchanged,PASS
+ALL,Coefficient comparison complete,PASS
+ALL,Moderation comparison complete,PASS
+ALL,Marginal effects complete,PASS
+ALL,Total sample unchanged,PASS

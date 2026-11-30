@@ -1,0 +1,47 @@
+model,check,status
+A1,Province cluster index aligned,PASS
+A1,Panel index aligned,PASS
+A1,Province cluster count,PASS
+A1,Month cluster count,PASS
+A1,No missing cluster values,PASS
+A1,Entity fixed effects retained,PASS
+A1,Time fixed effects retained,PASS
+A1,Observation count unchanged,PASS
+A1,Coefficients unchanged,PASS
+A1,Residuals unchanged,PASS
+A1,R-squared unchanged,PASS
+A1,Covariance matrix finite,PASS
+A1,Covariance matrix symmetric,PASS
+A1,Covariance positive semidefinite,PASS
+A2,Province cluster index aligned,PASS
+A2,Panel index aligned,PASS
+A2,Province cluster count,PASS
+A2,Month cluster count,PASS
+A2,No missing cluster values,PASS
+A2,Entity fixed effects retained,PASS
+A2,Time fixed effects retained,PASS
+A2,Observation count unchanged,PASS
+A2,Coefficients unchanged,PASS
+A2,Residuals unchanged,PASS
+A2,R-squared unchanged,PASS
+A2,Covariance matrix finite,PASS
+A2,Covariance matrix symmetric,PASS
+A2,Covariance positive semidefinite,PASS
+B,Province cluster index aligned,PASS
+B,Panel index aligned,PASS
+B,Province cluster count,PASS
+B,Month cluster count,PASS
+B,No missing cluster values,PASS
+B,Entity fixed effects retained,PASS
+B,Time fixed effects retained,PASS
+B,Observation count unchanged,PASS
+B,Coefficients unchanged,PASS
+B,Residuals unchanged,PASS
+B,R-squared unchanged,PASS
+B,Covariance matrix finite,PASS
+B,Covariance matrix symmetric,PASS
+B,Covariance positive semidefinite,PASS
+ALL,Frozen package unchanged,PASS
+ALL,Three models estimated,PASS
+ALL,Six coefficients retained,PASS
+ALL,Total observations unchanged,PASS

@@ -1,0 +1,271 @@
+model,scenario,check,status
+A1,Full sample,Only Ramadan observations excluded,PASS
+A1,Full sample,Non-Ramadan observations retained,PASS
+A1,Full sample,Expected month count,PASS
+A1,Full sample,Expected Ramadan month count,PASS
+A1,Full sample,Expected Ramadan cycle count,PASS
+A1,Full sample,Unique panel index,PASS
+A1,Full sample,No missing regression variables,PASS
+A1,Full sample,Interaction consistency,PASS
+A1,Full sample,Province coverage unchanged,PASS
+A1,Full sample,Entity coverage unchanged,PASS
+A1,Full sample,No singleton entities,PASS
+A1,Full sample,Province estimation sample consistent,PASS
+A1,Full sample,Two-way estimation sample consistent,PASS
+A1,Full sample,Coefficients consistent across clustering,PASS
+A1,Full sample,Province: finite coefficients,PASS
+A1,Full sample,Province: finite covariance,PASS
+A1,Full sample,Province: symmetric covariance,PASS
+A1,Full sample,Province: covariance PSD,PASS
+A1,Full sample,Two-way: finite coefficients,PASS
+A1,Full sample,Two-way: finite covariance,PASS
+A1,Full sample,Two-way: symmetric covariance,PASS
+A1,Full sample,Two-way: covariance PSD,PASS
+A1,Exclude Ramadan 2024,Only Ramadan observations excluded,PASS
+A1,Exclude Ramadan 2024,Non-Ramadan observations retained,PASS
+A1,Exclude Ramadan 2024,Expected month count,PASS
+A1,Exclude Ramadan 2024,Expected Ramadan month count,PASS
+A1,Exclude Ramadan 2024,Expected Ramadan cycle count,PASS
+A1,Exclude Ramadan 2024,Unique panel index,PASS
+A1,Exclude Ramadan 2024,No missing regression variables,PASS
+A1,Exclude Ramadan 2024,Interaction consistency,PASS
+A1,Exclude Ramadan 2024,Province coverage unchanged,PASS
+A1,Exclude Ramadan 2024,Entity coverage unchanged,PASS
+A1,Exclude Ramadan 2024,No singleton entities,PASS
+A1,Exclude Ramadan 2024,Province estimation sample consistent,PASS
+A1,Exclude Ramadan 2024,Two-way estimation sample consistent,PASS
+A1,Exclude Ramadan 2024,Coefficients consistent across clustering,PASS
+A1,Exclude Ramadan 2024,Province: finite coefficients,PASS
+A1,Exclude Ramadan 2024,Province: finite covariance,PASS
+A1,Exclude Ramadan 2024,Province: symmetric covariance,PASS
+A1,Exclude Ramadan 2024,Province: covariance PSD,PASS
+A1,Exclude Ramadan 2024,Two-way: finite coefficients,PASS
+A1,Exclude Ramadan 2024,Two-way: finite covariance,PASS
+A1,Exclude Ramadan 2024,Two-way: symmetric covariance,PASS
+A1,Exclude Ramadan 2024,Two-way: covariance PSD,PASS
+A1,Exclude Ramadan 2025,Only Ramadan observations excluded,PASS
+A1,Exclude Ramadan 2025,Non-Ramadan observations retained,PASS
+A1,Exclude Ramadan 2025,Expected month count,PASS
+A1,Exclude Ramadan 2025,Expected Ramadan month count,PASS
+A1,Exclude Ramadan 2025,Expected Ramadan cycle count,PASS
+A1,Exclude Ramadan 2025,Unique panel index,PASS
+A1,Exclude Ramadan 2025,No missing regression variables,PASS
+A1,Exclude Ramadan 2025,Interaction consistency,PASS
+A1,Exclude Ramadan 2025,Province coverage unchanged,PASS
+A1,Exclude Ramadan 2025,Entity coverage unchanged,PASS
+A1,Exclude Ramadan 2025,No singleton entities,PASS
+A1,Exclude Ramadan 2025,Province estimation sample consistent,PASS
+A1,Exclude Ramadan 2025,Two-way estimation sample consistent,PASS
+A1,Exclude Ramadan 2025,Coefficients consistent across clustering,PASS
+A1,Exclude Ramadan 2025,Province: finite coefficients,PASS
+A1,Exclude Ramadan 2025,Province: finite covariance,PASS
+A1,Exclude Ramadan 2025,Province: symmetric covariance,PASS
+A1,Exclude Ramadan 2025,Province: covariance PSD,PASS
+A1,Exclude Ramadan 2025,Two-way: finite coefficients,PASS
+A1,Exclude Ramadan 2025,Two-way: finite covariance,PASS
+A1,Exclude Ramadan 2025,Two-way: symmetric covariance,PASS
+A1,Exclude Ramadan 2025,Two-way: covariance PSD,PASS
+A1,Exclude Ramadan 2026,Only Ramadan observations excluded,PASS
+A1,Exclude Ramadan 2026,Non-Ramadan observations retained,PASS
+A1,Exclude Ramadan 2026,Expected month count,PASS
+A1,Exclude Ramadan 2026,Expected Ramadan month count,PASS
+A1,Exclude Ramadan 2026,Expected Ramadan cycle count,PASS
+A1,Exclude Ramadan 2026,Unique panel index,PASS
+A1,Exclude Ramadan 2026,No missing regression variables,PASS
+A1,Exclude Ramadan 2026,Interaction consistency,PASS
+A1,Exclude Ramadan 2026,Province coverage unchanged,PASS
+A1,Exclude Ramadan 2026,Entity coverage unchanged,PASS
+A1,Exclude Ramadan 2026,No singleton entities,PASS
+A1,Exclude Ramadan 2026,Province estimation sample consistent,PASS
+A1,Exclude Ramadan 2026,Two-way estimation sample consistent,PASS
+A1,Exclude Ramadan 2026,Coefficients consistent across clustering,PASS
+A1,Exclude Ramadan 2026,Province: finite coefficients,PASS
+A1,Exclude Ramadan 2026,Province: finite covariance,PASS
+A1,Exclude Ramadan 2026,Province: symmetric covariance,PASS
+A1,Exclude Ramadan 2026,Province: covariance PSD,PASS
+A1,Exclude Ramadan 2026,Two-way: finite coefficients,PASS
+A1,Exclude Ramadan 2026,Two-way: finite covariance,PASS
+A1,Exclude Ramadan 2026,Two-way: symmetric covariance,PASS
+A1,Exclude Ramadan 2026,Two-way: covariance PSD,PASS
+A2,Full sample,Only Ramadan observations excluded,PASS
+A2,Full sample,Non-Ramadan observations retained,PASS
+A2,Full sample,Expected month count,PASS
+A2,Full sample,Expected Ramadan month count,PASS
+A2,Full sample,Expected Ramadan cycle count,PASS
+A2,Full sample,Unique panel index,PASS
+A2,Full sample,No missing regression variables,PASS
+A2,Full sample,Interaction consistency,PASS
+A2,Full sample,Province coverage unchanged,PASS
+A2,Full sample,Entity coverage unchanged,PASS
+A2,Full sample,No singleton entities,PASS
+A2,Full sample,Province estimation sample consistent,PASS
+A2,Full sample,Two-way estimation sample consistent,PASS
+A2,Full sample,Coefficients consistent across clustering,PASS
+A2,Full sample,Province: finite coefficients,PASS
+A2,Full sample,Province: finite covariance,PASS
+A2,Full sample,Province: symmetric covariance,PASS
+A2,Full sample,Province: covariance PSD,PASS
+A2,Full sample,Two-way: finite coefficients,PASS
+A2,Full sample,Two-way: finite covariance,PASS
+A2,Full sample,Two-way: symmetric covariance,PASS
+A2,Full sample,Two-way: covariance PSD,PASS
+A2,Exclude Ramadan 2024,Only Ramadan observations excluded,PASS
+A2,Exclude Ramadan 2024,Non-Ramadan observations retained,PASS
+A2,Exclude Ramadan 2024,Expected month count,PASS
+A2,Exclude Ramadan 2024,Expected Ramadan month count,PASS
+A2,Exclude Ramadan 2024,Expected Ramadan cycle count,PASS
+A2,Exclude Ramadan 2024,Unique panel index,PASS
+A2,Exclude Ramadan 2024,No missing regression variables,PASS
+A2,Exclude Ramadan 2024,Interaction consistency,PASS
+A2,Exclude Ramadan 2024,Province coverage unchanged,PASS
+A2,Exclude Ramadan 2024,Entity coverage unchanged,PASS
+A2,Exclude Ramadan 2024,No singleton entities,PASS
+A2,Exclude Ramadan 2024,Province estimation sample consistent,PASS
+A2,Exclude Ramadan 2024,Two-way estimation sample consistent,PASS
+A2,Exclude Ramadan 2024,Coefficients consistent across clustering,PASS
+A2,Exclude Ramadan 2024,Province: finite coefficients,PASS
+A2,Exclude Ramadan 2024,Province: finite covariance,PASS
+A2,Exclude Ramadan 2024,Province: symmetric covariance,PASS
+A2,Exclude Ramadan 2024,Province: covariance PSD,PASS
+A2,Exclude Ramadan 2024,Two-way: finite coefficients,PASS
+A2,Exclude Ramadan 2024,Two-way: finite covariance,PASS
+A2,Exclude Ramadan 2024,Two-way: symmetric covariance,PASS
+A2,Exclude Ramadan 2024,Two-way: covariance PSD,PASS
+A2,Exclude Ramadan 2025,Only Ramadan observations excluded,PASS
+A2,Exclude Ramadan 2025,Non-Ramadan observations retained,PASS
+A2,Exclude Ramadan 2025,Expected month count,PASS
+A2,Exclude Ramadan 2025,Expected Ramadan month count,PASS
+A2,Exclude Ramadan 2025,Expected Ramadan cycle count,PASS
+A2,Exclude Ramadan 2025,Unique panel index,PASS
+A2,Exclude Ramadan 2025,No missing regression variables,PASS
+A2,Exclude Ramadan 2025,Interaction consistency,PASS
+A2,Exclude Ramadan 2025,Province coverage unchanged,PASS
+A2,Exclude Ramadan 2025,Entity coverage unchanged,PASS
+A2,Exclude Ramadan 2025,No singleton entities,PASS
+A2,Exclude Ramadan 2025,Province estimation sample consistent,PASS
+A2,Exclude Ramadan 2025,Two-way estimation sample consistent,PASS
+A2,Exclude Ramadan 2025,Coefficients consistent across clustering,PASS
+A2,Exclude Ramadan 2025,Province: finite coefficients,PASS
+A2,Exclude Ramadan 2025,Province: finite covariance,PASS
+A2,Exclude Ramadan 2025,Province: symmetric covariance,PASS
+A2,Exclude Ramadan 2025,Province: covariance PSD,PASS
+A2,Exclude Ramadan 2025,Two-way: finite coefficients,PASS
+A2,Exclude Ramadan 2025,Two-way: finite covariance,PASS
+A2,Exclude Ramadan 2025,Two-way: symmetric covariance,PASS
+A2,Exclude Ramadan 2025,Two-way: covariance PSD,PASS
+A2,Exclude Ramadan 2026,Only Ramadan observations excluded,PASS
+A2,Exclude Ramadan 2026,Non-Ramadan observations retained,PASS
+A2,Exclude Ramadan 2026,Expected month count,PASS
+A2,Exclude Ramadan 2026,Expected Ramadan month count,PASS
+A2,Exclude Ramadan 2026,Expected Ramadan cycle count,PASS
+A2,Exclude Ramadan 2026,Unique panel index,PASS
+A2,Exclude Ramadan 2026,No missing regression variables,PASS
+A2,Exclude Ramadan 2026,Interaction consistency,PASS
+A2,Exclude Ramadan 2026,Province coverage unchanged,PASS
+A2,Exclude Ramadan 2026,Entity coverage unchanged,PASS
+A2,Exclude Ramadan 2026,No singleton entities,PASS
+A2,Exclude Ramadan 2026,Province estimation sample consistent,PASS
+A2,Exclude Ramadan 2026,Two-way estimation sample consistent,PASS
+A2,Exclude Ramadan 2026,Coefficients consistent across clustering,PASS
+A2,Exclude Ramadan 2026,Province: finite coefficients,PASS
+A2,Exclude Ramadan 2026,Province: finite covariance,PASS
+A2,Exclude Ramadan 2026,Province: symmetric covariance,PASS
+A2,Exclude Ramadan 2026,Province: covariance PSD,PASS
+A2,Exclude Ramadan 2026,Two-way: finite coefficients,PASS
+A2,Exclude Ramadan 2026,Two-way: finite covariance,PASS
+A2,Exclude Ramadan 2026,Two-way: symmetric covariance,PASS
+A2,Exclude Ramadan 2026,Two-way: covariance PSD,PASS
+B,Full sample,Only Ramadan observations excluded,PASS
+B,Full sample,Non-Ramadan observations retained,PASS
+B,Full sample,Expected month count,PASS
+B,Full sample,Expected Ramadan month count,PASS
+B,Full sample,Expected Ramadan cycle count,PASS
+B,Full sample,Unique panel index,PASS
+B,Full sample,No missing regression variables,PASS
+B,Full sample,Interaction consistency,PASS
+B,Full sample,Province coverage unchanged,PASS
+B,Full sample,Entity coverage unchanged,PASS
+B,Full sample,No singleton entities,PASS
+B,Full sample,Province estimation sample consistent,PASS
+B,Full sample,Two-way estimation sample consistent,PASS
+B,Full sample,Coefficients consistent across clustering,PASS
+B,Full sample,Province: finite coefficients,PASS
+B,Full sample,Province: finite covariance,PASS
+B,Full sample,Province: symmetric covariance,PASS
+B,Full sample,Province: covariance PSD,PASS
+B,Full sample,Two-way: finite coefficients,PASS
+B,Full sample,Two-way: finite covariance,PASS
+B,Full sample,Two-way: symmetric covariance,PASS
+B,Full sample,Two-way: covariance PSD,PASS
+B,Exclude Ramadan 2024,Only Ramadan observations excluded,PASS
+B,Exclude Ramadan 2024,Non-Ramadan observations retained,PASS
+B,Exclude Ramadan 2024,Expected month count,PASS
+B,Exclude Ramadan 2024,Expected Ramadan month count,PASS
+B,Exclude Ramadan 2024,Expected Ramadan cycle count,PASS
+B,Exclude Ramadan 2024,Unique panel index,PASS
+B,Exclude Ramadan 2024,No missing regression variables,PASS
+B,Exclude Ramadan 2024,Interaction consistency,PASS
+B,Exclude Ramadan 2024,Province coverage unchanged,PASS
+B,Exclude Ramadan 2024,Entity coverage unchanged,PASS
+B,Exclude Ramadan 2024,No singleton entities,PASS
+B,Exclude Ramadan 2024,Province estimation sample consistent,PASS
+B,Exclude Ramadan 2024,Two-way estimation sample consistent,PASS
+B,Exclude Ramadan 2024,Coefficients consistent across clustering,PASS
+B,Exclude Ramadan 2024,Province: finite coefficients,PASS
+B,Exclude Ramadan 2024,Province: finite covariance,PASS
+B,Exclude Ramadan 2024,Province: symmetric covariance,PASS
+B,Exclude Ramadan 2024,Province: covariance PSD,PASS
+B,Exclude Ramadan 2024,Two-way: finite coefficients,PASS
+B,Exclude Ramadan 2024,Two-way: finite covariance,PASS
+B,Exclude Ramadan 2024,Two-way: symmetric covariance,PASS
+B,Exclude Ramadan 2024,Two-way: covariance PSD,PASS
+B,Exclude Ramadan 2025,Only Ramadan observations excluded,PASS
+B,Exclude Ramadan 2025,Non-Ramadan observations retained,PASS
+B,Exclude Ramadan 2025,Expected month count,PASS
+B,Exclude Ramadan 2025,Expected Ramadan month count,PASS
+B,Exclude Ramadan 2025,Expected Ramadan cycle count,PASS
+B,Exclude Ramadan 2025,Unique panel index,PASS
+B,Exclude Ramadan 2025,No missing regression variables,PASS
+B,Exclude Ramadan 2025,Interaction consistency,PASS
+B,Exclude Ramadan 2025,Province coverage unchanged,PASS
+B,Exclude Ramadan 2025,Entity coverage unchanged,PASS
+B,Exclude Ramadan 2025,No singleton entities,PASS
+B,Exclude Ramadan 2025,Province estimation sample consistent,PASS
+B,Exclude Ramadan 2025,Two-way estimation sample consistent,PASS
+B,Exclude Ramadan 2025,Coefficients consistent across clustering,PASS
+B,Exclude Ramadan 2025,Province: finite coefficients,PASS
+B,Exclude Ramadan 2025,Province: finite covariance,PASS
+B,Exclude Ramadan 2025,Province: symmetric covariance,PASS
+B,Exclude Ramadan 2025,Province: covariance PSD,PASS
+B,Exclude Ramadan 2025,Two-way: finite coefficients,PASS
+B,Exclude Ramadan 2025,Two-way: finite covariance,PASS
+B,Exclude Ramadan 2025,Two-way: symmetric covariance,PASS
+B,Exclude Ramadan 2025,Two-way: covariance PSD,PASS
+B,Exclude Ramadan 2026,Only Ramadan observations excluded,PASS
+B,Exclude Ramadan 2026,Non-Ramadan observations retained,PASS
+B,Exclude Ramadan 2026,Expected month count,PASS
+B,Exclude Ramadan 2026,Expected Ramadan month count,PASS
+B,Exclude Ramadan 2026,Expected Ramadan cycle count,PASS
+B,Exclude Ramadan 2026,Unique panel index,PASS
+B,Exclude Ramadan 2026,No missing regression variables,PASS
+B,Exclude Ramadan 2026,Interaction consistency,PASS
+B,Exclude Ramadan 2026,Province coverage unchanged,PASS
+B,Exclude Ramadan 2026,Entity coverage unchanged,PASS
+B,Exclude Ramadan 2026,No singleton entities,PASS
+B,Exclude Ramadan 2026,Province estimation sample consistent,PASS
+B,Exclude Ramadan 2026,Two-way estimation sample consistent,PASS
+B,Exclude Ramadan 2026,Coefficients consistent across clustering,PASS
+B,Exclude Ramadan 2026,Province: finite coefficients,PASS
+B,Exclude Ramadan 2026,Province: finite covariance,PASS
+B,Exclude Ramadan 2026,Province: symmetric covariance,PASS
+B,Exclude Ramadan 2026,Province: covariance PSD,PASS
+B,Exclude Ramadan 2026,Two-way: finite coefficients,PASS
+B,Exclude Ramadan 2026,Two-way: finite covariance,PASS
+B,Exclude Ramadan 2026,Two-way: symmetric covariance,PASS
+B,Exclude Ramadan 2026,Two-way: covariance PSD,PASS
+ALL,ALL,Frozen dataset unchanged,PASS
+ALL,ALL,Sample scenarios complete,PASS
+ALL,ALL,Coefficient records complete,PASS
+ALL,ALL,Moderation records complete,PASS
+ALL,ALL,Marginal effects complete,PASS
+ALL,ALL,Stability records complete,PASS

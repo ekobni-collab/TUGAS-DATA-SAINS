@@ -1,0 +1,4 @@
+model,observations,total_months,ramadan_months,non_ramadan_months,ramadan_cycles,ramadan_observations,min_positive_exposure,max_actual_exposure,mean_positive_exposure,interaction_reconstruction
+A1,7776,34,5,29,3,1141,0.3,0.9677419355,0.58304147464,PASS
+A2,11447,34,5,29,3,1685,0.3,0.9677419355,0.58304147464,PASS
+B,1155,34,5,29,3,170,0.3,0.9677419355,0.58304147464,PASS

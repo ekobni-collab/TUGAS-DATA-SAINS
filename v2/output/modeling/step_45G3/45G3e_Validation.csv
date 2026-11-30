@@ -1,0 +1,53 @@
+model,check,status
+A1,Dependent variable aligned,PASS
+A1,Equal observation weights,PASS
+A1,Province cluster index aligned,PASS
+A1,Province cluster length correct,PASS
+A1,No missing province cluster,PASS
+A1,Province cluster count consistent,PASS
+A1,Sample size consistent,PASS
+A1,Baseline coefficients reproduced,PASS
+A1,Baseline residuals reproduced,PASS
+A1,Finite-sample correction valid,PASS
+A1,Baseline covariance reproduced,PASS
+A1,Restricted coefficient reproduced,PASS
+A1,Restricted residuals reproduced,PASS
+A1,Fast bootstrap coefficient matches direct fit,PASS
+A1,Fast bootstrap SE matches direct fit,PASS
+A1,All bootstrap replications valid,PASS
+A2,Dependent variable aligned,PASS
+A2,Equal observation weights,PASS
+A2,Province cluster index aligned,PASS
+A2,Province cluster length correct,PASS
+A2,No missing province cluster,PASS
+A2,Province cluster count consistent,PASS
+A2,Sample size consistent,PASS
+A2,Baseline coefficients reproduced,PASS
+A2,Baseline residuals reproduced,PASS
+A2,Finite-sample correction valid,PASS
+A2,Baseline covariance reproduced,PASS
+A2,Restricted coefficient reproduced,PASS
+A2,Restricted residuals reproduced,PASS
+A2,Fast bootstrap coefficient matches direct fit,PASS
+A2,Fast bootstrap SE matches direct fit,PASS
+A2,All bootstrap replications valid,PASS
+B,Dependent variable aligned,PASS
+B,Equal observation weights,PASS
+B,Province cluster index aligned,PASS
+B,Province cluster length correct,PASS
+B,No missing province cluster,PASS
+B,Province cluster count consistent,PASS
+B,Sample size consistent,PASS
+B,Baseline coefficients reproduced,PASS
+B,Baseline residuals reproduced,PASS
+B,Finite-sample correction valid,PASS
+B,Baseline covariance reproduced,PASS
+B,Restricted coefficient reproduced,PASS
+B,Restricted residuals reproduced,PASS
+B,Fast bootstrap coefficient matches direct fit,PASS
+B,Fast bootstrap SE matches direct fit,PASS
+B,All bootstrap replications valid,PASS
+ALL,Frozen dataset unchanged,PASS
+ALL,Three models completed,PASS
+ALL,Total bootstrap replications complete,PASS
+ALL,Bootstrap p-values valid,PASS
