@@ -1,0 +1,4 @@
+model,description,beta_1,beta_2,equation
+A1,Producer to Wholesale,0.3613124842393471,-0.0693328111683477,Y = Entity FE + Month FE + 0.361312 X -0.069333 (X * Ramadan Share)
+A2,Wholesale to Traditional,0.758689472395317,-0.0787278633887198,Y = Entity FE + Month FE + 0.758689 X -0.078728 (X * Ramadan Share)
+B,Traditional to Food Inflation,0.2036499073805479,0.0080687039461293,Y = Entity FE + Month FE + 0.203650 X +0.008069 (X * Ramadan Share)

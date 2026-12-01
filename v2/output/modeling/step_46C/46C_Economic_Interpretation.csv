@@ -1,0 +1,4 @@
+model,description,beta_1,beta_2,effect_non_ramadan,effect_max_actual_ramadan,relative_change_pct,final_assessment,economic_interpretation
+A1,Producer to Wholesale,0.3613124842393471,-0.0693328111683477,0.3613124842393471,0.29421621536563425,-18.57014960746989,Insufficient moderation evidence,Positive producer-to-wholesale transmission; insufficient evidence of Ramadan moderation.
+A2,Wholesale to Traditional,0.758689472395317,-0.0787278633887198,0.758689472395317,0.6825012175017378,-10.04208673847015,"Suggestive, not robust","Relatively high wholesale-to-retail transmission; suggestive attenuation during Ramadan, but statistical evidence is not robust."
+B,Traditional to Food Inflation,0.2036499073805479,0.0080687039461293,0.2036499073805479,0.21145833055435154,3.834238509724702,Insufficient moderation evidence,Positive association between traditional-market price changes and food inflation; insufficient evidence of Ramadan moderation.

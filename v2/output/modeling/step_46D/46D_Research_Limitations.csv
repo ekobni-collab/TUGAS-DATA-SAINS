@@ -1,0 +1,11 @@
+limitation_id,aspect,limitation,implication
+L1,Observation period,"34 months, three Ramadan cycles and five months with positive Ramadan exposure.",Limited temporal variation and potentially limited statistical power.
+L2,Geographical coverage,32 provinces in A1 and 34 provinces in A2 and B.,Caution in nationwide generalization.
+L3,Commodity coverage,Ten PIHPS food commodities.,Incomplete coverage of the BPS food inflation basket.
+L4,Temporal aggregation,Daily food prices aggregated into monthly measures.,Potential loss of short-term price dynamics.
+L5,Data availability,"Unequal coverage across provinces, commodities and market levels.",Potential sample selection and composition effects.
+L6,Model specification,Static TWFE with continuous Ramadan interaction.,"Dynamic, asymmetric and phase-specific transmission not directly estimated."
+L7,Causal identification,Potential endogeneity remains unresolved.,"Conditional associations, not definitive causal effects."
+L8,Economic mechanisms,"Inventory, margins, logistics, demand and policy interventions not directly included.",Underlying economic mechanisms remain untested.
+L9,Statistical inference,A2 moderation significance is sensitive to clustering and alternative specification.,Suggestive rather than robust moderation evidence.
+L10,Direct Ramadan effect,Common monthly Ramadan exposure is absorbed by month fixed effects.,Direct Ramadan effects on prices and inflation are not separately identified.

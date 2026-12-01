@@ -1,0 +1,10 @@
+recommendation_id,research_direction,proposed_approach,objective,priority
+R1,Longer observation period,Extend consistent data coverage to 5-10 years.,Increase variation across Ramadan cycles.,Priority 1
+R2,Dynamic transmission,"Distributed Lag Model, Panel ARDL or ECM.",Estimate transmission speed and lag structure.,Priority 2
+R3,Ramadan phase analysis,Event study with an appropriate identification design.,"Distinguish pre-, during- and post-Ramadan dynamics.",Further development
+R4,Asymmetric transmission,Asymmetric Price Transmission Model or NARDL.,Compare responses to positive and negative price changes.,Further development
+R5,Regional heterogeneity,Interactions with religious demographics and regional market characteristics.,Assess heterogeneous moderation across provinces.,Priority 3
+R6,Commodity heterogeneity,Commodity-specific or commodity-group estimation.,Identify commodity-specific transmission patterns.,Further development
+R7,Economic mechanisms,"Integrate inventory, margins, logistics, demand and intervention data.",Investigate mechanisms underlying transmission.,Further development
+R8,Causal identification,IV or DiD where valid exogenous variation exists.,Strengthen causal interpretation.,Further development
+R9,Statistical inference,Longer time dimension and inference accounting for spatial and temporal dependence.,Improve reliability of statistical conclusions.,Further development

@@ -1,0 +1,6 @@
+finding_id,finding,evidence
+F1,Food price transmission exists,"Positive and significant baseline coefficients across A1, A2 and B."
+F2,Transmission magnitude differs by stage,A2 has a larger estimated baseline slope than A1.
+F3,Suggestive Ramadan moderation in A2,"Negative interaction; significant under province clustering and province wild cluster bootstrap, but not under two-way clustering."
+F4,Conditional transmission remains positive,All tested marginal effects are positive and significant under baseline inference.
+F5,No robust chain-wide moderation evidence,All moderation tests are insignificant under two-way clustering with Holm correction.

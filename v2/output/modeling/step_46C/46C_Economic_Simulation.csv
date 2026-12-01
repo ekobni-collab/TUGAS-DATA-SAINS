@@ -1,0 +1,3 @@
+scenario,hypothetical_wholesale_change_pct,transmission_slope,illustrative_retail_component_pct,status
+Non-Ramadan,10,0.758689472395317,7.58689472395317,"Illustrative slope component, not actual forecast"
+Maximum observed Ramadan exposure,20,0.6825012175017378,13.650024350034755,"Illustrative slope component, not actual forecast"

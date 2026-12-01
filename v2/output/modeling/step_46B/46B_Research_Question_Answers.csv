@@ -1,0 +1,4 @@
+model,description,observations,beta_1,beta_2,province_holm_p,two_way_holm_p,bootstrap_holm_p,relative_change_pct,final_assessment,rq_answer
+A1,Producer to Wholesale,7776,0.3613124842393471,-0.0693328111683477,0.7266536819038871,1.0,0.7414,-18.57014960746989,Insufficient moderation evidence,Insufficient evidence that Ramadan moderates producer-to-wholesale price transmission.
+A2,Wholesale to Traditional,11447,0.758689472395317,-0.0787278633887198,0.0380077651672172,0.3819492124887299,0.0252,-10.04208673847015,"Suggestive, not robust","Suggestive evidence of weaker wholesale-to-traditional price transmission during Ramadan, but statistical significance is not robust to two-way clustering."
+B,Traditional to Food Inflation,1155,0.2036499073805479,0.0080687039461293,0.8354222812013057,1.0,0.832,3.834238509724702,Insufficient moderation evidence,Insufficient evidence that Ramadan moderates traditional-market price transmission to food inflation.

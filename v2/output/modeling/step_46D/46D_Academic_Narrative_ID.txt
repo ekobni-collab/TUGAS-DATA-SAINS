@@ -1,0 +1,24 @@
+Penelitian ini memiliki keterbatasan periode observasi
+yang hanya mencakup tiga siklus Ramadan, perbedaan
+cakupan data antarprovinsi dan tingkat pasar, serta
+agregasi data harga harian menjadi bulanan.
+
+Spesifikasi TWFE berfokus pada besaran transmisi harga
+dan moderasi Ramadan, sehingga belum mengakomodasi
+kecepatan transmisi, penyesuaian harga asimetris,
+maupun mekanisme ekonomi yang mendasarinya.
+
+Sensitivitas hasil moderasi terhadap metode inferensi
+statistik menunjukkan bahwa temuan penelitian harus
+diinterpretasikan secara hati-hati dan belum dapat
+dinyatakan sebagai hubungan kausal yang definitif.
+
+Penelitian selanjutnya disarankan memperpanjang periode
+observasi, mengembangkan model transmisi harga dinamis,
+serta mengakomodasi heterogenitas komoditas dan wilayah,
+termasuk karakteristik demografi penduduk.
+
+Integrasi data persediaan, biaya distribusi, margin
+perdagangan dan intervensi pemerintah diperlukan
+untuk memperkuat pemahaman mengenai mekanisme
+transmisi harga pangan selama Ramadan.

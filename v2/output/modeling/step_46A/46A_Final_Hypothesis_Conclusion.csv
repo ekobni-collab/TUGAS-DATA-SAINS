@@ -1,0 +1,10 @@
+model,hypothesis,description,estimate,baseline_p_value,baseline_decision,final_conclusion,province_holm_p,two_way_holm_p,bootstrap_holm_p
+A1,H1,Baseline price transmission,0.3613124842393471,2.901357510305052e-11,Reject H0,Supported,,,
+A1,H2,Ramadan moderation,-0.0693328111683477,0.3633268409519433,Fail to reject H0,Insufficient moderation evidence,0.7266536819038871,1.0,0.7414
+A1,H3,Conditional transmission at tested Ramadan shares,,7.066794211131762e-05,Reject H0 at all tested scenarios,Supported under baseline inference,,,
+A2,H1,Baseline price transmission,0.758689472395317,5.58044046377558e-29,Reject H0,Supported,,,
+A2,H2,Ramadan moderation,-0.0787278633887198,0.0126692550557393,Reject H0,"Suggestive, not robust",0.0380077651672172,0.3819492124887299,0.0252
+A2,H3,Conditional transmission at tested Ramadan shares,,7.591726223550201e-20,Reject H0 at all tested scenarios,Supported under baseline inference,,,
+B,H1,Baseline price transmission,0.2036499073805479,7.489198388724214e-13,Reject H0,Supported,,,
+B,H2,Ramadan moderation,0.0080687039461293,0.8354222812013078,Fail to reject H0,Insufficient moderation evidence,0.8354222812013057,1.0,0.832
+B,H3,Conditional transmission at tested Ramadan shares,,1.1340505262209343e-06,Reject H0 at all tested scenarios,Supported under baseline inference,,,

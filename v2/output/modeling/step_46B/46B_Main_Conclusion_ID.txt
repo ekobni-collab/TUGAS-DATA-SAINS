@@ -1,0 +1,33 @@
+Apakah Ramadan memoderasi transmisi perubahan harga pangan dari tingkat produsen, pedagang besar, pasar tradisional hingga inflasi pangan di Indonesia selama periode 2024–2026?
+
+Berdasarkan hasil estimasi menggunakan model Two-Way
+Fixed Effects (TWFE) terhadap data harga pangan dan
+inflasi pangan di Indonesia selama periode Januari 2024
+hingga Oktober 2026, penelitian ini menemukan bahwa
+transmisi perubahan harga pangan berlangsung secara
+positif dan signifikan pada setiap tahapan yang diteliti.
+
+Dalam konteks moderasi Ramadan, terdapat indikasi
+pelemahan transmisi perubahan harga dari pedagang besar
+ke pasar tradisional, dengan koefisien moderasi sebesar
+-0.078728. Pada exposure Ramadan maksimum aktual,
+koefisien transmisi diperkirakan menurun sebesar 10.04%
+dibandingkan kondisi non-Ramadan.
+
+Temuan tersebut signifikan berdasarkan province-clustered
+standard errors dan wild cluster bootstrap setelah
+koreksi Holm, tetapi tidak signifikan ketika menggunakan
+two-way clustered standard errors.
+
+Belum ditemukan bukti statistik yang cukup bahwa Ramadan
+memoderasi transmisi perubahan harga dari produsen ke
+pedagang besar maupun dari pasar tradisional terhadap
+inflasi pangan.
+
+Dengan demikian, penelitian ini belum memperoleh bukti
+empiris yang kuat dan konsisten bahwa Ramadan memoderasi
+transmisi harga pangan sepanjang rantai distribusi hingga
+inflasi pangan. Meskipun demikian, terdapat indikasi
+moderasi pada tahapan distribusi antara pedagang besar
+dan pasar tradisional yang memerlukan pengujian lebih
+lanjut dengan cakupan periode penelitian yang lebih panjang.

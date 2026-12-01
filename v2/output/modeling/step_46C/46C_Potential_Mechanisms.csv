@@ -1,0 +1,7 @@
+mechanism_id,mechanism,economic_explanation,empirical_status
+M1,Demand shock,Higher seasonal demand may increase prices independently of upstream price transmission.,Not directly tested
+M2,Inventory buffering,Pre-Ramadan inventories may absorb upstream price shocks.,Not directly tested
+M3,Margin adjustment,Traders may adjust margins rather than fully pass through changes in purchasing costs.,Not directly tested
+M4,Market competition,Competition may constrain retail price adjustments.,Not directly tested
+M5,Government intervention,Supply and price stabilization measures may affect transmission.,Not directly tested
+M6,Consumption basket effect,Differences in commodity weights and market coverage may affect the link to food inflation.,Not directly tested
