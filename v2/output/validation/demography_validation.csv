@@ -1,103 +1,103 @@
-province,province_key,jawa,geo_group,year,muslim_share,demography_reference_year,demography_proxy
-Aceh,aceh,0,Luar Jawa,2024,0.986003651767639,2024,False
-Aceh,aceh,0,Luar Jawa,2025,0.9860893900588563,2025,False
-Aceh,aceh,0,Luar Jawa,2026,0.9860893900588563,2026,False
-Bali,bali,0,Luar Jawa,2024,0.10201655268181971,2024,False
-Bali,bali,0,Luar Jawa,2025,0.10365959846794516,2025,False
-Bali,bali,0,Luar Jawa,2026,0.10365959846794516,2026,False
-Banten,banten,1,Jawa,2024,0.9477781431857385,2024,False
-Banten,banten,1,Jawa,2025,0.9476657058068634,2025,False
-Banten,banten,1,Jawa,2026,0.9476657058068634,2026,False
-Bengkulu,bengkulu,0,Luar Jawa,2024,0.9771870201000084,2024,False
-Bengkulu,bengkulu,0,Luar Jawa,2025,0.9774388189843733,2025,False
-Bengkulu,bengkulu,0,Luar Jawa,2026,0.9774388189843733,2026,False
-DI Yogyakarta,di yogyakarta,1,Jawa,2024,0.9298987656815901,2024,False
-DI Yogyakarta,di yogyakarta,1,Jawa,2025,0.9303425530778269,2025,False
-DI Yogyakarta,di yogyakarta,1,Jawa,2026,0.9303425530778269,2026,False
-DKI Jakarta,dki jakarta,1,Jawa,2024,0.838303087930867,2024,False
-DKI Jakarta,dki jakarta,1,Jawa,2025,0.8385417690957343,2025,False
-DKI Jakarta,dki jakarta,1,Jawa,2026,0.8385417690957343,2026,False
-Gorontalo,gorontalo,0,Luar Jawa,2024,0.9805552652943115,2024,False
-Gorontalo,gorontalo,0,Luar Jawa,2025,0.9807820928364223,2025,False
-Gorontalo,gorontalo,0,Luar Jawa,2026,0.9807820928364223,2026,False
-Jambi,jambi,0,Luar Jawa,2024,0.9506417861411922,2024,False
-Jambi,jambi,0,Luar Jawa,2025,0.9495640214734049,2025,False
-Jambi,jambi,0,Luar Jawa,2026,0.9495640214734049,2026,False
-Jawa Barat,jawa barat,1,Jawa,2024,0.9736045770414937,2024,False
-Jawa Barat,jawa barat,1,Jawa,2025,0.9738505970578625,2025,False
-Jawa Barat,jawa barat,1,Jawa,2026,0.9738505970578625,2026,False
-Jawa Tengah,jawa tengah,1,Jawa,2024,0.9736922762526375,2024,False
-Jawa Tengah,jawa tengah,1,Jawa,2025,0.9740823769871263,2025,False
-Jawa Tengah,jawa tengah,1,Jawa,2026,0.9740823769871263,2026,False
-Jawa Timur,jawa timur,1,Jawa,2024,0.9728781504788885,2024,False
-Jawa Timur,jawa timur,1,Jawa,2025,0.9732500750955354,2025,False
-Jawa Timur,jawa timur,1,Jawa,2026,0.9732500750955354,2026,False
-Kalimantan Barat,kalimantan barat,0,Luar Jawa,2024,0.6044600129684773,2024,False
-Kalimantan Barat,kalimantan barat,0,Luar Jawa,2025,0.6057750597016023,2025,False
-Kalimantan Barat,kalimantan barat,0,Luar Jawa,2026,0.6057750597016023,2026,False
-Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2024,0.9702082017803543,2024,False
-Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2025,0.970238409580284,2025,False
-Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2026,0.970238409580284,2026,False
-Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2024,0.7437847647246596,2024,False
-Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2025,0.7449628382099324,2025,False
-Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2026,0.7449628382099324,2026,False
-Kalimantan Timur,kalimantan timur,0,Luar Jawa,2024,0.8736659210845023,2024,False
-Kalimantan Timur,kalimantan timur,0,Luar Jawa,2025,0.8726580814396712,2025,False
-Kalimantan Timur,kalimantan timur,0,Luar Jawa,2026,0.8726580814396712,2026,False
-Kalimantan Utara,kalimantan utara,0,Luar Jawa,2024,0.733335611864487,2024,False
-Kalimantan Utara,kalimantan utara,0,Luar Jawa,2025,0.7316796145647319,2025,False
-Kalimantan Utara,kalimantan utara,0,Luar Jawa,2026,0.7316796145647319,2026,False
-Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2024,0.9046732399990375,2024,False
-Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2025,0.9066712779142894,2025,False
-Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2026,0.9066712779142894,2026,False
-Kepulauan Riau,kepulauan riau,0,Luar Jawa,2024,0.7841726489081517,2024,False
-Kepulauan Riau,kepulauan riau,0,Luar Jawa,2025,0.7842334404478076,2025,False
-Kepulauan Riau,kepulauan riau,0,Luar Jawa,2026,0.7842334404478076,2026,False
-Lampung,lampung,0,Luar Jawa,2024,0.9613863765805137,2024,False
-Lampung,lampung,0,Luar Jawa,2025,0.9617783032227073,2025,False
-Lampung,lampung,0,Luar Jawa,2026,0.9617783032227073,2026,False
-Maluku,maluku,0,Luar Jawa,2024,0.5265815578966614,2024,False
-Maluku,maluku,0,Luar Jawa,2025,0.527311482244695,2025,False
-Maluku,maluku,0,Luar Jawa,2026,0.527311482244695,2026,False
-Maluku Utara,maluku utara,0,Luar Jawa,2024,0.746249615415108,2024,False
-Maluku Utara,maluku utara,0,Luar Jawa,2025,0.7455422828586871,2025,False
-Maluku Utara,maluku utara,0,Luar Jawa,2026,0.7455422828586871,2026,False
-Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2024,0.9690917234731432,2024,False
-Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2025,0.9694640633275844,2025,False
-Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2026,0.9694640633275844,2026,False
-Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2024,0.09447045489102598,2024,False
-Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2025,0.0933676841197789,2025,False
-Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2026,0.0933676841197789,2026,False
-Papua,papua,0,Luar Jawa,2024,0.29139958315309294,2024,False
-Papua,papua,0,Luar Jawa,2025,0.28602785677174075,2025,False
-Papua,papua,0,Luar Jawa,2026,0.28602785677174075,2026,False
-Papua Barat,papua barat,0,Luar Jawa,2024,0.3819059149690302,2024,False
-Papua Barat,papua barat,0,Luar Jawa,2025,0.3799616306791438,2025,False
-Papua Barat,papua barat,0,Luar Jawa,2026,0.3799616306791438,2026,False
-Riau,riau,0,Luar Jawa,2024,0.8703958986550641,2024,False
-Riau,riau,0,Luar Jawa,2025,0.8699591452575105,2025,False
-Riau,riau,0,Luar Jawa,2026,0.8699591452575105,2026,False
-Sulawesi Barat,sulawesi barat,0,Luar Jawa,2024,0.8390720402422586,2024,False
-Sulawesi Barat,sulawesi barat,0,Luar Jawa,2025,0.8396934739972844,2025,False
-Sulawesi Barat,sulawesi barat,0,Luar Jawa,2026,0.8396934739972844,2026,False
-Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2024,0.9017338058742895,2024,False
-Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2025,0.902733644459601,2025,False
-Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2026,0.902733644459601,2026,False
-Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2024,0.7916276572698759,2024,False
-Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2025,0.792949374546219,2025,False
-Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2026,0.792949374546219,2026,False
-Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2024,0.9582239131909803,2024,False
-Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2025,0.958250333909723,2025,False
-Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2026,0.958250333909723,2026,False
-Sulawesi Utara,sulawesi utara,0,Luar Jawa,2024,0.3203598013714826,2024,False
-Sulawesi Utara,sulawesi utara,0,Luar Jawa,2025,0.322475236380009,2025,False
-Sulawesi Utara,sulawesi utara,0,Luar Jawa,2026,0.322475236380009,2026,False
-Sumatera Barat,sumatera barat,0,Luar Jawa,2024,0.9756022179393535,2024,False
-Sumatera Barat,sumatera barat,0,Luar Jawa,2025,0.9755276421684345,2025,False
-Sumatera Barat,sumatera barat,0,Luar Jawa,2026,0.9755276421684345,2026,False
-Sumatera Selatan,sumatera selatan,0,Luar Jawa,2024,0.9721903122732127,2024,False
-Sumatera Selatan,sumatera selatan,0,Luar Jawa,2025,0.9724474760592257,2025,False
-Sumatera Selatan,sumatera selatan,0,Luar Jawa,2026,0.9724474760592257,2026,False
-Sumatera Utara,sumatera utara,0,Luar Jawa,2024,0.66852607259703,2024,False
-Sumatera Utara,sumatera utara,0,Luar Jawa,2025,0.6720214061006092,2025,False
-Sumatera Utara,sumatera utara,0,Luar Jawa,2026,0.6720214061006092,2026,False
+province,province_key,jawa,geo_group,year,muslim_share,demography_reference_year,demography_proxy,muslim_share_2024
+Aceh,aceh,0,Luar Jawa,2024,0.986003651767639,2024,False,0.986003651767639
+Aceh,aceh,0,Luar Jawa,2025,0.9860893900588563,2025,False,0.986003651767639
+Aceh,aceh,0,Luar Jawa,2026,0.9860893900588563,2025,True,0.986003651767639
+Bali,bali,0,Luar Jawa,2024,0.10201655268181971,2024,False,0.10201655268181971
+Bali,bali,0,Luar Jawa,2025,0.10365959846794516,2025,False,0.10201655268181971
+Bali,bali,0,Luar Jawa,2026,0.10365959846794516,2025,True,0.10201655268181971
+Banten,banten,1,Jawa,2024,0.9477781431857385,2024,False,0.9477781431857385
+Banten,banten,1,Jawa,2025,0.9476657058068634,2025,False,0.9477781431857385
+Banten,banten,1,Jawa,2026,0.9476657058068634,2025,True,0.9477781431857385
+Bengkulu,bengkulu,0,Luar Jawa,2024,0.9771870201000084,2024,False,0.9771870201000084
+Bengkulu,bengkulu,0,Luar Jawa,2025,0.9774388189843733,2025,False,0.9771870201000084
+Bengkulu,bengkulu,0,Luar Jawa,2026,0.9774388189843733,2025,True,0.9771870201000084
+DI Yogyakarta,di yogyakarta,1,Jawa,2024,0.9298987656815901,2024,False,0.9298987656815901
+DI Yogyakarta,di yogyakarta,1,Jawa,2025,0.9303425530778269,2025,False,0.9298987656815901
+DI Yogyakarta,di yogyakarta,1,Jawa,2026,0.9303425530778269,2025,True,0.9298987656815901
+DKI Jakarta,dki jakarta,1,Jawa,2024,0.838303087930867,2024,False,0.838303087930867
+DKI Jakarta,dki jakarta,1,Jawa,2025,0.8385417690957343,2025,False,0.838303087930867
+DKI Jakarta,dki jakarta,1,Jawa,2026,0.8385417690957343,2025,True,0.838303087930867
+Gorontalo,gorontalo,0,Luar Jawa,2024,0.9805552652943115,2024,False,0.9805552652943115
+Gorontalo,gorontalo,0,Luar Jawa,2025,0.9807820928364223,2025,False,0.9805552652943115
+Gorontalo,gorontalo,0,Luar Jawa,2026,0.9807820928364223,2025,True,0.9805552652943115
+Jambi,jambi,0,Luar Jawa,2024,0.9506417861411922,2024,False,0.9506417861411922
+Jambi,jambi,0,Luar Jawa,2025,0.9495640214734049,2025,False,0.9506417861411922
+Jambi,jambi,0,Luar Jawa,2026,0.9495640214734049,2025,True,0.9506417861411922
+Jawa Barat,jawa barat,1,Jawa,2024,0.9736045770414937,2024,False,0.9736045770414937
+Jawa Barat,jawa barat,1,Jawa,2025,0.9738505970578625,2025,False,0.9736045770414937
+Jawa Barat,jawa barat,1,Jawa,2026,0.9738505970578625,2025,True,0.9736045770414937
+Jawa Tengah,jawa tengah,1,Jawa,2024,0.9736922762526375,2024,False,0.9736922762526375
+Jawa Tengah,jawa tengah,1,Jawa,2025,0.9740823769871263,2025,False,0.9736922762526375
+Jawa Tengah,jawa tengah,1,Jawa,2026,0.9740823769871263,2025,True,0.9736922762526375
+Jawa Timur,jawa timur,1,Jawa,2024,0.9728781504788885,2024,False,0.9728781504788885
+Jawa Timur,jawa timur,1,Jawa,2025,0.9732500750955354,2025,False,0.9728781504788885
+Jawa Timur,jawa timur,1,Jawa,2026,0.9732500750955354,2025,True,0.9728781504788885
+Kalimantan Barat,kalimantan barat,0,Luar Jawa,2024,0.6044600129684773,2024,False,0.6044600129684773
+Kalimantan Barat,kalimantan barat,0,Luar Jawa,2025,0.6057750597016023,2025,False,0.6044600129684773
+Kalimantan Barat,kalimantan barat,0,Luar Jawa,2026,0.6057750597016023,2025,True,0.6044600129684773
+Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2024,0.9702082017803543,2024,False,0.9702082017803543
+Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2025,0.970238409580284,2025,False,0.9702082017803543
+Kalimantan Selatan,kalimantan selatan,0,Luar Jawa,2026,0.970238409580284,2025,True,0.9702082017803543
+Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2024,0.7437847647246596,2024,False,0.7437847647246596
+Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2025,0.7449628382099324,2025,False,0.7437847647246596
+Kalimantan Tengah,kalimantan tengah,0,Luar Jawa,2026,0.7449628382099324,2025,True,0.7437847647246596
+Kalimantan Timur,kalimantan timur,0,Luar Jawa,2024,0.8736659210845023,2024,False,0.8736659210845023
+Kalimantan Timur,kalimantan timur,0,Luar Jawa,2025,0.8726580814396712,2025,False,0.8736659210845023
+Kalimantan Timur,kalimantan timur,0,Luar Jawa,2026,0.8726580814396712,2025,True,0.8736659210845023
+Kalimantan Utara,kalimantan utara,0,Luar Jawa,2024,0.733335611864487,2024,False,0.733335611864487
+Kalimantan Utara,kalimantan utara,0,Luar Jawa,2025,0.7316796145647319,2025,False,0.733335611864487
+Kalimantan Utara,kalimantan utara,0,Luar Jawa,2026,0.7316796145647319,2025,True,0.733335611864487
+Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2024,0.9046732399990375,2024,False,0.9046732399990375
+Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2025,0.9066712779142894,2025,False,0.9046732399990375
+Kepulauan Bangka Belitung,kepulauan bangka belitung,0,Luar Jawa,2026,0.9066712779142894,2025,True,0.9046732399990375
+Kepulauan Riau,kepulauan riau,0,Luar Jawa,2024,0.7841726489081517,2024,False,0.7841726489081517
+Kepulauan Riau,kepulauan riau,0,Luar Jawa,2025,0.7842334404478076,2025,False,0.7841726489081517
+Kepulauan Riau,kepulauan riau,0,Luar Jawa,2026,0.7842334404478076,2025,True,0.7841726489081517
+Lampung,lampung,0,Luar Jawa,2024,0.9613863765805137,2024,False,0.9613863765805137
+Lampung,lampung,0,Luar Jawa,2025,0.9617783032227073,2025,False,0.9613863765805137
+Lampung,lampung,0,Luar Jawa,2026,0.9617783032227073,2025,True,0.9613863765805137
+Maluku,maluku,0,Luar Jawa,2024,0.5265815578966614,2024,False,0.5265815578966614
+Maluku,maluku,0,Luar Jawa,2025,0.527311482244695,2025,False,0.5265815578966614
+Maluku,maluku,0,Luar Jawa,2026,0.527311482244695,2025,True,0.5265815578966614
+Maluku Utara,maluku utara,0,Luar Jawa,2024,0.746249615415108,2024,False,0.746249615415108
+Maluku Utara,maluku utara,0,Luar Jawa,2025,0.7455422828586871,2025,False,0.746249615415108
+Maluku Utara,maluku utara,0,Luar Jawa,2026,0.7455422828586871,2025,True,0.746249615415108
+Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2024,0.9690917234731432,2024,False,0.9690917234731432
+Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2025,0.9694640633275844,2025,False,0.9690917234731432
+Nusa Tenggara Barat,nusa tenggara barat,0,Luar Jawa,2026,0.9694640633275844,2025,True,0.9690917234731432
+Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2024,0.09447045489102598,2024,False,0.09447045489102598
+Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2025,0.0933676841197789,2025,False,0.09447045489102598
+Nusa Tenggara Timur,nusa tenggara timur,0,Luar Jawa,2026,0.0933676841197789,2025,True,0.09447045489102598
+Papua,papua,0,Luar Jawa,2024,0.29139958315309294,2024,False,0.29139958315309294
+Papua,papua,0,Luar Jawa,2025,0.28602785677174075,2025,False,0.29139958315309294
+Papua,papua,0,Luar Jawa,2026,0.28602785677174075,2025,True,0.29139958315309294
+Papua Barat,papua barat,0,Luar Jawa,2024,0.3819059149690302,2024,False,0.3819059149690302
+Papua Barat,papua barat,0,Luar Jawa,2025,0.3799616306791438,2025,False,0.3819059149690302
+Papua Barat,papua barat,0,Luar Jawa,2026,0.3799616306791438,2025,True,0.3819059149690302
+Riau,riau,0,Luar Jawa,2024,0.8703958986550641,2024,False,0.8703958986550641
+Riau,riau,0,Luar Jawa,2025,0.8699591452575105,2025,False,0.8703958986550641
+Riau,riau,0,Luar Jawa,2026,0.8699591452575105,2025,True,0.8703958986550641
+Sulawesi Barat,sulawesi barat,0,Luar Jawa,2024,0.8390720402422586,2024,False,0.8390720402422586
+Sulawesi Barat,sulawesi barat,0,Luar Jawa,2025,0.8396934739972844,2025,False,0.8390720402422586
+Sulawesi Barat,sulawesi barat,0,Luar Jawa,2026,0.8396934739972844,2025,True,0.8390720402422586
+Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2024,0.9017338058742895,2024,False,0.9017338058742895
+Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2025,0.902733644459601,2025,False,0.9017338058742895
+Sulawesi Selatan,sulawesi selatan,0,Luar Jawa,2026,0.902733644459601,2025,True,0.9017338058742895
+Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2024,0.7916276572698759,2024,False,0.7916276572698759
+Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2025,0.792949374546219,2025,False,0.7916276572698759
+Sulawesi Tengah,sulawesi tengah,0,Luar Jawa,2026,0.792949374546219,2025,True,0.7916276572698759
+Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2024,0.9582239131909803,2024,False,0.9582239131909803
+Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2025,0.958250333909723,2025,False,0.9582239131909803
+Sulawesi Tenggara,sulawesi tenggara,0,Luar Jawa,2026,0.958250333909723,2025,True,0.9582239131909803
+Sulawesi Utara,sulawesi utara,0,Luar Jawa,2024,0.3203598013714826,2024,False,0.3203598013714826
+Sulawesi Utara,sulawesi utara,0,Luar Jawa,2025,0.322475236380009,2025,False,0.3203598013714826
+Sulawesi Utara,sulawesi utara,0,Luar Jawa,2026,0.322475236380009,2025,True,0.3203598013714826
+Sumatera Barat,sumatera barat,0,Luar Jawa,2024,0.9756022179393535,2024,False,0.9756022179393535
+Sumatera Barat,sumatera barat,0,Luar Jawa,2025,0.9755276421684345,2025,False,0.9756022179393535
+Sumatera Barat,sumatera barat,0,Luar Jawa,2026,0.9755276421684345,2025,True,0.9756022179393535
+Sumatera Selatan,sumatera selatan,0,Luar Jawa,2024,0.9721903122732127,2024,False,0.9721903122732127
+Sumatera Selatan,sumatera selatan,0,Luar Jawa,2025,0.9724474760592257,2025,False,0.9721903122732127
+Sumatera Selatan,sumatera selatan,0,Luar Jawa,2026,0.9724474760592257,2025,True,0.9721903122732127
+Sumatera Utara,sumatera utara,0,Luar Jawa,2024,0.66852607259703,2024,False,0.66852607259703
+Sumatera Utara,sumatera utara,0,Luar Jawa,2025,0.6720214061006092,2025,False,0.66852607259703
+Sumatera Utara,sumatera utara,0,Luar Jawa,2026,0.6720214061006092,2025,True,0.66852607259703
